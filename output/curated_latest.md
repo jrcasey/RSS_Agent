@@ -5,105 +5,105 @@ tags:
 
 # Curated Research Articles
 
-Generated: 2026-11-23 02:13
+Generated: 2026-11-30 02:13
 
-- [ ] [Identifying the metacommunity scale reconciles deterministic and stochastic assembly in a natural mainland-island microbial system](https://www.biorxiv.org/content/10.64898/2026.11.15.766812v1?rss=1) — score: 1.000
-- [ ] [Carbon source diversity drives competitive shifts in multispecies bacterial communities despite attenuated growth enhancement](https://www.biorxiv.org/content/10.64898/2026.11.13.766413v1?rss=1) — score: 1.000
-- [ ] [Physiological diversity and the assembly of nitrifying communities in aerobic granular sludge](https://www.biorxiv.org/content/10.64898/2026.11.12.766174v1?rss=1) — score: 1.000
-- [ ] [A Manually Curated Metabolic Model of Alteromonas macleodii MIT1002 and its Ecological Implications](https://www.biorxiv.org/content/10.64898/2026.11.16.767100v1?rss=1) — score: 1.000
-- [ ] [Energetic niches of syntrophic methanogens recorded by clumped isotopes](https://www.biorxiv.org/content/10.64898/2026.11.14.766673v1?rss=1) — score: 1.000
-- [ ] [Genomic blueprints of a dynamic deep sea: contrasting adaptive strategies potentially drive seasonal microbial succession](https://www.biorxiv.org/content/10.64898/2026.11.16.767118v1?rss=1) — score: 1.000
-- [ ] [Unravelling bacteriochlorophyll biosynthesis in the uncultured Roseilinea](https://www.biorxiv.org/content/10.64898/2026.11.16.766355v1?rss=1) — score: 1.000
-- [ ] [Growth-supporting reductive defluorination by an amino acid-fermenting bacterial isolate](https://www.biorxiv.org/content/10.64898/2026.11.15.766806v1?rss=1) — score: 1.000
-- [ ] [Environmental and particle trait controls on microbial carbon turnover on fast-sinking particles in the Iceland Basin](https://www.biorxiv.org/content/10.64898/2026.11.13.766158v1?rss=1) — score: 1.000
-- [ ] [Microplastic carbon turns slowly into essential biomolecules in artificial mesocosms](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70557?af=R) — score: 1.000
-- [ ] [Intracellular spirochete integrates into a chemosynthetic micro-consortium of a deep-sea vent mussel](https://www.biorxiv.org/content/10.64898/2026.11.17.763021v1?rss=1) — score: 1.000
-- [ ] [A metacommunity of complex microbial communities shows high spatial synchrony, ecological memory, gradual succession and invasion resistance](https://www.biorxiv.org/content/10.64898/2026.11.17.767327v1?rss=1) — score: 1.000
-- [ ] [Keystone Microbial Taxa Regulate Nitrification and Denitrification Processes in Riverine Wetlands Across Eastern and Central China](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70502?af=R) — score: 1.000
-- [ ] [Depth-partitioned oxidation of atmospheric hydrogen, carbon monoxide and methane in a glacier forefield soil](https://www.biorxiv.org/content/10.64898/2026.11.18.767582v1?rss=1) — score: 1.000
-- [ ] [Increasing Model Resolution Reveals Nonlinear Ocean–Shelf Exchange Across Submarine Canyon Rich Bathymetry on the Northwest European Shelf](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023708?af=R) — score: 1.000
-- [ ] [HiFi long-read metagenomics reshapes genome-resolved interpretations of activated sludge microbiome](https://www.biorxiv.org/content/10.64898/2026.11.18.767492v1?rss=1) — score: 1.000
-- [ ] [Phytoplankton Dynamics in the Antarctic Seasonal Sea Ice Zone Under Large‐Scale Climate Forcing](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC025112?af=R) — score: 1.000
-- [ ] [Environmental heterogeneity and microbial community architecture shape N2O fluxes in intertidal coastal sediments](https://www.biorxiv.org/content/10.64898/2026.11.19.767851v1?rss=1) — score: 1.000
-- [ ] [Chemolithoautotrophic acidophile phenotyping by measuring metabolic byproduct formation in microplates](https://www.biorxiv.org/content/10.64898/2026.11.20.768213v1?rss=1) — score: 1.000
-- [ ] [Oxygen Dynamics Across Connected Coastal Ecosystems: Heterogeneity May Mitigate Oxygen Extremes](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG010009?af=R) — score: 0.900
-- [ ] [DMSP modulates virus-host interactions in the coral environment](https://www.biorxiv.org/content/10.64898/2026.11.16.766974v1?rss=1) — score: 0.900
-- [ ] [Three novel deep-branching orphan protist lineages from the marine rare biosphere](https://www.biorxiv.org/content/10.64898/2026.11.16.766945v1?rss=1) — score: 0.900
-- [ ] [Bacteria and viruses team up to hasten the demise of algal blooms](https://www.nature.com/articles/d41586-026-03606-x) — score: 0.900
-- [ ] [Insensitivity of the North Pacific oxygen-deficient zone to recent ice age cycle climate changes](https://www.nature.com/articles/s41561-026-02143-6) — score: 0.900
-- [ ] [Exploitative competition among different dormancy strategists shapes community diversity, recovery from perturbations and response to dispersal](https://www.biorxiv.org/content/10.64898/2026.11.18.767651v1?rss=1) — score: 0.900
-- [ ] [Deletion of two candidate depolymerases with overlapping genetic effects increases PHA yield in Rhodopseudomonas palustris TIE-1](https://www.biorxiv.org/content/10.64898/2026.11.19.767437v1?rss=1) — score: 0.900
-- [ ] [Conversion of Cyanotoxins to Harmless Peptides: Mechanistic Modelling of the MlrABCD‐Mediated Microcystin Detoxification Pathway](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70445?af=R) — score: 0.900
-- [ ] [Controls of Radiocarbon in Dissolved Organic Carbon in the Southwestern Indian Ocean](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125325?af=R) — score: 0.800
-- [ ] [Benchmarking temporal causal discovery for fully and partially observed biochemical kinetic models](https://www.biorxiv.org/content/10.64898/2026.11.12.766185v1?rss=1) — score: 0.800
-- [ ] [Cave ecosystems as drivers of viral diversity, endemism, andecological function at a global scale](https://www.biorxiv.org/content/10.64898/2026.11.13.766150v1?rss=1) — score: 0.800
-- [ ] [Different assembly and binning strategies recover contrasting genome catalogues and community profiles](https://www.biorxiv.org/content/10.64898/2026.11.13.766504v1?rss=1) — score: 0.800
-- [ ] [Carbon-nitrogen metabolism drives the predatory dynamics between myxobacteria and prey bacteria bytrophic interaction](https://www.biorxiv.org/content/10.64898/2026.11.14.766615v1?rss=1) — score: 0.800
-- [ ] [Weathering Flux Calculations From Climate Model Outputs Show a Decrease in Alkalinity Fluxes to the Ocean During the Last Deglaciation](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125943?af=R) — score: 0.800
-- [ ] [Formate, hydrogen, and acetate shape the morphology, physiology and lifestyles of the host-associated methanogen Methanobrevibacter smithii](https://www.biorxiv.org/content/10.64898/2026.11.14.766705v1?rss=1) — score: 0.800
-- [ ] [Development of an Enclosed Microbial Co-culture Device and GCXGC-TOFMS Workflow to Investigate Volatile Organic Compound Exchange](https://www.biorxiv.org/content/10.64898/2026.11.13.766554v1?rss=1) — score: 0.800
-- [ ] [Contrasting potential nitrogen-transformation activities in two continental-slope sediment cores under limited oxidized nitrogen availability](https://www.sciencedirect.com/science/article/pii/S0079661126001965?dgcid=rss_sd_all) — score: 0.800
-- [ ] [HyperGenie: A method for predicting enzymatic gene essentiality using hypergraph neural networks and genome-scale metabolic models](https://www.biorxiv.org/content/10.64898/2026.11.15.766798v1?rss=1) — score: 0.800
-- [ ] [Effect of neuB deletion on biofilm formation and extracellular electron transfer in Geobacter sulfurreducens](https://www.biorxiv.org/content/10.64898/2026.11.17.767340v1?rss=1) — score: 0.800
-- [ ] [Single-cell genomics reveals genomic and functional differentiation between freshwater and saline Achromatium populations.](https://www.biorxiv.org/content/10.64898/2026.11.16.767035v1?rss=1) — score: 0.800
-- [ ] [Community responses outweigh species-level plasticity in shaping future marine forests](https://www.biorxiv.org/content/10.64898/2026.11.16.766521v1?rss=1) — score: 0.800
-- [ ] [Resource enrichment and utilization underlie widely observed production and biomass scaling relationships](https://www.biorxiv.org/content/10.64898/2026.11.16.767026v1?rss=1) — score: 0.800
-- [ ] [The Positive and Negative Selective Pressures Driving Polylysogeny](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70500?af=R) — score: 0.800
-- [ ] [Acidification in coastal waters of Adélie Land, Antarctica (1985–2025)](https://doi.org/10.5194/bg-23-8457-2026) — score: 0.800
-- [ ] [Ground-truthing the application of compound-specific stable isotopes of amino acids to planktic foraminifera tests from Santa Barbara Basin](https://doi.org/10.5194/bg-23-8437-2026) — score: 0.800
-- [ ] [Long-read metagenomics reveals unexplored viral diversity andgenomic novelty in the mesopelagic Andaman Sea](https://www.biorxiv.org/content/10.64898/2026.11.18.764573v1?rss=1) — score: 0.800
-- [ ] [Relationships between the isotopic signatures of dissolved inorganic carbon and environmental variability in Northern Ireland coastal waters](https://www.biorxiv.org/content/10.64898/2026.11.17.767286v1?rss=1) — score: 0.800
-- [ ] [Seasonal Ecological Transitions During Wheat Cultivation Reshape Soil Phage‐Host Networks and Carbon Metabolism](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70498?af=R) — score: 0.800
-- [ ] [Impacts of Landscape Sourcing and Dissolved Organic Matter Signatures From the Illinois Waterway to the Mississippi River](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG010068?af=R) — score: 0.800
-- [ ] [Carbon monoxide utilization by Thermanaeromonas species and description of Thermobium azorense gen. nov., sp. nov.](https://academic.oup.com/femsec/article/doi/10.1093/femsec/fiag127/9040779?rss=1) — score: 0.800
-- [ ] [Host species identity drives temporally stable octocoral microbiomes in Florida](https://academic.oup.com/femsec/article/doi/10.1093/femsec/fiag124/9010923?rss=1) — score: 0.800
-- [ ] [Comprehensive identification of bacterial and archaeal habitat associations using IndicPiper](https://www.biorxiv.org/content/10.64898/2026.11.19.767919v1?rss=1) — score: 0.800
-- [ ] [Mixed Layer Depth (MLD) and Barrier Layer Thickness (BLT) Influence Vertical Profiles of PAHs in the South China Sea](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024330?af=R) — score: 0.700
-- [ ] [Global analysis of the diversity and functional potential of Patescibacteria phages](https://www.nature.com/articles/s41564-026-02543-9) — score: 0.700
-- [ ] [Genome size variability reflects contrasting ecological strategies in Rhodoferax and Allorhodoferax](https://www.biorxiv.org/content/10.64898/2026.11.13.766366v1?rss=1) — score: 0.700
-- [ ] [Excess Dissolved Inorganic Carbon (eDIC) as a Simplifying Metric for Riverine Carbonate Chemistry](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GB009235?af=R) — score: 0.700
-- [ ] [Dynamical Mechanism of Rossby Waves Triggering Equilibrium State Transitions Within the Mindanao‐New Guinea Confluence](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024915?af=R) — score: 0.700
-- [ ] [Modes of Ross Gyre Variability: Strengthening and Expansion](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024808?af=R) — score: 0.700
-- [ ] [Illumina MiSeq, MiSeq i100, and Element AVITI yield concordant ecological patterns for universal 16S and 18S rRNA gene amplicon sequencing](https://www.biorxiv.org/content/10.64898/2026.11.14.766689v1?rss=1) — score: 0.700
-- [ ] [Periodic spatial patterning of gene expression via a natural quorum-synchronized oscillator](https://www.biorxiv.org/content/10.64898/2026.11.13.766566v1?rss=1) — score: 0.700
-- [ ] [Microbial communities do not drive chronic Quercus spp. decline but exacerbate tree weakening: a multi kingdom soil root continuum study in Chantilly forest](https://www.biorxiv.org/content/10.64898/2026.11.17.766935v1?rss=1) — score: 0.700
-- [ ] [Balancing redox-mediated cytotoxicity and catalysis in natural product biosynthesis | Science](https://www.science.org/doi/10.1126/science.aee2641) — score: 0.700
-- [ ] [A spectral framework for revealing the hidden low-dimensional structure in stochastic reaction networks](https://www.nature.com/articles/s41467-026-79229-7) — score: 0.700
-- [ ] [Inside the gut microbiome of manatees](https://www.nature.com/articles/s41564-026-02529-7) — score: 0.700
-- [ ] [CsrA-dependent RNA accessibility landscapes prioritize new mRNA and sRNA targets and link CsrA to polyphosphate homeostasis](https://www.biorxiv.org/content/10.64898/2026.11.18.767689v1?rss=1) — score: 0.700
-- [ ] [Shrubification Has Limited Effects on Prokaryotic Communities in Northern Permafrost Regions](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70497?af=R) — score: 0.700
-- [ ] [Nitrogen acquisition strategies in stream biofilms under varying nitrogen, iron, and phosphorus conditions](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70561?af=R) — score: 0.700
-- [ ] [Precision Fermentation Gets a New Player: Genome Assembly and Genetic Transformation of a Novel Strain, Pichia hangzhouana, for Precision Fermentation of Food Ingredients](https://www.biorxiv.org/content/10.64898/2026.11.19.767948v1?rss=1) — score: 0.700
-- [ ] [CbrA-CbrB Activity is Sensitive to Changes in Pseudomonas aeruginosa Cellular Redox State](https://www.biorxiv.org/content/10.64898/2026.11.13.766592v1?rss=1) — score: 0.600
-- [ ] [Carbon allocation strategies across Mucoromycota and the discovery of oxalic acid secretion in Absidia](https://www.biorxiv.org/content/10.64898/2026.11.16.766564v1?rss=1) — score: 0.600
-- [ ] [Freezing seawater samples alters the community composition and richness inferred from eDNA metabarcoding](https://www.biorxiv.org/content/10.64898/2026.11.13.764904v1?rss=1) — score: 0.600
-- [ ] [Verification of coastal enhanced weathering by tracking the dissolution of alkaline minerals: theory and laboratory tests with olivine](https://doi.org/10.5194/bg-23-8421-2026) — score: 0.600
-- [ ] [The dynamic expressome of Pseudomonas putida: condition-dependent remodelling of the RNA polymerase interactome](https://www.biorxiv.org/content/10.64898/2026.11.17.767251v1?rss=1) — score: 0.600
-- [ ] [First global assessment of the Eddy-Diffusivity Mass-Flux (EDMF) parameterization for oceanic convection in NEMO: implications for global temperature and surface heat fluxes](https://doi.org/10.5194/os-22-3771-2026) — score: 0.600
-- [ ] [Damping Effects of Viscous Dissipation on Growth of Symmetric Instability](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC022905?af=R) — score: 0.600
-- [ ] [<em>Sed</em>aDNA reveals two turning points in the Changjiang River Estuary ecosystem in the last 75 years](https://www.sciencedirect.com/science/article/pii/S0079661126001990?dgcid=rss_sd_all) — score: 0.600
-- [ ] [Spatial Variability of 1993–2025 Ocean Temperature Trends Shaped by Poleward Shifts of the Subtropical Gyres](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126182?af=R) — score: 0.600
-- [ ] [As El Niño builds, studies of extreme marine heatwaves must start now](https://www.nature.com/articles/d41586-026-03715-7) — score: 0.500
-- [ ] [Modelling N2O emissions in fertilized grasslands with machine learning: a multi-site LSTM approach](https://doi.org/10.5194/bg-23-8341-2026) — score: 0.500
-- [ ] [Rapid Winter Mixed‐Layer Deepening Linked to Sea Ice Breakup in the Beaufort Sea](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC022969?af=R) — score: 0.500
-- [ ] [Conserved Upper Thermal Limits and Small Safety Margins in Soil Copiotrophic Bacteria](https://onlinelibrary.wiley.com/doi/10.1111/ele.70483?af=R) — score: 0.500
-- [ ] [Ecosystem Responsiveness Diverges From Environmental Variability Across Alpine Ecosystems](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124474?af=R) — score: 0.500
-- [ ] [An HWE/HisKA2-family kinase-phosphatase pair differentially regulates two paralogous PhyR response regulators to shape the General Stress Response specificity in Sphingopyxis granuli TFA](https://www.biorxiv.org/content/10.64898/2026.11.12.766179v1?rss=1) — score: 0.500
-- [ ] [Abrupt Shifts in Subpolar Gyre Deep Convection Under Pre‐Industrial Climate Conditions](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122636?af=R) — score: 0.500
-- [ ] [Simulated Antarctic iceberg melting occurs primarily within the Southern Ocean mixed layer](https://doi.org/10.5194/os-22-3747-2026) — score: 0.500
-- [ ] [A conserved MoxR-vWA chaperone complex drives starvation-induced protein degradation in bacteria](https://www.biorxiv.org/content/10.64898/2026.11.14.766676v1?rss=1) — score: 0.500
-- [ ] [Grape branch substrates promote adaptive glycerophospholipid metabolism and lipid-synthesis gene expression in Stropharia rugosoannulata under moderate nitrogen limitation](https://www.biorxiv.org/content/10.64898/2026.11.15.763823v1?rss=1) — score: 0.500
-- [ ] [Low‐Frequency Variability in Cross‐Channel Velocities Over the Northeast Channel; A 32 Year Census of Scotian Shelf Crossovers](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024244?af=R) — score: 0.500
-- [ ] [Reconstitution in JCVI-syn3B suggests the roles of the Spiroplasma Fibril protein (Sfibril) in swimming](https://www.biorxiv.org/content/10.64898/2026.11.17.765575v1?rss=1) — score: 0.500
-- [ ] [Modular evolution and functional divergence of the Pseudomonas Fit toxin locus](https://www.biorxiv.org/content/10.64898/2026.11.17.763165v1?rss=1) — score: 0.500
-- [ ] [Contrasting Patterns of Seascape Genetics in Acropora cf. tenuis and Their Symbiotic Algae](https://onlinelibrary.wiley.com/doi/10.1111/mec.70669?af=R) — score: 0.500
-- [ ] [Principles of evolution guide parametrization of enzyme turnover numbers to support cellular objectives](https://www.nature.com/articles/s41540-026-00844-7) — score: 0.500
-- [ ] [Spatial coordination of peptidoglycan synthesis by MreB directs morphogenesis in Xanthomonas citri](https://www.biorxiv.org/content/10.64898/2026.11.18.767544v1?rss=1) — score: 0.500
-- [ ] [Building a random forest machine learning model for annual Net Ecosystem Exchange estimation in agricultural fields using discontinuous atmospheric Eddy Covariance measurements](https://doi.org/10.5194/bg-23-8477-2026) — score: 0.500
-- [ ] [Climate warming-induced agricultural nitrous oxide emissions can offset mitigation benefits of fertiliser reduction](https://doi.org/10.5194/bg-23-8537-2026) — score: 0.500
-- [ ] [Correction to: The plastisphere: not a unique biofilm but a unifying concept for the interdisciplinary plastic biofilm research community](https://academic.oup.com/femsec/article/doi/10.1093/femsec/fiag128/9104211?rss=1) — score: 0.500
-- [ ] [The RNA virome of intertidal kelp in New Zealand reveals novel viral lineages associated with unhealthy kelp](https://academic.oup.com/femsec/article/doi/10.1093/femsec/fiag119/9004455?rss=1) — score: 0.500
-- [ ] [Mediterranean low-salinity and anoxic sapropel events triggered by Atlantic atmospheric moisture](https://www.nature.com/articles/s41561-026-02141-8) — score: 0.500
-- [ ] [Beyond the tripartite genome: a widespread, mobile and gene-rich accessory plasmidome expands the genomic landscape of the model symbiont Sinorhizobium meliloti](https://www.biorxiv.org/content/10.64898/2026.11.19.767906v1?rss=1) — score: 0.500
-- [ ] [Effect of Shallow Water Depth on Sea Surface Temperature Cooling Induced by Landfalling Tropical Cyclones](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023915?af=R) — score: 0.500
-- [ ] [Nonlinear Dynamics of Ecosystem Resilience Under Drought Disturbances](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125010?af=R) — score: 0.500
+- [ ] [Unveiling carbonate dissolution in coastal sediments and its influence on seawater buffering capacity with δ13CDIC and 224Ra–228Th disequilibria](https://doi.org/10.5194/bg-23-8559-2026) — score: 1.000
+- [ ] [Active Viral Addition Enhances Terrestrial Dissolved Organic Matter Mineralization via Microbial Community Restructuring in Reservoir Water](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70499?af=R) — score: 1.000
+- [ ] [Tracing Organic Matter Dynamics Through Seasonal Cycles in Arctic Coastal Systems Using Ultrahigh Resolution Mass Spectrometry](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG010205?af=R) — score: 1.000
+- [ ] [Variable Dimethylsulfide But Relatively Stable Isoprene Under Elevated Seawater pCO2: Evidence From Two Coastal China Mesocosm Experiments](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024925?af=R) — score: 1.000
+- [ ] [Iron limitation reduces diatom carbon flow to bacteria through shifts in exometabolite consumption](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wrag274/9003569?rss=1) — score: 1.000
+- [ ] [Silicate fertilizer mitigates methane emissions from rice paddies by enriching Burkholderia to modulate microbial interactions](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wrag255/8914322?rss=1) — score: 1.000
+- [ ] [Enhanced Subsurface Deoxygenation and Nitrate Enrichment in the North Pacific Subtropical Gyre During Recent Decades](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125717?af=R) — score: 1.000
+- [ ] [Role-Aware Line-Graph Neural Networks for Interpretable Prediction of Pairwise Microbial Interactions](https://www.biorxiv.org/content/10.64898/2026.11.23.768606v1?rss=1) — score: 1.000
+- [ ] [Reconciling multiple views of global marine plankton diversity](https://www.biorxiv.org/content/10.64898/2026.11.25.767842v1?rss=1) — score: 1.000
+- [ ] [Trade-off between resource excretion and reliance maintains biodiversity of a cross-feeding mutualism](https://www.biorxiv.org/content/10.64898/2026.11.24.768994v1?rss=1) — score: 1.000
+- [ ] [Geochemical Partitioning Between Soft Tissues and Chitinous Tubes of Siboglinid Tubeworms as a Potential Indicator of Methane Flux](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024993?af=R) — score: 1.000
+- [ ] [Biodiversity turnover in coastal marine eukaryotic plankton revealed by a 20-year metabarcoding time series](https://www.biorxiv.org/content/10.64898/2026.11.25.768829v1?rss=1) — score: 1.000
+- [ ] [Comparative Genomics of Pelagicoccaceae Reveals Metabolic Streamlining and Host Adaptation in Saccharina japonica Endophyte Laminariicoccus flavus gen. nov., sp. nov.](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70503?af=R) — score: 1.000
+- [ ] [Magnesium availability reveals decoupling between growth, photosynthesis and calcification in Gephyrocapsa huxleyi](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70567?af=R) — score: 1.000
+- [ ] [Diverse ecological pressures govern microbial heterogeneity across dark ocean ecosystems](https://www.biorxiv.org/content/10.64898/2026.11.22.767178v1?rss=1) — score: 1.000
+- [ ] [Mechanistic Transition From Phosphate Adsorption to Precipitation on Dolomite Under Calco‐Carbonic Equilibrium: Implications for Microbial Phosphorus Cycling](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70511?af=R) — score: 0.900
+- [ ] [Anaerobic Oxidation of Methane Couples Sulfide Generation Promotes Mercury Sequestration in Gas Hydrate Sediments](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024897?af=R) — score: 0.900
+- [ ] [Natural pH Gradients Uncover Genomic and Transcriptomic Bases of Ocean Acidification Adaptation in the Marine Calcifier Paracentrotus lividus](https://onlinelibrary.wiley.com/doi/10.1111/mec.70679?af=R) — score: 0.900
+- [ ] [Migration and colder temperatures constrain microsporidian parasite outbreaks in zooplankton populations](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70635?af=R) — score: 0.800
+- [ ] [NADH regulation shapes competing acetate flux responses in Escherichia coli: kinetic modelling of the tricarboxylic acid cycle and acetate production](https://www.biorxiv.org/content/10.64898/2026.11.20.768084v1?rss=1) — score: 0.800
+- [ ] [Hyphosphere Hunting Grounds: Fungal Hyphae Guide a Protist Predator to its Bacterial Prey](https://www.biorxiv.org/content/10.64898/2026.11.22.768452v1?rss=1) — score: 0.800
+- [ ] [Whole-soil microbial inoculation accelerates post-fire soil recovery in a mixed conifer forest](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wrag277/9104282?rss=1) — score: 0.800
+- [ ] [Model-guided design of defined microbial community reveals interactions underpinning plant growth and stress tolerance](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wrag219/8770986?rss=1) — score: 0.800
+- [ ] [Timing of nutrient input pulses during ice cover regulates lake spring plankton dynamics](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70556?af=R) — score: 0.800
+- [ ] [Characterizing the Effects of Filtration on Microbial Diversity, Reproducibility, and Genome Recovery from Wastewater](https://www.biorxiv.org/content/10.64898/2026.11.17.767414v1?rss=1) — score: 0.800
+- [ ] [The use of cultured symbionts enhances the survival of reef-deployed coral recruits](https://www.biorxiv.org/content/10.64898/2026.11.14.766699v1?rss=1) — score: 0.800
+- [ ] [Burn Severity Shapes Post‐Fire Methane Uptake in European Boreal Forest Soils](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GB009125?af=R) — score: 0.800
+- [ ] [Machine learning-guided habitat optimization increases bacterial fitness to match genetic adaptation](https://www.nature.com/articles/s41598-026-81382-4) — score: 0.800
+- [ ] [Bacterial community patterns of the Antarctic stalked jellyfish Haliclystus antarcticus and antimicrobial activity from a gut-associated Oceanisphaera ostreae isolate](https://www.biorxiv.org/content/10.64898/2026.11.20.768063v1?rss=1) — score: 0.800
+- [ ] [Distance‐ and Direction‐Dependent Effects of Macroalgae on Early Epilithic Bacterial Assemblages and Coral Settlement Processes](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70476?af=R) — score: 0.800
+- [ ] [Experimental evidence that organo-mineral interactions regulate dissolved organic matter composition and lability across permafrost landscapes of northwestern Canada](https://doi.org/10.5194/bg-23-8617-2026) — score: 0.800
+- [ ] [Migration Load, Competition and Metabolic Trade‐Offs Shape Spatial Divergence Through Eco‐Evolutionary Dynamics](https://onlinelibrary.wiley.com/doi/10.1111/mec.70656?af=R) — score: 0.800
+- [ ] [Spectral tuning of proton-pumping rhodopsins underscores distinct light adaptations in polar diatoms](https://www.biorxiv.org/content/10.64898/2026.11.24.768933v1?rss=1) — score: 0.800
+- [ ] [Nutrient and host availability drive the evolution of viral plasticity](https://www.biorxiv.org/content/10.64898/2026.11.24.768896v1?rss=1) — score: 0.800
+- [ ] [Anoxic Bottom Waters of Lakes are Global Hotspots of Methane and Carbon Dioxide Accumulation](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GB009106?af=R) — score: 0.800
+- [ ] [Dynamics and Driving Factors of Carbon Sources and Sinks in the Bohai and Yellow Seas Over the Past Two Decades](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024833?af=R) — score: 0.800
+- [ ] [SWOT's High‐Resolution Observations Reveal Smaller, Stronger Eddies Across Multiple Ocean Regions](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123665?af=R) — score: 0.800
+- [ ] [Topographic Confinement in the Western Pacific Creates a Vertical Conduit for Deep‐Ocean Oxygen and PMOC Closure](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125195?af=R) — score: 0.800
+- [ ] [Last glacial North Pacific oxygenation due to North Atlantic circulation changes](https://www.nature.com/articles/s41561-026-02122-x) — score: 0.700
+- [ ] [Two CntT methyltransferases from Actinosynnema mirum and Pseudomonas aeruginosa reveal conserved opine-type metallophore methylation but divergent biological roles](https://www.biorxiv.org/content/10.64898/2026.11.22.768471v1?rss=1) — score: 0.700
+- [ ] [Coastal Eddies as vectors for connectivity during the summer in the Levantine Sea](https://doi.org/10.5194/os-22-3835-2026) — score: 0.700
+- [ ] [Oceanographic Process Along the Cabo de Hornos Current and Patagonian Continental Shelf](https://www.sciencedirect.com/science/article/pii/S0079661126001977?dgcid=rss_sd_all) — score: 0.700
+- [ ] [Biocrust Type Modulates Soil Multifunctionality and Microbial Responses to Long‐Term Nitrogen Addition](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70501?af=R) — score: 0.700
+- [ ] [Diagnosing Upper‐Ocean Vertical Exchange From SWOT Sea Surface Height via Knowledge Distillation](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123168?af=R) — score: 0.700
+- [ ] [Coral monitoring with environmental DNA captures community restructuring after mass bleaching mortality](https://www.biorxiv.org/content/10.64898/2026.11.24.769030v1?rss=1) — score: 0.700
+- [ ] [Belowground Herbivory Shapes Carbon Release from Tree Roots and Its Retention in Soil](https://www.biorxiv.org/content/10.64898/2026.11.25.768934v1?rss=1) — score: 0.700
+- [ ] [The Impact of Marasmius oreades Fairy Rings on Soil Physicochemical Properties and the Microbiome](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70505?af=R) — score: 0.700
+- [ ] [Genome-guided identification and functional characterization of carbonyl reductases from Parathermosynechococcus lividus PCC 6715](https://www.nature.com/articles/s41598-026-82255-6) — score: 0.700
+- [ ] [Viral-bacterial arms race in the marine sponge Halichondria panicea](https://www.biorxiv.org/content/10.64898/2026.11.26.769407v1?rss=1) — score: 0.700
+- [ ] [Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124374?af=R) — score: 0.700
+- [ ] [Evidence of widespread balancing selection in a bacterial pangenome](https://www.biorxiv.org/content/10.64898/2026.11.28.769857v1?rss=1) — score: 0.700
+- [ ] [Geomicrobiology of small primary and secondary lava caves at Capulin Volcano National Monument, NM, USA](https://www.biorxiv.org/content/10.64898/2026.11.27.769469v1?rss=1) — score: 0.700
+- [ ] [Resistance evolution in a single species reorganizes community responses across a resource-antibiotic landscape](https://www.biorxiv.org/content/10.64898/2026.11.20.768032v1?rss=1) — score: 0.600
+- [ ] [Biotic interactions buffer the effects of biodiversity loss on ecosystem functioning](https://www.biorxiv.org/content/10.64898/2026.11.20.768031v1?rss=1) — score: 0.600
+- [ ] [Complementary roles among traits in community assembly processes of benthic foraminifera](https://www.biorxiv.org/content/10.64898/2026.11.19.767260v1?rss=1) — score: 0.600
+- [ ] [Cascading negative feedbacks stemming from marine heatwaves erode coral reef resilience](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70586?af=R) — score: 0.600
+- [ ] [PAannotate: Software for Exploring Pseudomonas aeruginosa Gene-Expression Associations from Transcriptomic Data](https://www.biorxiv.org/content/10.64898/2026.11.24.768722v1?rss=1) — score: 0.600
+- [ ] [Scales of Baroclinic Instability in a Submesoscale‐Permitting Simulation of the North Atlantic Ocean](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL121219?af=R) — score: 0.600
+- [ ] [A Method to Correct Internal Standard Normalization Errors in Sequencing Data](https://www.biorxiv.org/content/10.64898/2026.11.23.768725v1?rss=1) — score: 0.600
+- [ ] [Cyclone–Anticyclone Asymmetry of Submesoscale Coherent Vortices Near the Mid‐Atlantic Ridge](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024693?af=R) — score: 0.500
+- [ ] [Conserved Transcriptomic Heat Stress Response Signatures in Coral Recruits From Crosses of Thermally Distinct Broodstock](https://onlinelibrary.wiley.com/doi/10.1111/mec.70622?af=R) — score: 0.500
+- [ ] [Deciphering the replication-division coordination in <i>E. coli</i>: A unified mathematical framework for systematic model comparison](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014907) — score: 0.500
+- [ ] [Ecological and evolutionary dynamics of chlamydiae endosymbionts in social amoeba host communities](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wrag233/9002178?rss=1) — score: 0.500
+- [ ] [Liberation of galactose from lactose by gut microbial β-galactosidase prevents uterine bacterial infection](https://academic.oup.com/ismej/article/doi/10.1093/ismejo/wraf185/8238457?rss=1) — score: 0.500
+- [ ] [Canyon‐Trapped Topographic Rossby Waves and Their Role in Antarctic Bottom Water Formation off Cape Darnley](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126492?af=R) — score: 0.500
+- [ ] [Rapid development of E. coli resistance to Bdellovibrio predation during short-term co-culture](https://www.biorxiv.org/content/10.64898/2026.11.23.768573v1?rss=1) — score: 0.500
+- [ ] [Enzymatic reactions adapted to make ‘living’ chains of sugars](https://www.nature.com/articles/d41586-026-03382-8) — score: 0.500
+- [ ] [Eight Unique, Novel Pseudoxanthomonas and Pseudomonas Bacteriophages Provide First Insight Into the Viral Ecology of Agaricus bisporus Mushroom Compost](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70506?af=R) — score: 0.500
+- [ ] [Net primary and export production in the tropical Indian Ocean](https://www.sciencedirect.com/science/article/pii/S0967064526001384?dgcid=rss_sd_all) — score: 0.500
+- [ ] [Exchange between ocean and Greenland fjords regulated by recirculating meltwater in glacial troughs](https://www.nature.com/articles/s41561-026-02147-2) — score: 0.500
+- [ ] [Mapping unsolved lipidomes accelerates lipid discovery in major bacterial pathogens](https://www.nature.com/articles/s41564-026-02525-x) — score: 0.500
+- [ ] [Lateral interactions between antiparallel filaments drive self-assembly of the FtsZ ring in bacterial cell division](https://www.biorxiv.org/content/10.64898/2026.11.24.769015v1?rss=1) — score: 0.500
+- [ ] [Co-occurring seagrass and macroalgae foundation species differentially support fauna through multiple pathways](https://www.int-res.com/abstracts/meps/v799/p1-15/) — score: 0.500
+- [ ] [Transitory Invasion Graphs](https://www.biorxiv.org/content/10.64898/2026.11.24.768834v1?rss=1) — score: 0.500
+- [ ] [Resonance-organized phase-locking, extinction and phase-dependent rescue in periodically forced populations with delayed Allee effects](https://www.biorxiv.org/content/10.64898/2026.11.23.767764v1?rss=1) — score: 0.500
+- [ ] [Along‐Stream Changes and Seasonality in Denmark Strait Overflow Water Properties: Insights From Novel Oxygen Observations in the Irminger Sea](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024184?af=R) — score: 0.500
+- [ ] [Mixing regimes of the world's lakes](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70562?af=R) — score: 0.500
+- [ ] [A subtropical cyclopoid copepod can increase body size and maintain exoskeleton formation under ocean acidification and warming](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70564?af=R) — score: 0.500
+- [ ] [From Substrate to Short Chain Fatty Acids: An In Vitro Investigation of Bacterial Dynamics in the Porcine Colon using the Modified Hohenheim Gas Test](https://www.biorxiv.org/content/10.64898/2026.11.26.769249v1?rss=1) — score: 0.500
+- [ ] [Atmospheric Quasi‐Biweekly Oscillations Induce Marine Heatwaves in the Taiwan Strait](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127379?af=R) — score: 0.500
+- [ ] [Can we infer mechanisms governing PMF generation and partitioning from existing experimental data? A model-based identifiability analysis](https://www.biorxiv.org/content/10.64898/2026.11.23.767962v1?rss=1) — score: 0.500
+- [ ] [Defining and Characterizing the Accessory Genome of the Virulent Vibriophage ICP1](https://www.biorxiv.org/content/10.64898/2026.11.26.769439v1?rss=1) — score: 0.500
+- [ ] [Cyanobacteria‐Based Seed Coatings Enhance Resource‐Use Efficiency, Yield and Quality Traits in Direct Seeded and Transplanted Rice](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70464?af=R) — score: 0.500
+- [ ] [Oral microbiome and DNA virome profiling in pigs reveals age-associated dynamics and extracellular recovery of Streptococcus suis-associated phage lineages](https://www.biorxiv.org/content/10.64898/2026.11.21.768310v1?rss=1) — score: 0.400
+- [ ] [Integrative structural biology of a giant marine virus reveals architectural and functional complexity beyond icosahedral symmetry](https://www.biorxiv.org/content/10.64898/2026.11.16.766480v1?rss=1) — score: 0.400
+- [ ] [The identification of 110 novel Mycobacterium species within 57,974 UK Health Security Agency clinical samples](https://www.biorxiv.org/content/10.64898/2026.11.19.767610v1?rss=1) — score: 0.400
+- [ ] [Effects of enhanced rock weathering on soil gas fluxes across UK land uses](https://doi.org/10.5194/bg-23-8577-2026) — score: 0.400
+- [ ] [Isotope niches differ ontogenetically among key rocky reef predators](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70559?af=R) — score: 0.400
+- [ ] [Tree roots drive POM losses and transient MAOM gains across AM and ECM stands](https://www.biorxiv.org/content/10.64898/2026.11.13.766288v1?rss=1) — score: 0.400
+- [ ] [Skillful Global Ocean Emulation and the Role of Correlation‐Aware Loss](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125225?af=R) — score: 0.400
+- [ ] [Elucidating and Overcoming Lignin-Mediated Growth Suppression in Anaerobic Fungi](https://www.biorxiv.org/content/10.64898/2026.11.26.769390v1?rss=1) — score: 0.400
+- [ ] [From Persistence to Prevention: A Holistic Review of Microplastics Sources, Impacts and Mitigation](https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70473?af=R) — score: 0.400
+- [ ] [A Pan‐Antarctic Observational Assessment of Eddy‐Flux Energy Partitioning](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024520?af=R) — score: 0.400
+- [ ] [Systematic discovery of plasmid-dependent inoviruses highlights broad infectivity across divergent IncF plasmids](https://www.biorxiv.org/content/10.64898/2026.11.23.768622v1?rss=1) — score: 0.400
+- [ ] [Advancing Cyanobacterial Toxin Monitoring Capacity: A Large-Scale Multi-Year Comparison of ELISA, LC-MS/MS, and qPCR in Temperate Waters](https://www.biorxiv.org/content/10.64898/2026.11.26.769442v1?rss=1) — score: 0.400
+- [ ] [A controlled imaging dataset of bacterial colonies across multiple species and culture media](https://www.nature.com/articles/s41598-026-80410-7) — score: 0.400
+- [ ] [Molecular Plasticity Contributes to Thermal Resilience in Two Coastal Fish Species](https://onlinelibrary.wiley.com/doi/10.1111/mec.70670?af=R) — score: 0.300
+- [ ] [Forecasts for 80% of wild populations and communities predict no change, and why](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70633?af=R) — score: 0.300
+- [ ] [Climate‐associated reductions in water volume alter bottom‐up and top‐down processes in a fishless Amazonian pond](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70593?af=R) — score: 0.300
+- [ ] [Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014929) — score: 0.300
