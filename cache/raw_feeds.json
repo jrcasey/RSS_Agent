@@ -3028,5 +3028,563 @@
     "title": "CrowNet 2.0: automated tree canopy monitoring system",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770768v1?rss=1",
     "content": "Continuous monitoring of tree canopy structure and phenology is central for a wide range of studies. While satellite remote sensing provides repeated information for large spatio-temporal applications, field repeat photography allows collecting information at finer spatial and temporal scales, being suitable for continuous canopy monitoring at tree to stand level. Recent studies pointed out that below-canopy continuous photography can provide a cheap, simple and flexible solution for short- to medium-term monitoring, compared to above-canopy phenocams, avoiding the need of tall towers for installing cameras. An example is the CrowNet system, which is based on repeat daily canopy monitoring using time-lapse camera traps. However, the main limitations of CrowNet and similar below-canopy camera systems are the need to improve the weatherproofing camera system, the automation in screening procedure, and the implementation of an online transmission protocol for remotely-check data acquisition, storage and maintenance, while allowing remote processing of the images. In this contribution we introduced the CrowNet 2.0 system, which is based on upward-looking webcams. Cameras are protected by a weatherproof hemispherical dome and are continuously power- and internet-supplied. Images are automatically collected at 30 min intervals, stored locally in a local storage, and transmitted, via secure file transfer protocol, to a remote backup storage. Images were thus automatically processed using a batch R routine, which can be programmed through a graphical user interface dashboard, which also allows real-time monitoring, remote control and maintenance of the monitoring system. We illustrated the use of CrowNet 2.0 in a mountainous beech forest site in Central Apennines, Italy, which has been monitored since July 2025. Raw daily images were quality-checked using three automated procedures, implemented in the R processing routine; this allows to isolate most of the data variability due to poor image acquisition and processing (blurriness, uneven sky or bad weather conditions), resulting in smoother daily time series, from which clear phenological transitions (start and end of season) were inferred by fitting continuous phenological curves. We concluded that CrowNet 2.0 provides a robust, reliable and automated framework for daily canopy monitoring, overcoming most of the previous limitations of below-canopy continuous monitoring methods, which makes this system suitable for operational tree canopy phenology monitoring."
+  },
+  {
+    "id": "cfbce92caf2ff7e0",
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0079661126002077?dgcid=rss_sd_all",
+    "content": "<p>Publication date: January 2027</p><p><b>Source:</b> Progress in Oceanography, Volume 250</p><p>Author(s): </p>"
+  },
+  {
+    "id": "c793e2c3f4a1a929",
+    "title": "Corrigendum to \u201cBuried secrets: What otoliths tell us about sandeel (<em>Ammodytes marinus</em>) connectivity and movements\u201d [Prog. Ocean. 103814 (2026) 1\u201336/25803 (2025)]",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0079661126001898?dgcid=rss_sd_all",
+    "content": "<p>Publication date: Available online 3 December 2026</p><p><b>Source:</b> Progress in Oceanography</p><p>Author(s): Karin H\u00fcssy, Ole Henriksena, Asbj\u00f8rn Christensen, Tonny Bernt Thomsen, Benjamin Heredia, Peter J. Wright, Maria Kr\u00fcger-Johnsen, Hans Jakob Olesen, Eva Maria Pedersen, Mikael van Deurs, Claus Reedtz Sparrevohn, Henrik Mosegaard</p>"
+  },
+  {
+    "id": "70701ddc3cf33f41",
+    "title": "Author Correction: Delayed electron\u2013hole recombination in a pseudo-direct semiconductor",
+    "link": "https://www.nature.com/articles/s41586-026-11503-6",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a></p>Author Correction: Delayed electron\u2013hole recombination in a pseudo-direct semiconductor"
+  },
+  {
+    "id": "59781abffc332f7d",
+    "title": "What\u2019s going on with AI and Internet encryption?",
+    "link": "https://www.nature.com/articles/d41586-026-03989-x",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a></p>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography."
+  },
+  {
+    "id": "63b7243468fea63e",
+    "title": "A rare runaway pulsar hurtles away from home",
+    "link": "https://www.nature.com/articles/d41586-026-03915-1",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a></p>A supernova propelled the object at such a high speed that it escaped its stellar habitat \u2014 and earned the nickname Speedy."
+  },
+  {
+    "id": "bdebcb6317bc46ad",
+    "title": "\u2018Exciting times\u2019: stem-cell treatments for heart failure show promise",
+    "link": "https://www.nature.com/articles/d41586-026-03930-2",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a></p>Race to develop engineered tissue for damaged hearts heats up."
+  },
+  {
+    "id": "03a0a092e1cb76eb",
+    "title": "Why AI alone can\u2019t end language inequality in science",
+    "link": "https://www.nature.com/articles/d41586-026-03959-3",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03959-3\">doi:10.1038/d41586-026-03959-3</a></p>Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it."
+  },
+  {
+    "id": "91f7b01e8563b008",
+    "title": "What the world\u2019s biggest AI research conference reveals about the future of the field",
+    "link": "https://www.nature.com/articles/d41586-026-02726-8",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a></p>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared."
+  },
+  {
+    "id": "7e7a3caca35b0baa",
+    "title": "\u2018Academic locusts\u2019 are swarming conference lunch tables. But are they listening to the lectures?",
+    "link": "https://www.nature.com/articles/d41586-026-03759-9",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03759-9\">doi:10.1038/d41586-026-03759-9</a></p>Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend."
+  },
+  {
+    "id": "ac41337b25a36ad9",
+    "title": "The super El Ni\u00f1o is peaking \u2014 forecasts for 2027 are ominous",
+    "link": "https://www.nature.com/articles/d41586-026-03976-2",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03976-2\">doi:10.1038/d41586-026-03976-2</a></p>The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs."
+  },
+  {
+    "id": "2f197e787c88c878",
+    "title": "The suns of Jupiter",
+    "link": "https://www.nature.com/articles/d41586-026-03526-w",
+    "content": "<p>Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a></p>Gas pressure."
+  },
+  {
+    "id": "6041d2ac6d361293",
+    "title": "Kin selection as a modulator of human handedness: non-autosomal inheritance",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0022519326002833?dgcid=rss_sd_all",
+    "content": "<p>Publication date: Available online 4 December 2026</p><p><b>Source:</b> Journal of Theoretical Biology</p><p>Author(s): Bing Dong, Silvia Paracchini, Andy Gardner</p>"
+  },
+  {
+    "id": "80c893ffbf3e63fb",
+    "title": "Soil Microbial Community Assembly in Nvshan Volcanic Ecosystems: Insights from Vegetation-Driven Differences in Taxonomic Composition and Co-occurrence Networks",
+    "link": "https://academic.oup.com/femsle/advance-article/doi/10.1093/femsle/fnag098/9190621?rss=1",
+    "content": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Volcanic ecosystems are model systems for microbial assembly, given their distinct environmental filters and simplified ecology. This study systematically compared microbial diversity, co-occurrence network architecture, and ecosystem multifunctionality between vegetated and non-vegetated zones within a volcanic landscape. Soils in vegetated areas showed significantly elevated levels of soil organic carbon and alkaline available phosphorus, along with increased fungal richness. In contrast, bacterial \u03b1-diversity remained statistically similar across the vegetated and non-vegetated zones. The absolute abundance of the <span style=\"font-style: italic;\">cbbL</span> gene differed substantially between locations (<span style=\"font-style: italic;\">P</span>\u00a0&lt;\u00a00.0001), while the <span style=\"font-style: italic;\">phoD</span> gene abundance varied to a lesser extent (0.01\u00a0&lt;\u00a0<span style=\"font-style: italic;\">P</span>\u00a0&lt;\u00a00.05). Core microbial assemblages were dominated by fungal phyla such as <span style=\"font-style: italic;\">Ascomycota</span> and <span style=\"font-style: italic;\">Basidiomycota</span>, and bacterial phyla including <span style=\"font-style: italic;\">Actinomycetota</span> and <span style=\"font-style: italic;\">Pseudomonadota</span>, with key genera comprising <span style=\"font-style: italic;\">Neocosmospora, Corticiales_gen._incertae_sedis, norank_o_Gaiellales</span>, and <span style=\"font-style: italic;\">norank_o_Vicinamibacterales</span>. Differential abundance analysis identified a greater number of microbial biomarkers in vegetated areas. Co-occurrence network analysis revealed higher topological complexity in fungal networks from vegetated areas, whereas bacterial networks in non-vegetated areas exhibited higher node and edge connectivity. Soil organic carbon was established as the dominant environmental driver of microbial community composition. These findings highlight the importance of vegetation in mediating microbial community assembly through nutrient dynamics in volcanic environments.</span>"
+  },
+  {
+    "id": "badefae984edfd34",
+    "title": "Survival of the least productive: reconsidering approaches to limit evolution in biomanufacturing",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0958166926001618?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 103</p><p>Author(s): Felicia G Guagliardo, Abigail P Spangler, Bradley W Biggs</p>"
+  },
+  {
+    "id": "6a2754fca8e69d54",
+    "title": "Bacterial biofilms and the gut\u2013brain axis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S095816692600159X?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 103</p><p>Author(s): Julian Ananyev, Arthur Prindle</p>"
+  },
+  {
+    "id": "2960b030ef36099e",
+    "title": "Computational tools for understanding and engineering microbiomes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0958166926001606?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 103</p><p>Author(s): Haixing Piao, Patrick F Suthers, Thomas C Willis, Costas D Maranas</p>"
+  },
+  {
+    "id": "701e6ea9c42b6a5b",
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0958166926001722?dgcid=rss_sd_all",
+    "content": "<p>Publication date: December 2026</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 102</p><p>Author(s): </p>"
+  },
+  {
+    "id": "1fdd188f9c67b496",
+    "title": "Six decades of observations-based global air-sea CO2 flux variability: synchronous decadal signals in the tropical Pacific and Southern Ocean",
+    "link": "https://doi.org/10.5194/bg-23-8779-2026",
+    "content": "<b>Six decades of observations-based global air-sea CO2 flux variability: synchronous decadal signals in the tropical Pacific and Southern Ocean</b><br />\n                    Suki C. K. Wong, Galen A. McKinley, Richard Seager, Tess Wei-Ping Jacobson, Amanda R. Fay, \u00d6zg\u00fcr G\u00fcrses, Nicolas Gruber, Tatiana Ilyina, Tereza Jarnikova, Laure Resplandy, J\u00f6rg Schwinger, and Roland S\u00e9f\u00e9rian<br />\n                        Biogeosciences, 23, 8779\u20138801, https://doi.org/10.5194/bg-23-8779-2026, 2026<br />\n                        The ocean absorbs nearly a third of human-made carbon dioxide, slowing climate change, but this uptake varies from decade to decade for reasons not fully understood. Using a 66-year record combining ocean measurements with models, we found that the tropical Pacific and Southern Ocean drive these changes together, in step with Pacific climate patterns. The weak uptake of the 1990s was a return to 1960s and 1970s levels, so shorter records can mistake natural swings for long-term change."
+  },
+  {
+    "id": "e4d2b96bfb9c1849",
+    "title": "A Changepoint in Carbon Cycle Trends Within a Temperate Deciduous Forest Is Associated With Increasing Water Stress, Decreasing Canopy Nitrogen, and Changing Phenology",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG009860?af=R",
+    "content": "Abstract\nUnderstanding long\u2010term controls on the carbon balance of forests is critical for predicting ecosystem responses to future climate change. We analyzed one of the longest existing forest\u2010atmosphere carbon flux data sets (1993\u20132023) from Harvard Forest, Massachusetts, USA, to evaluate mechanisms driving multidecadal patterns and trends in carbon dynamics. Our analysis revealed a distinct changepoint in annual carbon flux patterns in 2009\u20132011 that coincided with shifts in photosynthetic, biochemical, and phenological processes. Despite increasing precipitation over the study period, we observed decreased moisture availability for trees that coincided with a decline in instantaneous rates of summertime carbon dioxide uptake, reduced canopy conductance, and lower rates of gross primary productivity (GPP); the observed decline in maximum canopy photosynthetic capacity alone accounted for approximately 69% of the observed decline in GPP, directly linking canopy\u2010scale physiology to the ecosystem\u2010scale carbon flux changepoint. These findings challenge previously established frameworks that connect warming\u2010driven phenological shifts with enhanced carbon uptake in temperate broadleaved forests. The implications of these findings are substantial, since shorter\u2010term studies and current models have failed to detect instabilities and changepoints in the carbon balance at this site and others, highlighting critical gaps in our predictive capacity for future climate change. Our results emphasize the irreplaceable value of sustained, site\u2010based ecosystem\u2010atmosphere flux monitoring, where temporal depth is essential for identifying decadal\u2010scale changes, and non\u2010linear responses in carbon dynamics that emerge only over uninterrupted, extended observation periods."
+  },
+  {
+    "id": "1109879a2d084831",
+    "title": "A Vegetation\u2010Based Modeling Framework for Estimating Ecosystem Respiration Across Land Uses",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG010097?af=R",
+    "content": "Abstract\nEcosystem respiration (Reco $\\text{Reco}$) refers to all types of carbon emissions, including soil and plant respiration. Reco $\\text{Reco}$ is commonly estimated by using a temperature\u2010based partitioning method. However, these methods often overlook structural constraints governing Reco $\\text{Reco}$ activation across different land uses. In this study, we proposed a new modeling framework for estimating ecosystem respiration using representative reference ecosystem respiration (RecoBase $\\text{Rec}{\\mathrm{o}}_{\\text{Base}}$) and three meteorological factors (soil temperature, soil moisture, and shortwave incoming radiation). RecoBase $\\text{Rec}{\\mathrm{o}}_{\\text{Base}}$ was derived from minimum ecosystem respiration and corresponding LAI data across 79 AmeriFlux sites representing cropland, forest, and grassland ecosystems. Estimated Reco $\\text{Reco}$ was benchmarked against Reco $\\text{Reco}$ values derived from Net Ecosystem Exchange (NEE)\u2014MODIS derived Gross Primary Production (GPPMODIS $\\text{GP}{\\mathrm{P}}_{\\text{MODIS}}$). We evaluated the performance of the newly proposed model (RecoNew $\\text{Rec}{\\mathrm{o}}_{\\text{New}}$) by comparing it with the existing temperature\u2010based model (RecoT $\\text{Rec}{\\mathrm{o}}_{T}$). The proposed model (RecoNew $\\text{Rec}{\\mathrm{o}}_{\\text{New}}$) reduced RMSE by 24%\u201330% in forests and grasslands in comparison to the temperature\u2010based model (RecoT $\\text{Rec}{\\mathrm{o}}_{T}$). RecoNew $\\text{Rec}{\\mathrm{o}}_{\\text{New}}$ suppressed the overestimation of Reco $\\text{Reco}$ in forests and grasslands, but not significantly in croplands. Furthermore, the new modeling framework revealed the land use\u2010dependent activation thresholds and coupling structures among governing factors. Forest ecosystems showed a stronger coupling relationship between soil temperature and moisture, whereas croplands required higher environmental conditions to reach saturation. In addition, model performance highlighted the importance of processes linked to management practices alongside meteorological governing factors to accurately estimate Reco $\\text{Reco}$ in croplands. Overall, the newly proposed modeling framework will enable the estimation of the distribution of ecosystem respiration at regional to continental scales."
+  },
+  {
+    "id": "f5dc54a32d40adf9",
+    "title": "Scaling Biodiversity Science With an Unprecedented Collection of Field, Imaging Spectroscopy, Thermal, and LiDAR Data Sets From the BioSCape Airborne Campaign",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG009974?af=R",
+    "content": "Abstract\nTo understand what generates and maintains patterns of biodiversity, we must first map these patterns. Mapping biodiversity patterns across space and time cannot be done with field observations alone; these need to be integrated with scalable remote sensing data. Here, we present such an integrated data set collected during the Biodiversity Survey of the Cape (BioSCape) campaign in 2023 in the Greater Cape Floristic Region, South Africa. This data set contains open\u2010access airborne imaging spectroscopy and LiDAR remote sensing acquisitions along with field biodiversity measurements from terrestrial, inland water, and coastal ecosystems. We present the airborne instruments, the campaign's concept of operations, and the data acquired. BioSCape's imaging spectroscopy data set, collected using NASA's Airborne Visible/Infrared Imaging Spectrometer\u2010Next Generation (AVIRIS\u2010NG) and Portable Remote Imaging Spectrometer (PRISM) sensors, contains measurements from the ultraviolet (350\u00a0nm) to the short\u2010wave infrared (2,500\u00a0nm) range and covers >53,200\u00a0km2. Across this area, NASA's Hyperspectral Thermal Emission Spectrometer (HyTES) acquired >32,200\u00a0km2 of thermal infrared data (7,500\u201312,000\u00a0nm), whereas NASA's Land, Vegetation, and Ice Sensor (LVIS) acquired >43,000\u00a0km2 of full waveform LiDAR data (at 1,064\u00a0nm) and the South African Environmental Observation Network's (SAEON) ELMAP\u2010V instrument acquired 177\u00a0km2 of point return LiDAR data. Accompanying the airborne data are field observations from 4 inland water bodies, 3 marine bays, 15 kelp forests, 4 estuaries, 36 environmental DNA sites, >500 acoustic surveys, and >1,300 vegetation plots across 42 vegetation types. BioSCape's open\u2010access data offer ample opportunity to develop and test methods for monitoring biodiversity at scale."
+  },
+  {
+    "id": "40fca8a93d644902",
+    "title": "Divergent Drivers of Soil Microbial Functional Potential and Expression Revealed by DNA\u2010 and RNA\u2010Based Meta\u2010Omics",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70695?af=R",
+    "content": "ABSTRACT\nDNA\u2010based approaches such as metagenomics are widely used to infer soil microbial community structure and function, but they cannot distinguish between genetic potential and active gene expression. This distinction is critical because ecosystem processes are driven by actively expressed genes rather than the full genetic repertoire. Metatranscriptomics data (RNA\u2010based) offer insights into the transcriptional activity of microbes. Yet, the integration of meta\u2010omics remains underutilized in ecological studies, and the environmental regulation of functional potential versus activity remains poorly resolved. We jointly analysed soil metagenomic and metatranscriptomic datasets from 21 urban forest restoration sites spanning broad environmental gradients. We assessed environmental associations with potential (DNA) and realized (RNA) functional diversity and variation in RNA:DNA\u2010based relative abundance ratios across functional groups. Taxonomic overlap between metagenomes and metatranscriptomes was high (97%), whereas functional overlap was low (31%), with weak correlations in relative functional abundances. Functional beta diversity was substantially higher in metatranscriptomes than in metagenomes and was influenced by different environmental variables: Soil temperature explained variation in DNA\u2010based functional dissimilarity, while soil moisture explained RNA\u2010based variation. Ratios of metatranscriptomic to metagenomic gene abundances varied significantly along environmental gradients, exhibiting predominantly negative associations with soil moisture and positive relationships with pH, nitrogen availability and soil temperature. Our results demonstrate a clear decoupling between functional potential and transcriptional activity in soil microbial communities. These findings highlight that DNA\u2010based data alone may poorly reflect ecosystem processes and demonstrate the value of integrating meta\u2010omics approaches to understand microbial responses to environmental gradients."
+  },
+  {
+    "id": "6771306636b15a92",
+    "title": "Evidence of recent declines in flower flies (Diptera: Syrphidae) across North America",
+    "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70589?af=R",
+    "content": "Abstract\nStrong evidence of declines in well\u2010studied insect pollinators such as bees, butterflies, and moths highlights an urgent need to assess large\u2010scale population trends in other important groups. Syrphids (also known as flower flies or hover flies) are among the most common pollinators of major crops after bees but are underrepresented in conservation research. Here, we leverage 138,112 digitized museum and biological collection records to estimate occupancy changes in 318 syrphid species across Canada and the United States over 120\u2009years (1900\u20132020) using a Bayesian multispecies occupancy model. We found strong support for recent overall declines in syrphid occupancy, with a mean across\u2010species decline of 10.4% when comparing the period of 1961\u20131990 with 1991\u20132020. However, we found little support for overall change over the full 120\u2010year period. Over the recent decades, 20% of species exhibited strongly supported declines, while 5% of species exhibited strongly supported increases. Declines were more likely for species with smaller body size and predatory larvae. Future work should examine the effect of climate and land use changes on occupancy trends, and identify/digitize the millions of specimens that remain in collections. Ultimately, the evidence of recent declines warrants further efforts to monitor and conserve North American syrphids."
+  },
+  {
+    "id": "f6df5a84768f23e6",
+    "title": "Disturbance provides limited respite for native fish against invaders",
+    "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/fee.70092?af=R",
+    "content": "Understanding how flow\u2010related disturbance regimes influence species interactions is critical for conserving species in freshwater ecosystems, where both flow alteration and invasive species pose major threats. Using 30 years of sampling data from a well\u2010studied river system in Aotearoa New Zealand, we applied empirically parameterized Lotka\u2013Volterra competition models across a gradient of disturbance regimes to assess the potential for coexistence between threatened native galaxiids and non\u2010native invasive trout. Our models suggest trout dominate under low disturbance regimes, leading to galaxiid extinction. Coexistence peaks at intermediate disturbance regimes, although native fish densities are highly suppressed. Only at high disturbance regimes do native fish prevail, but this outcome is likely contingent on initial abundances (priority effects). Thus, restoration and conservation efforts focused solely on high disturbance habitats without accompanying biological interventions may fail to ensure native fish persistence. Prioritizing such habitats at the expense of others risks misdirecting resources toward suboptimal conditions, particularly under climate change."
+  },
+  {
+    "id": "f20e40b79f4ae11d",
+    "title": "Large\u2010scale fishing ban restores freshwater ecosystems: early evidence from an apex predator",
+    "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/fee.70095?af=R",
+    "content": "Freshwater ecosystems are declining worldwide. To restore Yangtze River fishery resources and aquatic biodiversity, the Government of China implemented the Yangtze River Ten\u2010Year Fishing Ban (TYFB) in 2021. Although early recovery signals have been reported, whether these changes have propagated to higher trophic levels remains unclear. Using the critically endangered Yangtze finless porpoise (Neophocaena asiaeorientalis) as an apex\u2010predator sentinel, we combined quantitative fatty\u2010acid signature analysis with blubber cortisol analysis to assess trophic and physiological responses from 2017 to 2023. Porpoise diets were dominated by carp species (Carassius auratus and Ctenopharyngodon idella) and the anchovy Coilia nasus, which together accounted for 71.35% of the estimated diet. After TYFB implementation, the proportion of carps in the porpoise diet increased while that of C nasus decreased, and the sharpbelly\u2013rosy bitterling (Hemiculter leucisculus and Rhodeus ocellatus) group became an important prey group. Blubber cortisol showed lower post\u2010ban values, indicating a weaker but directionally consistent physiological response. These findings provide early predator\u2010level evidence that the TYFB is reshaping food\u2010web pathways and may support freshwater ecosystem recovery."
+  },
+  {
+    "id": "ed1f20d732017805",
+    "title": "HERITAGE: Hierarchical effects regression with interactions for trait analysis in genetics",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015006",
+    "content": "<p>by Abdoul Oudouss Diakit\u00e9, Anne-Marie Madore, Celia M. T. Greenwood, Catherine Laprise</p>\n\nStandard GWAS marginal models fail to capture indirect genetic effects from relatives. While family-based designs offer a way to study these effects, they often oversimplify familial dependence by modeling it merely as a covariance structure. We propose HERITAGE (<i>Hierarchical Effects Regression with Interactions for Trait Analysis in GEnetics</i>), a novel framework that reinterprets pedigrees as directed networks of intergenerational influence. The model partitions phenotypic variation into direct genetic effects and kinship-weighted ancestral spillover (reflecting genetic nurture). HERITAGE improves both interpretability and statistical efficiency by enforcing hierarchical sparsity: it allows spillover only when a variant also has a direct effect. Theoretical guarantees support its use in high-dimensional settings. Simulations demonstrate superior prediction performance and variable selection compared to penalized linear mixed models. In the Saguenay\u2013Lac-Saint-Jean asthma family cohort, HERITAGE increases prediction performance of the methacholine concentration (mg/mL) inducing a 20% decrease in forced expiratory volume in 1 s (PC<sub>20</sub>), a response associated with airway hyper-responsiveness, and distinguishes direct from indirect genetic pathways."
+  },
+  {
+    "id": "05b7989fcad55c95",
+    "title": "Season-specific influenza transmission dynamics before and after the COVID-19 pandemic in the Republic of Korea: An ensemble Kalman filter approach",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014992",
+    "content": "<p>by Wasim Abbas, Yeonsu Lee, Sangil Kim, Yongin Choi, Hyojung Lee</p>\n\nInfluenza transmission varies across epidemic seasons, and these seasonal patterns may have been altered during and after the coronavirus disease 2019 (COVID-19) pandemic. Although absolute humidity (AH) is widely recognized as an important climatic driver of influenza transmission, climatic variation may not fully explain seasonal changes in transmission under changing epidemiological conditions. This study developed a susceptible-exposed-infectious-recovered transmission model that incorporates AH as a climatic factor and a periodic forcing component to examine influenza transmission dynamics in the Republic of Korea. We analyzed the 2016\u201317 and 2017\u201318 seasons as pre-COVID-19 seasons and 2022\u201323 as a post-COVID-19 season. Model parameters were estimated using the least-squares method (LSM) and the ensemble Kalman filter (EnKF). Compared with the AH-driven baseline formulation, the proposed formulation yielded lower root mean square error (RMSE) values across all three seasons, with reductions of 3.4%\u201330.2% under LSM and 31.7%\u201355.8% under EnKF. Within the proposed formulation, the EnKF further improved the in-sample fit, with RMSE reductions exceeding 80% and R2 values above 0.99 across all seasons. Across the three seasons, the 2022\u201323 season had the longest cumulative period during which the effective reproduction number exceeded 1 (Re(t)>1), at 19.4 weeks compared with 17.4 and 14.6 weeks in 2016\u201317 and 2017\u201318, respectively, despite having the lowest estimated maximum transmission potential (R0,\u00a0max=2.768). These findings highlight differences in maximum transmission potential and the cumulative duration of effective transmission between influenza seasons before and after the COVID-19 pandemic and may support influenza surveillance and preparedness under changing epidemiological conditions."
+  },
+  {
+    "id": "4b40afabf0383d9c",
+    "title": "Itaconate restrains microgliosis to limit neuropathology across multiple mouse models of brain injury and neurodegeneration",
+    "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004139",
+    "content": "<p>by Lin-Xing Wei, Hai-Ning Wang, Meng-Nan Hu, Fang Yuan, Shuang-Yi Hu, Ru-Fei Lin, Yu-Xuan Li, Simin Bi, Cheng Zhang, Jinye Zhang, Yiping Sun, Qing Li, Minbiao Ji, Pu Wang, Wei Hua, Kun-Liang Guan, Yue Xiong, Dan Ye, Lei-Lei Chen</p>\n\nMicroglial proliferation and activation are hallmark features of diverse neurodegenerative disorders. While a transient, tightly regulated microglial response can be protective, sustained microgliosis often drives maladaptive neuroinflammation and neurological decline. Immune-responsive gene 1 (IRG1) encodes aconitate decarboxylase 1 (ACOD1), which catalyzes the production of immunomodulatory metabolite itaconate (ITA). IRG1 has previously been implicated in neuroprotection, but its underlying mechanism remains poorly defined. Here we show that IRG1 is induced following distinct forms of brain injury relevant to human neurodegenerative pathology: exposure to amyloid \u00df (A\u03b2), the myelin-damaging detergent lysolecithin (LPC), and traumatic brain injury (TBI). IRG1 safeguards brain function by restraining microglial and astrocyte proliferation, maintains glial homeostasis, and preserves myelin and neuron integrity. Microglia-specific loss of <i>Irg1</i> leads to sustained gliosis via hyperactivation of the CSF1\u2013CSF1R signaling axis, leading to persistent neurological deficits and exacerbation of Alzheimer\u2019s disease (AD)-like pathology in aged mice with a history of early-life TBI. Mechanistically, ITA suppresses microgliosis and astrogliosis and alleviates post-traumatic neuropathology by inhibiting the DNA demethylase TET2, thereby dampening downstream proinflammatory responses. Collectively, our results identify an IRG1/ITA-dependent homeostatic \u201cbrake\u201d on microglial expansion and define the ITA\u2013TET2\u2013CSF1/CSF1R axis as a potential therapeutic target for improving outcomes following brain injury and related neurodegenerative disorders."
+  },
+  {
+    "id": "6a224512530581f4",
+    "title": "Single-cell atlases of the midgut of four mosquito species reveal novel dengue virus pro-viral host factors in <i>Aedes aegypti</i>",
+    "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004137",
+    "content": "<p>by Shunlong Wang, Ying Huang, Xiaoyu Wang, Qun Wu, Wahid Zaman, Nanjie Ren, Fei Wang, Qian Han, Qiyong Liu, Xiaotian Tang, Yingjun Cui, Zhiming Yuan, Han Xia</p>\n\nMosquitoes are the most important disease vectors, yet single-cell RNA sequencing (scRNA-seq) studies on mosquitoes remain limited. Here, we present single-cell atlases for the midgut across four important species: <i>Aedes aegypti</i>, <i>Ae. albopictus</i>, <i>Culex pipiens pallens</i>, and <i>Cx. tritaeniorhynchus,</i> profiled using microwell-based scRNA-seq. Eight distinct cell types were identified, revealing conservation of transcriptomic signatures at both inter-generic and inter-specific levels, yet marked divergence in cell-type proportions. Using the <i>Ae. aegypti</i>\u2013DENV-2 infection model, a previously uncharacterized infection-associated cluster (SV2/UNC-93) and pro-viral host factors were discovered. Additionally, near-complete viral genomes were recovered from the scRNA-seq data. Together, this study provides a valuable single-cell resource for the mosquito midgut, serving as a reference atlas for mosquito midgut and virus\u2013mosquito interaction studies."
+  },
+  {
+    "id": "999d0aceddb99bc9",
+    "title": "Ankyrin repeat domain dynamics in the SKD3 disaggregase coordinate substrate engagement and refolding",
+    "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004126",
+    "content": "<p>by Seowhang Lee, Dongyoung Kim, Hyunwoo Kim, Hyun Kyu Song, Youngsoo Jun, Hyun-Woo Rhee, Eunhee Kim, Changwook Lee</p>\n\nThe mitochondrial AAA+\u2009ATPase SKD3 plays a crucial role in solubilizing protein aggregates and refolding client proteins in the intermembrane space. Previous cryo-electron microscopy (cryo-EM) studies of human SKD3 revealed a dodecameric assembly stabilized by inter-protomer contacts between ankyrin repeat domains (ARDs), forming a three-layered ring architecture. However, despite these structural insights, how the hexameric nucleotide-binding domain (NBD) ring and ARDs coordinate SKD3-mediated disaggregation and refolding remains unclear. Here, we report crystal structures of zebrafish SKD3 that reveal an unexpected alternative \u201cDown-like\u201d ARD arrangement that may be stabilized by crystal lattice interactions. In this arrangement, the terminal helices of the ARD are rotated by approximately 180\u00b0 relative to their orientation in the previously reported cryo-EM structure, resulting in a marked reorganization of the overall assembly. Combined structural, mutational, and fluorescence resonance energy transfer (FRET) analyses support the functional importance of ARD conformational plasticity and identify P295, a residue uniquely conserved among SKD3 family members, as a key contributor to this flexibility. Cryo-EM analysis of zebrafish SKD3 further reveals conformational heterogeneity in the ARD and adjacent long helix, consistent with their structural flexibility. Although the precise geometry of the crystallographically observed Down-like arrangement in solution remains unresolved, these complementary findings support the existence of ARD conformational dynamics. Notably, hexameric SKD3 retains robust chaperone activity and can refold substrates larger than the proposed dodecameric cavity, suggesting that SKD3 function is not restricted to a rigid cage-encapsulation mechanism. Together, our findings highlight the functional importance of P295-associated ARD plasticity and provide insights into how SKD3 coordinates substrate engagement, disaggregation, and refolding."
+  },
+  {
+    "id": "418157127776f1e8",
+    "title": "Immune protection comes from the brain borders when the periphery fails",
+    "link": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004118",
+    "content": "<p>by Antoine Louveau</p>\n\nThe dura hosts large populations of B cells, including progenitors, yet the response of this immunological niche to peripheral infection has remained unaddressed. A new study in PLOS Biology interrogates the niche-specific response of dural B cells to parasitic infection.\n\nThe dura mater hosts large populations of B cells, including progenitors, yet the response of this immunological niche to peripheral infection remains unaddressed. This Primer comments on a new study in PLOS Biology that interrogates the niche-specific response of dural B cells to parasitic infection."
+  },
+  {
+    "id": "72a7ea821d43e04d",
+    "title": "Oceanic submesoscale processes and their dynamical impacts",
+    "link": "https://www.nature.com/articles/s43017-026-00855-2",
+    "content": "<p>Nature Reviews Earth &amp; Environment, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/s43017-026-00855-2\">doi:10.1038/s43017-026-00855-2</a></p>Oceanic submesoscale processes are key regulators of ocean energy and heat budgets and influence climate-relevant processes. This Review synthesizes understanding of their generation mechanisms, their roles in energy transfer and tracer transport, and their impact on ocean circulation, air\u2013sea interactions and climate variability."
+  },
+  {
+    "id": "16861925ccb9fff8",
+    "title": "Radular wear of a symbiotic hydrothermal vent snail indicates differential levels of mixotrophy across the chemically diverse Mariana back-arc",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0967063726001421?dgcid=rss_sd_all",
+    "content": "<p>Publication date: Available online 3 December 2026</p><p><b>Source:</b> Deep Sea Research Part I: Oceanographic Research Papers</p><p>Author(s): Nova B. Hanson, Keshia M. Noseworthy, Suzanne C. Dufour, Amanda E. Bates</p>"
+  },
+  {
+    "id": "b998cccfe073a622",
+    "title": "Multi-nodal regulation of olfactory dishabituation in <i>Drosophila</i>",
+    "link": "https://elifesciences.org/articles/106322",
+    "content": "Habituation adaptively filters repeated, inconsequential sensory input, while the response to such stimuli re-emerges upon the appearance of novel or salient cues (dishabituation). However, the neural circuits underlying dishabituation remain poorly defined, particularly in the central nervous system. Using <i>Drosophila</i> olfactory habituation to the odorant 3-octanol (OCT), we dissect the circuit basis of intramodal (odor-odor) and cross-modal (footshock-odor) dishabituation. A brief yeast odor puff dishabituates intramodally, whereas footshock dishabituates cross-modally, and neither operates through sensitization. Genetic silencing and optogenetics demonstrate that mushroom body (MB) output drives both forms of dishabituation, with \u03b1\u03b2 and \u03b3 Kenyon cells (KCs) mediating dishabituation, while \u03b1\u2032\u03b2\u2032 KCs mediate habituation. Dopaminergic neurons encode valence, with PAM neurons mediating appetitive, and PPL1 neurons aversive dishabituation, including that triggered by OCT itself. GABAergic neurotransmission from anterior paired lateral (APL) neurons and specific MB output neurons (MBONs) tune the balance between habituation and dishabituation, relaying signals via MBONs to the lateral horn, a proposed decision node. Connectomic analysis reveals inhibitory interactions supporting this balance. Collectively, we reveal a multi-node circuit that dynamically overrides, rather than erases habituation, offering insights into habituation deficits in intellectual disability, autism, and schizophrenia."
+  },
+  {
+    "id": "014744c721c8ff34",
+    "title": "Anthropogenic Aerosols Modulate Pre\u2010Monsoon Extreme Heat in South Asia",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125548?af=R",
+    "content": "Abstract\nSouth Asia experiences both extreme heat and heavy aerosol pollution, while different anthropogenic aerosol species can exert distinct influences on atmospheric temperature. However, their individual roles in modulating extreme heat remain poorly quantified. Using ERA5 and CAMS reanalyses together with CMIP6 AerChemMIP piClim experiments, we quantify relationships between individual aerosol species and maximum temperature across South Asia. We estimate that increases in total anthropogenic aerosols and sulfate during 2003\u20132024 locally masked approximately 1.3 and 0.6\u00a0K of pre\u2010monsoon warming, respectively, in some of the hottest regions of South Asia."
+  },
+  {
+    "id": "c40b74f0ca8174da",
+    "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125422?af=R",
+    "content": "Abstract\nThe future sea level contribution from the loss of buttressing provided by Greenland's remaining ice shelves has not been systematically quantified. We conduct numerical perturbation experiments to assess the dynamic response of the northern Greenland Ice Sheet to ice shelf loss. Under present\u2010day and extreme surface mass balance forcing, control simulations with present\u2010day ice shelf extents are compared to end\u2010member configurations with complete and continuous loss of all floating ice. By omitting melting and calving of grounded ice, we isolate the contribution from the loss of buttressing by floating ice, finding a small additional global mean sea\u2010level rise of \u223c2.5 ${\\sim} 2.5$ mm within a century. However, there is a pronounced dynamic response following ice shelf collapse, with ice flux into the ocean increasing by up to 50% relative to the control. Future research should quantify the additional mass loss from ice\u2010ocean interactions and iceberg calving, and its implications for Greenland's marginal seas."
+  },
+  {
+    "id": "6f920c7e7536ed91",
+    "title": "Measuring Tropospheric Gravity Waves Over Stratocumulus Cloud Decks",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124841?af=R",
+    "content": "Abstract\nInternal gravity waves modulate marine stratocumulus clouds, but subtly, comprising only a small part of the space\u2010time variance in geostationary satellite animations. To isolate them, we apply a two\u2010dimensional continuous wavelet transform that seeks out packets of parallel stripes moving at intrinsic phase velocity sufficiently different from the background wind. This methodology enables both comprehensive regional scanning and high\u2010resolution tracking of individual wave packets. This paper presents a strong event detected in a 3\u2010month data set over the southeast Pacific, traceable back to an upper\u2010tropospheric trough and jet streak in ERA5 reanalysis data. Using the divergence of wind fields from low\u2010cloud tracking, dynamical and optical wave amplitudes can be simultaneously estimated from satellite imagery alone. This capability may shed light on other subtle phenomena, such as vigorous wave sources hidden in cloudy storms and complex geography, and might even become an assimilation\u2010relevant input to weather models."
+  },
+  {
+    "id": "5401d4f8bd4606c1",
+    "title": "Virtual cells need causal data worlds to explore",
+    "link": "https://www.nature.com/articles/s41592-026-03356-8",
+    "content": ""
+  },
+  {
+    "id": "45e42dcd5fd01fe5",
+    "title": "Simulating the cell: from prediction to planning",
+    "link": "https://www.nature.com/articles/s41592-026-03359-5",
+    "content": ""
+  },
+  {
+    "id": "3dd0d7b013b3d700",
+    "title": "Flipping the cell\u2019s circuit breakers",
+    "link": "https://www.nature.com/articles/s41592-026-03367-5",
+    "content": ""
+  },
+  {
+    "id": "062f5b153df61473",
+    "title": "Real-time visualization of spliceosome assembly reveals principles of 3\u2032 splice site selection",
+    "link": "https://www.nature.com/articles/s41594-026-01906-4",
+    "content": ""
+  },
+  {
+    "id": "99e1bcad79098415",
+    "title": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
+    "link": "https://www.nature.com/articles/s41558-026-02819-2",
+    "content": "<p>Nature Climate Change, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02819-2\">doi:10.1038/s41558-026-02819-2</a></p>Rapid changes in soil moisture can threaten ecosystem productivity. Here the authors show that fast swings between drought and pluvial conditions increase with warming, leading to higher gross primary productivity losses than individual rapid changes."
+  },
+  {
+    "id": "1d640825ae0c25d7",
+    "title": "Modelling ethnoclimatologies of climate risk",
+    "link": "https://www.nature.com/articles/s41558-026-02807-6",
+    "content": "<p>Nature Climate Change, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41558-026-02807-6\">doi:10.1038/s41558-026-02807-6</a></p>Representing how local and cultural factors impact risks from physical climate hazards is a key challenge in climate risk assessments. This Perspective presents a modelling architecture for integrating this contextual knowledge to create ethnoclimatologies of climate risk."
+  },
+  {
+    "id": "20dfc158fa258b68",
+    "title": "The decarbonizing challenge of ice core science",
+    "link": "https://www.nature.com/articles/s41561-026-02144-5",
+    "content": "<p>Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02144-5\">doi:10.1038/s41561-026-02144-5</a></p>Ice cores provide valuable insights into Earth\u2019s past climate, although the fieldwork and laboratory work required to support this research have a substantial carbon footprint. The ice core research community has both an opportunity and a responsibility to help to pioneer more sustainable research practices."
+  },
+  {
+    "id": "360fed8e4508d4c3",
+    "title": "Chromite: from mantle to metal",
+    "link": "https://www.nature.com/articles/s41561-026-02154-3",
+    "content": "<p>Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02154-3\">doi:10.1038/s41561-026-02154-3</a></p>Chromite is a rare mantle-derived mineral that underpins the world\u2019s chromium industry. Dongyang Lian outlines how chromite deposits form and explains some of chromium\u2019s ubiquity in modern manufacturing."
+  },
+  {
+    "id": "ad05ac20ed4b2c20",
+    "title": "What it takes to deoxygenate the ocean",
+    "link": "https://www.nature.com/articles/s41561-026-02165-0",
+    "content": "<p>Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02165-0\">doi:10.1038/s41561-026-02165-0</a></p>Anthropogenic climate change is leading to an overall decline in dissolved oxygen in the ocean. Episodes of deoxygenation through Earth history reveal the biological and physical processes that dictate the pace and spatial patterns of marine oxygen variability."
+  },
+  {
+    "id": "6e2401e360e5f4c8",
+    "title": "New detectors for biological microscopy",
+    "link": "https://www.nature.com/articles/s41592-026-03398-y",
+    "content": ""
+  },
+  {
+    "id": "8a832389becf1917",
+    "title": "Every architecture is an assumption about the world",
+    "link": "https://www.nature.com/articles/s41592-026-03372-8",
+    "content": ""
+  },
+  {
+    "id": "b7d527bf4b5f445a",
+    "title": "Method of the Year 2026: genome-scale cell perturbation",
+    "link": "https://www.nature.com/articles/s41592-026-03414-1",
+    "content": ""
+  },
+  {
+    "id": "5aa98fb770655af6",
+    "title": "Closeup on somatic variation",
+    "link": "https://www.nature.com/articles/s41592-026-03403-4",
+    "content": ""
+  },
+  {
+    "id": "dd21cc0912b177bd",
+    "title": "A CTF point cloud registration framework based on optimized SAC-IA and ICP",
+    "link": "https://www.nature.com/articles/s41598-026-82755-5",
+    "content": ""
+  },
+  {
+    "id": "fb333568f97e09d6",
+    "title": "Uncovering the hidden language of ECG and PPG for disease prediction",
+    "link": "https://www.nature.com/articles/s41746-026-03571-9",
+    "content": ""
+  },
+  {
+    "id": "a02d2fa69b2777c3",
+    "title": "Machine learning for ecology",
+    "link": "https://www.nature.com/articles/s41592-026-03399-x",
+    "content": ""
+  },
+  {
+    "id": "7856f5d236c107b9",
+    "title": "Asymmetry analysis of eye features in normal and abnormal individuals",
+    "link": "https://www.nature.com/articles/s41598-026-83086-1",
+    "content": ""
+  },
+  {
+    "id": "f40092cc797f4542",
+    "title": "The live chain and digital medicine: opportunities for future combat casualty care",
+    "link": "https://www.nature.com/articles/s41746-026-03555-9",
+    "content": ""
+  },
+  {
+    "id": "a096a01b4629188c",
+    "title": "FedProtoSeg: a federated prototype segmentation framework for thyroid ultrasound image segmentation",
+    "link": "https://www.nature.com/articles/s41598-026-81261-y",
+    "content": ""
+  },
+  {
+    "id": "88409fccfdba8868",
+    "title": "Metabolomics at the single-cell level",
+    "link": "https://www.nature.com/articles/s41592-026-03404-3",
+    "content": ""
+  },
+  {
+    "id": "02e1b0f187565664",
+    "title": "A compact tabular and temporal fusion network for probabilistic football match outcome prediction",
+    "link": "https://www.nature.com/articles/s41598-026-83334-4",
+    "content": ""
+  },
+  {
+    "id": "fa114c310f80ca1f",
+    "title": "Behavioral analysis with foundation models",
+    "link": "https://www.nature.com/articles/s41592-026-03402-5",
+    "content": ""
+  },
+  {
+    "id": "1ddcb0f3115f8c54",
+    "title": "A practical framework with spark for distributed genomics analysis with bioinformatics tools",
+    "link": "https://www.nature.com/articles/s41598-026-81069-w",
+    "content": ""
+  },
+  {
+    "id": "72820122060499b5",
+    "title": "An interpretable framework for EEG based multi-class epileptic seizure classification using histogram-based gradient boosting and explainable AI",
+    "link": "https://www.nature.com/articles/s41598-026-80540-y",
+    "content": ""
+  },
+  {
+    "id": "99963563ddd6bdfd",
+    "title": "Interpretable temporal facial-region motion analysis for in-the-wild Parkinson\u2019s disease video classification",
+    "link": "https://www.nature.com/articles/s41598-026-82217-y",
+    "content": ""
+  },
+  {
+    "id": "6d224b2508bde355",
+    "title": "Multimodal MRI segmentation and detection of tumor-bearing slices in glioma using MDAU-Net and a CNN\u2013SAE",
+    "link": "https://www.nature.com/articles/s41598-026-83387-5",
+    "content": ""
+  },
+  {
+    "id": "b6a36f6c48b9b958",
+    "title": "Reliability-aware reference learning with uncertainty calibration for image aesthetic assessment: implications for art education",
+    "link": "https://www.nature.com/articles/s41598-026-81444-7",
+    "content": ""
+  },
+  {
+    "id": "dd25017f45c92bf5",
+    "title": "Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM",
+    "link": "https://www.nature.com/articles/s41592-026-03348-8",
+    "content": ""
+  },
+  {
+    "id": "5736deaa68f4df10",
+    "title": "A technical proof-of-concept study of training and evaluating machine learning models on quantitative cardiac magnetic resonance registry data",
+    "link": "https://www.nature.com/articles/s41598-026-73645-x",
+    "content": ""
+  },
+  {
+    "id": "634f361ae28a6821",
+    "title": "Multi-omics identification of an RNA-binding protein\u2013alternative splicing regulatory network in sepsis-induced intestinal dysfunction",
+    "link": "https://www.nature.com/articles/s41598-026-81720-6",
+    "content": ""
+  },
+  {
+    "id": "20f87d897f6a0489",
+    "title": "Context-dependent expression of DCLK family members and their clinical associations in gastrointestinal neoplasia",
+    "link": "https://www.nature.com/articles/s41598-026-79806-2",
+    "content": ""
+  },
+  {
+    "id": "87f3fee372f9dd71",
+    "title": "Personalizable models of cardiac elasticity with physics-informed symbolic regression",
+    "link": "https://www.nature.com/articles/s41746-026-03419-2",
+    "content": ""
+  },
+  {
+    "id": "0e58a3c7433ed4cc",
+    "title": "SAP-net stacking ensemble: an interpretable tree-based model for predicting early in-hospital mortality in acute pancreatitis",
+    "link": "https://www.nature.com/articles/s41598-026-81150-4",
+    "content": ""
+  },
+  {
+    "id": "ddd22ad625137674",
+    "title": "Rethinking clinical workflows before AI",
+    "link": "https://www.nature.com/articles/s41746-026-03560-y",
+    "content": ""
+  },
+  {
+    "id": "bd410853b55b7259",
+    "title": "Integrated bioinformatics and experimental validation of ferroptosis-related hub genes and exploratory compounds in polycystic ovary syndrome",
+    "link": "https://www.nature.com/articles/s41598-026-82068-7",
+    "content": ""
+  },
+  {
+    "id": "9ce29f70ffb83f58",
+    "title": "Mitochondrial DNA methylation, a prognosis marker in ovarian cancer revealed through transcriptome and single-cell data",
+    "link": "https://www.nature.com/articles/s41598-026-83247-2",
+    "content": ""
+  },
+  {
+    "id": "7eaebc28cfb06074",
+    "title": "Causality at scale with high-content CRISPR screening",
+    "link": "https://www.nature.com/articles/s41592-026-03371-9",
+    "content": ""
+  },
+  {
+    "id": "4c59f77e70ccfedf",
+    "title": "Graph-Level Embedding of Tumor-Specific Networks Groups Mutationally Diverse Tumors",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770757v1?rss=1",
+    "content": "Tumors with heterogeneous mutation profiles can perturb similar pathways, presenting a challenge for patient stratification. Existing network-based approaches typically represent tumors as feature vectors over a shared reference network, while direct comparisons of tumor-specific networks are constrained by limited overlap in their constituent proteins and interactions. Here, we introduce a framework that compares tumor-specific networks through graph-level embeddings. Tumor-specific networks are reconstructed using random walk with restart and a degree-preserving null-model to account for the influence of interactome topology on network propagation scores. Graph-level representations are learned using InfoGraph, and clustering solutions are selected through multi-objective Pareto optimization. We applied our framework to 373 glioblastoma tumors from TCGA, selected because of their extensive intertumoral heterogeneity. The learned embeddings preserved tumor identity, successfully retrieving the original network for every structurally perturbed network in a held-out test set. Despite the absence of clinical information during modelling, the identified tumor subgroups exhibited differences in overall survival, with one subgroup displaying substantially longer median survival (26 months versus 8-12 months). Network proximity analysis further revealed subgroup-specific therapeutic candidates and potential drug combinations. By shifting the unit of comparison to graph-level representations of tumor-specific networks, our framework offers a new approach to resolving intertumoral heterogeneity."
+  },
+  {
+    "id": "a6cddd1ac929a179",
+    "title": "Chemical fixation enables single-cell proteomics of infectious virus-containing samples",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.770486v1?rss=1",
+    "content": "Mass spectrometry-based single-cell proteomics (SCP) can now resolve protein-level differences between individual cells to a depth of several thousand proteins per cell, but its application to infectious agents is limited more by safe-handling considerations than by sensitivity. Current workflows typically dispense and digest live, unfixed cells in open instrumentation, and the aerosol risk this carries is incompatible with pathogens requiring containment. Chemical fixation offers one route around this constraint, provided it both inactivates the pathogen and quantitatively preserves the proteome state. Here we evaluate three fixation regimes - 1% formaldehyde, 80% methanol, and sequential formaldehyde and methanol fixation against unfixed cells in paired bulk and single-cell experiments using a HEK-293T/A549 two-cell-line model. At bulk level, all three approaches gave comparable peptide and protein identifications, with 7,629 of 7,878 protein groups common to all four conditions, and preserved the differential expression between the cell lines (Spearman {rho} of 0.78-0.84). At the single-cell level, combined formaldehyde and methanol fixation matched or exceeded unfixed cells for median peptide identifications (1,398 vs 1,384 per cell), signal intensity, quantitative precision, and gave the clearest separation of the two cell lines (silhouette 0.64 vs 0.55). Assessing viral inactivation by TCID50 over two blind passages, formaldehyde and methanol fixation did not fully inactivate infectious viruses, whereas the combined formaldehyde and methanol fixation approach eliminated detectable infectivity for both the enveloped human coronavirus 229E and non-enveloped murine norovirus. By applying this combined fixation approach to single-cell proteomic analysis of human coronavirus 229E-infected Huh7 cells, we quantified 9,152 peptides from 3,221 proteins across 1070 single cells, resolving a continuous gradient of viral protein expression in which 10% of cells carried a disproportionate amount of viral signal. Fixation therefore enables single-cell virology at the protein level."
+  },
+  {
+    "id": "53bc1c04e5c40074",
+    "title": "A novel approach to identify aquatic pollutants that could select for antimicrobial resistance: compound prioritisation for environmental risk assessment research",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771095v1?rss=1",
+    "content": "The rapid introduction of chemicals into the environment has exceeded the proposed planetary boundary for novel entities, meaning that pollution is occurring at a rate beyond our capacity to monitor and manage. Bacteria in aquatic environments encounter a plethora of chemicals, yet experimental data on their biological effects, including their potential to select for antimicrobial resistance (AMR), are limited. This prevents their comprehensive environmental risk assessment. We propose that insights from antibiotic physicochemical properties and Gram-negative bacterial membrane permeability can be used to identify and prioritise pollutants for future study. We used physicochemical properties associated with Gram-negative bacteria uptake and intracellular accumulation to evaluate a diverse set of 100 pollutants. Our goal was not to ascribe co-selective activity, but to identify pollutants with the potential for uptake and accumulation, and hence potential antimicrobial activity, to be prioritised for further study. We grouped pollutants into three prioritisation categories: 1) favourable for both porin-mediated uptake and intracellular accumulation, 2) favourable for porin-mediated uptake, and 3) accumulation potential. This framework highlighted 18 compounds, notably non-antibiotic drugs and metabolites, including: metformin, guanylurea, sitagliptin, amphetamine, gabapentin, ketamine, and sertraline, for further investigation for antimicrobial activity and potential AMR selection at environmentally relevant concentrations."
+  },
+  {
+    "id": "7e3809772ff08cbc",
+    "title": "A global infant gut metagenomic resource identifies factors shaping the early-life microbiota",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771094v1?rss=1",
+    "content": "The gut microbiota is a key driver of development during early life, but the rules shaping microbial colonization and succession during this critical window are not well established. To address this knowledge gap, we created a database of healthy human infant gut metagenomic data from 12 countries, termed metaGLOBES, with metadata on age, diet, and host environment. Using metaGLOBES, we identified healthcare access and quality, a proxy variable for the host environment, as the best predictor of community structure and function. metaGLOBES determined that pathogen colonization is common in infants; however, bacterial pathogen prevalence differed across populations. Computational modeling revealed distinct predicted gut metabolic environments across populations, but in silico invasion assays suggested uniform susceptibility to pathogen colonization, implying that differential pathogen prevalence could be explained by exposure. This work provides a vital resource for infant microbiota research and demonstrates the host environment shapes the early life gut microbiome."
+  },
+  {
+    "id": "29e8f85051e5ea11",
+    "title": "Nutrient dependency of aging in Escherichia coli bacteria",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771096v1?rss=1",
+    "content": "Senescence, the decline in reproduction and increase in mortality with age, should be slowed under benign conditions (the enrichment hypothesis). In contrast, nutrient restriction has positive effects including lifespan extension in many eukaryotes (the caloric restriction hypothesis). Whether either pattern holds in bacteria is unclear. We used a mother machine microfluidic device to follow single Escherichia coli cells for 24 h in a complex rich medium (LB) and two minimal media (M9 and M9+), the former resembling rich conditions, the latter caloric restricted conditions. We quantified growth, division, cell size, mother-daughter asymmetry, and the accumulation of protein aggregates (DnaK-msfGFP) as a proxy for damage. We found no decline in growth or division with age in any medium. Instead, negative senescence was seen for growth rates with age in LB. Daughter cells increased their division rates faster than mothers, which increased mother-daughter asymmetry, most strongly in LB. Protein aggregates were more frequent, larger, and grew faster in LB, explaining why mother cells became larger at division with age. These results provide mixed support for the enrichment hypothesis and none for a caloric restriction benefit as negative senescence in E. coli, particularly under nutrient-rich conditions, was accompanied by greater damage accumulation. However, different mechanisms of negative senescence are suggested compared to previous explanations brought forward for eucaryotic organisms. We suggest that the absence of key eukaryotic nutrient-sensing pathways in bacteria (e.g., mTOR, IGF-1, AMPK) may explain why caloric restriction does not slow senescence in E. coli."
+  },
+  {
+    "id": "8b0bbf76461fcc1c",
+    "title": "Inferred gut microbial network topology does not improve infection prediction beyond species richness in Gambian toddlers",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770947v1?rss=1",
+    "content": "Interaction networks have been proposed to explain why diverse gut communities resist infection, but the idea has rarely been tested against species richness, the simplest alternative. We asked whether features of an inferred species-association network predict infection beyond richness in 452 Gambian toddlers from the IHAT-GUT trial, using 16S rRNA gene profiles from days 1, 15 and 85 and dated infection records. We framed the question as four operational criteria of a distributed adaptive system (history-dependent state, state-dependent response, anticipatory buffering and self-repair) and examined those that three timepoints allow. In cross-validated models, network features did not improve infection prediction over richness (change in AUC -0.015 to +0.010). Edge density, mean degree and module evenness were strongly collinear with richness (R-squared 0.47-0.50 at day 85; richness variance inflation factor 12.5), but hub fraction and hub-removal robustness were nearly independent of it (R-squared of 0.04 or less) and were also uninformative, as were network features orthogonalized to richness. Networks did not differ between never-ill and ill children, composition showed no distinct states or hysteresis, and Prevotella stercorea was not a network hub. Most of the compositional difference between never-ill and ill children was attributable to richness. These exploratory, low-power results do not refute an interaction-topology account, but they show where it would have to outperform richness and define the longitudinal and perturbation data needed to test it."
+  },
+  {
+    "id": "f2b2ed13c68edff2",
+    "title": "Human vaginal epithelial organoids for biotherapeutic development against uropathogens",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771057v1?rss=1",
+    "content": "Microbes play both beneficial and pathogenic roles at the vaginal mucosa. Lack of health-associated Lactobacillus species can permit colonization by pathobionts such as uropathogenic E. coli (UPEC), the leading cause of urinary tract infections. Despite the promise of Lactobacillus-containing products for preventing pathogen vaginal colonization, variable clinical efficacy suggests that key protective features may be missing. Here, we developed human vaginal and cervical epithelial organoids from non-invasive sampling from the same donors. We further used vaginal epithelial organoids as a platform to identify vaginal Lactobacillus strains or consortia that protect against pathogen colonization. By integrating organoids with in vitro microbial community models, we identified individual strains that inhibited UPEC through both direct antimicrobial activity and host-mediated mechanisms. Combining these active strains into defined microbial communities further enhanced anti-pathogen activity in vaginal organoids but not in a murine model. Together, these findings illustrate how human organoid and microbial community methodologies can be leveraged to design vaginal live biotherapeutics with potential for higher potency to displace uropathogens from the human vaginal mucosa."
+  },
+  {
+    "id": "709c3af0a48a7f82",
+    "title": "Superworm gut-mouthpart microbiomes and community differentiation in polyethylene enrichments",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771070v1?rss=1",
+    "content": "Plastic-feeding insect larvae harbor microbial communities across distinct anatomical sites, while cultures derived from these insects provide an additional setting for examining bacterial communities associated with plastic surfaces and the surrounding medium. However, the extent and nature of compositional differences across these environments remain incompletely characterized. We profiled matched gut and mouthpart microbiomes of superworm (Zophobas atratus) larvae maintained under three feeding conditions and, independently, planktonic and linear low-density polyethylene (LLDPE)-associated communities from ex vivo enrichment cultures. The larval experiment yielded 36 microbiome profiles from 18 matched pools. Mouthpart communities exhibited higher effective Shannon diversity than paired gut communities in nearly all matched larval pools. Three genera, Lactococcus, Enterococcus, and Pediococcus, accounted for 62.9-88.6% of the shared gut-mouthpart relative-abundance mass across feeding conditions. In a separate experiment, six 37-day enrichment cultures derived from three matched larval source pools yielded 12 planktonic and LLDPE-associated endpoint profiles. All six cultures showed planktonic-LLDPE compositional differences (Bray-Curtis, 0.290-0.482), with greater directional agreement among gut-origin cultures, although generality remains uncertain with three source pools. Together, these findings show that a few dominant bacterial genera can account for much of the apparent similarity between gut and mouthpart microbiomes, while bacterial communities recovered from polyethylene surfaces can differ from those in the surrounding culture medium. These observations highlight the importance of sampling location and experimental context when studying insect-associated microbiomes."
+  },
+  {
+    "id": "7b54b1e03f54b409",
+    "title": "Catalase is enzymatically active in Helicobacter pylori outer membrane vesicles and is detected in nuclear fractions of gastric epithelial cells.",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770696v1?rss=1",
+    "content": "Urease and catalase are major virulence factors of many bacterial pathogens and are critical for colonization by the gastric bacterium Helicobacter pylori. Both are characterized as cytoplasmic proteins, although each has also been reported at the bacterial surface and in culture supernatants. We hypothesized that they may be secreted with bacterial extracellular vesicles (EVs), commonly known as outer membrane vesicles (OMVs) in Gram-negative bacteria. Western blotting identified urease (UreA, UreB) and catalase (KatA) subunits in EV preparations from wild-type (WT) bacteria, and these preparations hydrolyzed urea and decomposed hydrogen peroxide at specific activities similar to those of sonicated whole bacteria. To establish whether these activities were vesicle-associated, EV preparations were resolved by size-exclusion chromatography and the fractions assayed for particle number, protein, urease and catalase. Catalase activity was maximal in the particle-containing fractions, whereas urease activity there was at background levels and instead peaked in later, particle-free fractions. Catalase is therefore a bona fide component of the EV proteome, whereas the urease activity of EV preparations derives from soluble enzyme that co-purifies with the particles. Consistent with this, WT EVs protected {Delta}katA mutant bacteria against reactive oxygen stress but conferred no urea-dependent acid resistance on urease mutants. Neither bacterial nor EV-associated catalase promoted survival in macrophages. Importantly, catalase was recovered in the nuclear fraction of epithelial cells exposed to H. pylori EVs. We propose that H. pylori EVs deliver catalytically active catalase into epithelial cells."
+  },
+  {
+    "id": "c2c2b119da5b1a9b",
+    "title": "Targeted antibiotic selection during primary isolation to prevent diagnostic oversight of macrolide-resistant Rhodococcus equi in tracheal wash samples",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770968v1?rss=1",
+    "content": "Abstract Background: Antimicrobial therapy combining a macrolide and rifampicin is the cornerstone for treating Rhodococcus equi foal pneumonia, but emerging macrolide resistance poses a severe clinical threat. Single-colony selection, or picking only a few colonies, is routinely used for antimicrobial susceptibility testing of R. equi, but it may underestimate resistance in mixed bacterial populations. Objectives: To assess the risk of conventional selection of single or a few colonies for missing macrolide-resistant R. equi from tracheal wash samples, and assess the utility of targeted selective media. Study design: In vitro experimental and probabilistic modelling study. Methods: Among 364 clinical tracheal wash specimens from foals, 233 were R. equi-positive, and six confirmed to contain macrolide-resistant isolates were analysed. Thirty-two R. equi colonies per sample were randomly selected and subcultured onto nonselective blood agar, and subsequently onto macrolide-supplemented agar to determine the proportion of resistant isolates. Exact 95% confidence intervals (CIs) were computed, and the probability of missing resistance was modelled for varying picked colony numbers. Results: The proportion of macrolide-resistant R. equi strains per sample ranged from 0.0% (95% CI: 0.0-10.9%) to 40.6% (23.7-59.4%). Even when picking ten colonies, the modelled probability of missing resistance remained up to 72.8% (range: 0.5%-72.8%) among samples yielding resistant colonies by random picking (4/6). In the remaining two samples, resistance was detected only by direct plating onto erythromycin-containing agar. Main limitations: The number of clinical samples positive for macrolide-resistant R. equi tested in this study was small (n=6). Conclusions: Standard selection of a single or a few colonies carries a high risk of missing macrolide-resistant R. equi from tracheal wash samples, potentially causing clinical treatment failure and environmental contamination. Therefore, primary diagnostic screening should incorporate macrolide-supplemented selective media. This simple and cost-effective approach reliably detects resistant subpopulations without colony-selection bias."
+  },
+  {
+    "id": "074b77ae7659a5ad",
+    "title": "Modulation of MmpS5L5 efflux pump activity alters the accumulation of bedaquiline in Mycobacterium tuberculosis.",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770956v1?rss=1",
+    "content": "Mycobacterium tuberculosis, the etiological agent of tuberculosis in humans, remains a leading cause of death by an infectious disease. Following FDA-approval bedaquiline became an important therapeutic for the treatment of infections caused by multidrug-resistant strains of M. tuberculosis. Mutations in the transcriptional regulator rv0678 that upregulate the efflux pump MmpS5L5 are the primary mechanism of clinical bedaquiline resistance and a major threat to positive treatment outcomes. Upregulation of MmpS5L5 is thought to lower the accumulation of bedaquiline in M. tuberculosis. Yet, direct experimental evidence demonstrating that upregulation or inhibition of MmpS5L5 impacts bedaquiline accumulation has been largely inferential, relying primarily on shifts in drug susceptibility in different genetic backgrounds. Here, we used liquid chromatography with mass spectrometry to quantify bedaquiline within M. tuberculosis following inhibition or overexpression of MmpS5L5. Overexpression of MmpS5L5 through deletion of rv0678 resulted in lower intracellular bedaquiline concentrations, whilst deletion of mmpS5L5 enhanced bedaquiline accumulation. The calcium channel inhibitor verapamil also increased the accumulation of bedaquiline, supporting prior work that verapamil inhibits MmpS5L5 activity. Combined, this work demonstrates that the modulation of MmpS5L5 activity directly impacts the accumulation of bedaquiline, increasing our understanding of drug efflux as a mechanism of resistance in M. tuberculosis and supporting the value in developing MmpS5L5 pump inhibitors."
+  },
+  {
+    "id": "20c8a6fb25610ff9",
+    "title": "Quantifying replication dynamics and physiological changes in bacteria with ectopic origins",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770965v1?rss=1",
+    "content": "In the wild, bacteria replicate their chromosomes starting from a single origin. Nevertheless, viable bacterial strains with additional ectopic origins of replication have been successfully engineered. Characterizing the genome replication program of these strains, and its consequence for cell physiology, is a crucial step to understand why multiple origins are not adopted by wild type bacteria. We introduce VeloGP, a broadly applicable algorithm for inferring detailed spatiotemporal genome replication programs from Marker Frequency Analysis data. VeloGP infers temporal velocity variations without prior assumptions about their shape, and separates them from location-dependent variations due to stalls at specific genomic sequences. We apply VeloGP to the study of {em Escherichia coli} strains with ectopic origins of replication. This reveals a complex and repeatable temporal pattern of variations in fork velocity, which is associated with the number of active forks during the replication program. A theoretical model of dNTP supply and demand is in agreement with the observed pattern, supporting the idea that the variable demand of dNTPs from active forks is a leading cause of velocity variations. We further use VeloGP to quantify replisome stall durations and probabilities at highly transcribed genes and at the Tustextit{-Ter} replication fork trap. Finally, we use transcriptomics to measure the effect of gene dosage on expression. This procedure reveals broad classes of genes that respond to changes in dosage in qualitatively different ways. Our study quantitatively characterizes the physiology of E. coli strains with ectopic origins."
+  },
+  {
+    "id": "b0ce8004cfc89b72",
+    "title": "Two novel marafiviruses and a divergent waikavirus associated with yerba mate (Ilex paraguariensis)",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.03.771072v1?rss=1",
+    "content": "Yerba mate (Ilex paraguariensis St. Hil.) is an economically and culturally important tree crop of southern South America whose virome is still poorly understood: only four viruses are known, and none has a positive-sense RNA genome. A metagenomic survey of yerba mate roots, yielded three novel positive-sense RNA viruses whose host is most parsimoniously I. paraguariensis. Two belong to the genus Marafivirus (family Tymoviridae): yerba mate-associated marafivirus 1 (YmaMV-1; 6,695 nt) and marafivirus 2 (YmaMV-2; 7,164 nt), each encoding a replication polyprotein with the canonical tymovirid domains, a 3'-proximal coat-protein cistron and a conserved marafibox. The third, yerba mate-associated waikavirus (YmaWV; 11,215 nt), is a highly divergent member of the genus Waikavirus (family Secoviridae) whose 3,516-aa polyprotein is predicted to yield a leader peptide, three coat proteins and the replication module. All three fall below the species demarcation criteria of their families. Conservation profiling identifies the RdRp as the most constrained domain in all three genomes, and the coat proteins adopt jelly-roll folds compatible with T=3 and pseudo-T=3 particles of approximately 32 nm. Both marafiviruses encode in-frame start codons specifying long and short carboxy-co-terminal coat proteins corresponding to CP1 and CP2. YmaWV was detected in ten public sequencing runs representing eight BioSamples, from two studies in two Argentine provinces two years apart, exclusively in I. paraguariensis; one library carried a mixed infection by all three viruses, with marafivirus field isolates segregating as intra-host populations under purifying selection. Together, these results expand the known I. paraguariensis virome to include positive-sense RNA viruses and establish a genomic baseline for downstream biological characterization and phytosanitary monitoring."
+  },
+  {
+    "id": "76be472d52e61576",
+    "title": "The Rift Valley Fever Virus Envelope Assembles as an Unambiguous Jigsaw Puzzle",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770637v1?rss=1",
+    "content": "Rift Valley fever virus (RVFV) is a mosquito-borne zoonotic pathogen that causes severe disease in livestock and humans. The virions are decorated with envelope glycoprotein capsomers arranged in an icosahedral lattice. It has remained unclear how equidistant placement of the 12 pentamers is coordinated during virus assembly when all 110 interspersing hexamers have virtually the same sixfold symmetric shape. Here we show by electron cryo-tomography that intracellular RVFV assembly occurs with an immature envelope structure that is different from mature virions. In the immature state, the three positionally distinct classes of hexamers within the icosahedral lattice have only twofold or threefold symmetry, which renders their chemical environments unique, thus implying an unambiguous assembly mechanism. In addition to the immature capsomers on the convex budding virus particles, we also identify envelope precursors on the concave side of small Golgi-derived vesicles, indicating that capsomers alone do not induce convex envelope curvature. Our study explains compliance of a T = 12 icosahedral viral envelope with the Caspar/Klug model of structural quasi-equivalence. It also reveals convergent evolution with the assembly strategy of tailed bacteriophages."
+  },
+  {
+    "id": "c1140e457682af53",
+    "title": "Life History Links Patterns of Biodiversity across Traits, Space and Time",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770812v1?rss=1",
+    "content": "Large-scale patterns of biodiversity, evolutionary history, and life history traits exhibit strikingly consistent behavior across scales, taxa and spatial location. But identifying robust, predictive theory to gain insight into these patterns has been scuppered by the complexity of ecological systems, both in terms of interactions among species, and how these interactions change over time. Here, we combine life history theory, competition, trait evolution, and spatial dispersal to shed light on this topic. Our framework is related to the Kardar-Parisi-Zhang equation, a model for surface growth that has formed the basis for a deep understanding of universality in non-equilibrium physics. This approach yields candidate predictions, in the limit of rare speciation and dispersal, for the scaling behavior of taxonomic diversity, population densities, and phylogenetic diversity, as well as linkages between all three of these dimensions of biodiversity. We test these predictions against simulation and against empirical patterns where data exist."
+  },
+  {
+    "id": "1b583000fd1737da",
+    "title": "Temporal restructuring reshapes biodiversity-environment relationships in insects across cities",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770877v1?rss=1",
+    "content": "Biodiversity-environment relationships are often treated as temporally stable despite seasonal restructuring of ecological communities. We examined how insect biodiversity and its environmental associations varied from late spring through summer across 326 sites along rural-urban gradients in three German cities. Differences in sampling date were more strongly associated with species composition than geographic distance, particularly for bees and hoverflies, while community trait composition followed temporal trajectories across insect guilds. Urban intensity, landscape characteristics and local habitat conditions were associated with guild-specific variation in species and trait composition, richness and abundance. Urban intensity was negatively associated with wasp and hoverfly richness and abundance, whereas these relationships were weak in bees. Approximately one-third of the biodiversity-environment relationships fluctuated substantially relative to constant-effect expectations, particularly those involving flowering plant richness, semi-natural cover, landscape diversity and land surface temperature. Our findings highlight the importance of accounting for temporal variation when assessing biodiversity patterns and their responses to urban environmental gradients."
+  },
+  {
+    "id": "80b8e55b14aa1a5c",
+    "title": "Hierarchical trait filtering shapes bacterial communities across different strata of the oak phyllosphere",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.769372v1?rss=1",
+    "content": "Trait-based approaches provide a mechanistic framework for understanding how environmental conditions shape community composition. In plant and animal communities, such environmental filtering has been shown to reduce the variance of specific morphological and physiological traits by favoring trait expression suited to local environmental conditions. Whether these filters also act on bacterial traits that describe their ecological amplitude, genomic features, cell phenotype, and cell shape remains understudied. Here, we applied a trait-based approach to leaf epiphytic bacterial communities associated with Quercus robur and investigated whether bacteria colonizing this habitat are characterized by specific and non-random traits. More specifically, in a hierarchical approach, we first compared the trait distribution of bacteria colonizing the phyllosphere of the pedunculate oak (Quercus robur) to a global trait pool, and second whether the micro-climatic gradient within individual tree crowns across four seasons further selects for specific traits. Considering variable occurrences among bacterial taxa as a proxy for adaptation to the phyllospheric lifestyle, the bacterial communities were classified into persistent, dynamic, and transient components based on spatial and temporal occurrence. However, the magnitude incompleteness of current bacterial trait databases remains a major limitation for such analyses, restricting both the number of taxa and the range of traits that can be considered. Our analysis confirmed a hierarchical filtering: first the oak phyllosphere, as a macrohabitat, filtered bacterial taxa based on their traits more strongly than expected under random community assembly expectations, second the within-tree crown microclimatic heterogeneity (sun and shade leaves) further differentiated trait profiles within this pre-filtered phyllosphere community. Our findings demonstrate that trait based-approaches can resolve hierarchical environmental filtering across spatial and temporal scales and thereby provide a mechanistic perspective on the assembly of host-associated microbial communities."
+  },
+  {
+    "id": "50ddc4d1976e187b",
+    "title": "Getting the whole earthworm picture: biologically informed evaluation of image classification",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.02.770209v1?rss=1",
+    "content": "Reliable species identification is essential for biodiversity monitoring, yet identifying earthworms remains labour-intensive and dependent on specialist taxonomic expertise, particularly for juveniles. Automated image-based identification could substantially improve the processing of biodiversity samples, but its potential for distinguishing multiple earthworm species and developmental stages remains insufficiently established. Here, we investigate the feasibility of automated earthworm identification and the biological and technical factors determining its reliability. We release a new specimen-linked image dataset of earthworms collected in Denmark, comprising 6,191 reference images from 1,105 individuals representing three genera, eight species-level categories and two genus-only juvenile groups. An independent collection of 296 individuals, representing six of the eight species-level categories, was photographed using two acquisition systems. We evaluated three deep-learning architectures for simultaneous classification of genus, species and developmental stage. Through controlled experiments, we examined the contribution of visual information, biological training coverage and classifier transferability across acquisition conditions. ConvNeXt achieved high classification performance, with individual-level macro-F1 scores of 0.977 for genus, 0.906 for six shared species categories and 0.835 for developmental stage. Substantial species-level performance was retained on an independent collection of specimens (macro-F1 = 0.721) under comparable imaging conditions. We further found that species recognition remained effective after retraining on greyscale images, whereas incomplete developmental-stage representation substantially reduced classification performance for some taxa. Changes in image acquisition caused pronounced declines in classification performance, although feature-space adaptation partially recovered performance. Our findings demonstrate that standardised photographs can support accurate identification of multiple earthworm taxa and developmental stages, and could assist biodiversity monitoring. We also establish a biologically informed evaluation framework for identifying the conditions under which automated identification remains reliable. The associated dataset, annotations, trained models and reproducible analysis workflows are publicly available to support automated earthworm identification and broader biodiversity-monitoring applications."
+  },
+  {
+    "id": "8e6aac4f2c2fa2f2",
+    "title": "Bias-reduced estimation of contemporary effective population size from sparse sibship data",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.01.770665v1?rss=1",
+    "content": "Estimating contemporary effective population size from offspring sibship frequencies is challenging in large populations, where few or no sibling pairs may be detected. Conventional estimators based on reciprocal sibship frequencies can be highly variable or infinite under such sparse observations. Here, we develop a bias-reduced estimator of parental effective size that combines half-sibling and full-sibling information from both sexes. By applying a Chapman-type correction and Rao--Blackwellization, the proposed estimator remains finite even when no sibling pairs are observed. Under an independent-pair model, we derive its exact finite-sample expectation and relative bias and construct approximate confidence intervals using a scaled-Poisson approximation to weighted kin counts. Through multinomial and individual-based simulations, we evaluate the effects of expected kin counts, full-sibling contributions, and variation in parental reproductive success. Estimation bias was primarily determined by the expected weighted kin count, while greater full-sibling contributions increased sampling variance and reduced precision. Reproductive skew increased overdispersion in kin counts, although its effects were limited under sparse-kin conditions with large effective sizes. We also examine the effects of kinship misclassification and introduce a correction for known half-sibling false-negative probabilities. The proposed framework provides a statistically grounded approach to effective-size estimation from sparse sibship data, potentially extending the scope of genetic monitoring to large populations that have previously been difficult to assess."
   }
 ]
