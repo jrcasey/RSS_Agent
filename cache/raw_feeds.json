@@ -3478,5 +3478,323 @@
     "title": "Widespread interspecies parasitism during bacterial death and long-term stationary phase",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.771479v1?rss=1",
     "content": "Microbial communities in natural environments frequently experience prolonged starvation and death. The death phase of *E. coli* was characterized recently, revealing that death rates emerge from a balance between cellular maintenance demands and the recycling of necromass (dead biomass). This raises the question of whether necromass, released as a public good into the shared environment, could mediate ecological interactions between species. Here, using controlled laboratory experiments, we show that interspecies parasitism is the prevalent ecological interaction during bacterial death and the long-term stationary phase. We first characterized death-phase dynamics following starvation for *Citrobacter amalonaticus* (Ca) and *Serratia marcescens* (Sm) and found that Ca parasitizes Sm: Ca disproportionately benefits from the shared necromass pool, at the cost of increasing its competitor Sm's death rate. To explain this, we developed a mathematical model in which cell death releases resources into a shared pool that transiently sustains viable cells, with species interacting through competition for this pool. This model predicted parasitism to be the most prevalent co-culture interaction - specifically, the slower dier parasitizing the faster dier - which held for the Ca-Sm pair and four out of five co-culture pairs we tested. To capture the transition to the long-term stationary phase, where population density stabilizes after exiting the death phase, we extended the model to include the slow release of nutrients from dead cells. Surprisingly, in co-culture, this model predicted that slowly released nutrients, accumulating over time, could eventually flip the identity of the parasitic species - which we confirmed experimentally by tracking five co-cultures over a month. Our results provide direct evidence of ecological interactions during the death phase and highlight their strong timescale dependence, establishing a quantitative framework for microbial community ecology during starvation."
+  },
+  {
+    "id": "fa14a4136f75d33f",
+    "title": "US lawmakers block controversial White House science overhaul",
+    "link": "https://www.nature.com/articles/d41586-026-04068-x",
+    "content": "<p>Nature, Published online: 12 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04068-x\">doi:10.1038/d41586-026-04068-x</a></p>The spending bill averts a government shutdown and, to researchers\u2019 relief, extends a pause on the sweeping White House plan through March."
+  },
+  {
+    "id": "01e011507cbfedb4",
+    "title": "Coupled electrocatalytic\u2013biocatalytic strategies for CO<sub>2</sub>-based biomanufacturing",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0958166926001667?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 103</p><p>Author(s): Jianming Liu, Hangbin Lei, Yongjun Mao, An-Ping Zeng</p>"
+  },
+  {
+    "id": "c5d2820445025813",
+    "title": "Understanding chemostat selection dynamics for pathway evolution",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0958166926001655?dgcid=rss_sd_all",
+    "content": "<p>Publication date: February 2027</p><p><b>Source:</b> Current Opinion in Biotechnology, Volume 103</p><p>Author(s): Eliya Milshtein, Aryeh Wides, Elad Noor, Ron Milo</p>"
+  },
+  {
+    "id": "211d2d2a7c6ad957",
+    "title": "SNDB: The Global Soil Necromass Database",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JG010489?af=R",
+    "content": "Abstract\nMicrobial necromass is an important component of soil organic matter (SOM), with strong implications for soil carbon storage. Direct measurement of such necromass is difficult. Moreover, existing necromass data are dispersed across studies and data sets, making it difficult to perform global syntheses. Because of the complexity of SOM, it is difficult to directly measure and quantify the fate of microbial C; therefore, we rely heavily on biomarkers like amino sugars to estimate microbial necromass. Here we describe a global soil microbial necromass database (SNDB), compiled using amino sugar data from published studies, including primary research papers and meta\u2010analyses. We include necromass indices (amino sugar concentrations and calculated bacterial/fungal/microbial necromass carbon) as well as site and soil\u2010level parameters (e.g.,\u00a0ecosystem type, soil C and N content, microbial biomass, etc.) that provide context to the samples. Version 2.0.0 of the database contains 4,085 records from 228 studies, split across five climate zones and six ecosystem types. We include data from various depths, although 85% of the published data are from the top 20\u00a0cm of the soil profile. We also include data from bulk soil as well as different size fractions, where reported. This database is publicly available and hosted on GitHub and Zenodo."
+  },
+  {
+    "id": "0337c7cf9082fa28",
+    "title": "Impact of River Floods on Tidal Dynamics in the Guadalquivir Estuary (SW, Iberian Peninsula): Insights From 30 Years of Observations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024490?af=R",
+    "content": "Abstract\nEstuaries respond nonlinearly to variations in river discharge, yet the role of flood persistence in controlling estuarine hydrodynamics remains poorly quantified. This study analyzes three decades of hourly river discharge and water level records to examine how severe floods modify tidal dynamics in the Guadalquivir estuary, a tide\u2010dominated, human\u2010regulated system in southwest Iberian Peninsula. Flood events were classified using k\u2010means clustering based on duration and discharged volume, identifying three types: prolonged fluvial\u2010dominated (Type I), short\u2010duration (Type II), and moderate\u2010duration floods (Type III). Hydrodynamic responses were characterized using low\u2010 and high\u2010tide anomalies across eight tide gauges, continuous wavelet spectra, and non\u2010stationary harmonic analysis. Results show each flood type generates a characteristic tidal response. Type I events trigger a persistent regime shift in which the upper estuary becomes fluvially dominated, strongly damping semidiurnal tidal constituents and enhancing subtidal variability at fortnightly to monthly scales in the upper estuary. Type II events induce short\u2010lived D2\u2010band damping followed by enhanced post\u2010flood D2\u2010band energy. Type III events generate system\u2010wide water level increases and transient tidal damping without long\u2010term spectral restructuring. These signatures demonstrate that flood persistence and magnitude jointly control the estuarine tidal response. Although physical drivers cannot be identified directly from water level observations, spatial and spectral patterns are consistent with changes in bottom friction, likely associated with sediment resuspension and export. Overall, these findings show that flood persistence is as critical as flood magnitude in shaping tidal dynamics, providing a framework to understand hydrodynamic and morphodynamical evolution in regulated, low freshwater inflow estuaries."
+  },
+  {
+    "id": "0b51860952b7b7e2",
+    "title": "Unraveling the Mechanisms Behind the Triple Isotopic Composition of Dissolved Oxygen",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JC024539?af=R",
+    "content": "Abstract\nEstimating the evolution of biospheric oxygen production through time is a major challenge. The triple oxygen isotope composition of molecular oxygen (17\u0394 ${\\Delta }$) has been proposed as a tracer of this production, as it integrates contributions from marine (17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$) and terrestrial (17\u0394terr ${{\\Delta }}_{\\text{terr}}$) biospheric oxygen. The recent implementation of 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$ in the intermediate\u2010complexity climate model iLOVECLIM now enables a mechanistic exploration of this proxy. This study aims to improve our understanding of the behavior and limitations of 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$ as an indicator of biological oxygen production across spatial scales. At large scales, the 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$ signal primarily reflects residual processes affecting dissolved oxygen, with photosynthesis exerting dominant control on its magnitude and variability. Our results further highlight the strong sensitivity of the simulated signal to biological isotopic fractionations. Sensitivity experiments based on a Latin hypercube approach constrain the 17O/18 ${\\mathrm{O}/}^{18}$O fractionation during respiration to 0.517. While the model captures large\u2010scale patterns and overall variability of \u03b418O\u2013O2 ${\\delta }^{18}\\mathrm{O}\\mbox{--}{\\mathrm{O}}_{2}$ and 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$, it cannot reproduce their local variability. This mismatch reflects subgrid\u2010scale variability that the model cannot resolve, as it represents grid\u2010cell averages rather than individual observations. Consequently, no combination of biological fractionation coefficients fully reproduces the observed 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$ signal, pointing to both model limitations and observational uncertainties. Overall, these results confirm the first\u2010order sensitivity of 17\u0394ocean ${{\\Delta }}_{\\text{ocean}}$ to photosynthetic processes, while indicating that its finer interpretation in global models remains uncertain. This calls for a reassessment of the isotopic and biological processes governing this proxy, and for improved observational constraints."
+  },
+  {
+    "id": "0974afaea5ebee90",
+    "title": "Human\u2010Mediated Dispersal Induces a Viable Reptile Hybrid Population: Caught in the Act",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70680?af=R",
+    "content": "ABSTRACT\nUnintentional species translocations can trigger hybridization with evolutionary and conservation consequences. The very onset of such processes has rarely been documented. The recent discovery of a novel Cryptoblepharus skink population on the oceanic island of Tromelin prompted investigation into its origins and genetic identity. Population genomic analyses reveal that this lineage arose from immediate hybridization between two otherwise vicariant species, C. bitaeniatus and C. caudatus. Both species were likely introduced in very small numbers during supply rotations of the logistics vessel Marion Dufresne in 2009, 2011, and 2019. Genomic evidence indicates the establishment of a viable, self\u2010sustaining hybrid population characterized by near\u2010equal ancestry proportions, strong founder effects, and genetic divergence from both parental taxa. The emergence of this independent hybrid lineage in an isolated environment offers proof\u2010of\u2010principle for human\u2010mediated insular hybridization, distinct from the common scenario of an invading genome introgressing into a resident species. These findings provide a rare window into the early stages of anthropogenic processes reshaping the genomic composition of founder populations."
+  },
+  {
+    "id": "104227e902be1485",
+    "title": "Population Genomics and Historical Records Support Host Shift in Eastern China by the Globally Invasive Honey Bee Mite Varroa",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70705?af=R",
+    "content": "ABSTRACT\nOvercoming the species barrier allows parasites to colonize new hosts, which often triggers rapid global spread. The ectoparasitic mite Varroa destructor became a global beekeeping pest after switching hosts from the eastern honey bee (Apis cerana) to the western honey bee (A. mellifera), yet the geographic sources remain unclear, especially for the K1 invasive lineage. Here, we unearthed historical beekeeping records and integrated whole\u2010genome analyses of V. destructor mites from Asia and the introduced range to reassess the source of this host shift. Multiple dated records point to eastern China as a new source of origin since the mid\u20101950s, possibly earlier given colony importations. We show that multiple maternal variants of K1 V. destructor mites infest A. cerana in eastern China, are strongly differentiated from other lineages, and form a geographically structured, distinct nuclear population from A. mellifera K1 mites. Using host reads and biogeographic discordances across the known lineages' range, we showed that migration and spillback events occurred, progressively masking biogeographic patterns that mirror host\u2013parasite coevolution across A. cerana subspecies and populations. We also identified a deletion in the chico gene that distinguishes host\u2010shifted from non\u2010shifted K1 mites and serves as a molecular marker to trace an origin in eastern China. By revisiting the Asian invasion\u2010front chronology and establishing an extended genomic repertoire in the original and novel hosts, we reconstructed a partial dispersal scenario that could repeat as spillover opportunities continue."
+  },
+  {
+    "id": "cf548b532d613e66",
+    "title": "CORRIGENDUM",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/ele.70504?af=R",
+    "content": ""
+  },
+  {
+    "id": "946b75d2941474ad",
+    "title": "In Situ Estimation of Frost\u2010Induced Stress of an Alpine Rock Pillar With Joint Acoustic and Seismic Observations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124689?af=R",
+    "content": "Abstract\nFreeze\u2010thaw cycles are a key factor in rock weathering. Despite laboratory studies, the impact of freezing on the resonance frequency of rock pillars and the magnitude of ice\u2010induced stresses in natural cliffs remain unclear. We monitored ambient seismic noise and conducted repeatable active acoustic experiments on a rock pillar for 1\u00a0month in winter. We observed an increase in resonance frequency and also in P\u2010 and coda waves velocity, during freezing. Incorporating the sub\u2010surface change in P\u2010waves velocity in a numerical simulation of the pillar revealed that freezing of the rock does not explain the changes in the resonance frequency, but ice filling the rear crack does. By coupling velocity changes of the P\u2010waves with acousto\u2010elasticity, we give an order of magnitude for ice\u2010induced stresses. The retrieved order of magnitude is sufficient to cause irreversible damage to the rock. This conclusion is supported by a drop in both wave velocities."
+  },
+  {
+    "id": "7b859eea121d47ba",
+    "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO2 and Topography",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125814?af=R",
+    "content": "Abstract\nThe Asian \u201cwet\u2010east, dry\u2010west\u201d climate pattern profoundly affects regional hydroclimate and ecosystems. However, the processes of the late Miocene Asian hydroclimatic reorganization and the relative roles of atmospheric CO2 decline and topography uplift remain debated. By integrating proxy data and climate simulations, our results suggested two stages of late Miocene Asian hydroclimatic transition driven asynchronously from atmospheric CO2 to topography. During \u223c14\u201310\u00a0Ma, atmospheric CO2 decline induced widespread aridification across East and Central Asia, whereas during \u223c10\u20136\u00a0Ma, topographic uplift enhanced East Asian monsoon precipitation but intensified Central Asian aridity, thereby strengthening the hydroclimatic contrast. Moreover, further proxy\u2010constrained northern Tibetan Plateau uplift improved model\u2013data agreement, supporting the plausibility of Late Miocene Asian hydroclimatic reorganization."
+  },
+  {
+    "id": "0b04996b1e674cf9",
+    "title": "Atmospheric Profile Information Improves Rain\u2010Snow Partitioning Accuracy",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124626?af=R",
+    "content": "Abstract\nAccurate rain\u2010snow partitioning is fundamental to hydrological modeling and hazard prediction, yet traditional surface\u2010meteorology\u2010only phase partitioning methods (PPMs) still struggle for near\u2010freezing conditions. We assess snowfall\u2010to\u2010precipitation ratios (S/P) derived from surface\u2010only and atmosphere\u2010profile\u2010based PPMs across the continental U.S. using ground station measurements. Profile\u2010based methods significantly increase snow season mean S/P correlation from 0.87 to 0.94, and reduce monthly bias magnitude and spread. The largest improvements occur in above\u2010freezing, moderately dry months, and below\u2010freezing, wet months with more frequent near\u2010surface melting or melting\u2010refreezing profiles. Atmospheric profile conditions also explain seasonal bias pattern differences between the western and eastern U.S. An EnergyPhase look\u2010up\u2010table implementation is the top\u2010performing profile\u2010based method overall, although relative performances of three EnergyPhase implementations vary with ENSO phase and snow\u2010to\u2010liquid ratio treatments. These findings highlight that atmospheric profiles are essential for improving snowfall estimates in basins where traditional PPMs perform poorly, including the Northeast and Pacific West."
+  },
+  {
+    "id": "41f5d0f754486b0f",
+    "title": "Informing Monitoring Strategies for Summertime Ozone and PM2.5 using TEMPO HCHO",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125528?af=R",
+    "content": "Abstract\nFormaldehyde (HCHO) can be a valuable indicator of photochemical activity because it is a key intermediate in atmospheric hydrocarbon oxidation and has documented correlations with surface ozone and organic aerosol. Building on prior airborne studies of this relationship, high\u2010precision HCHO column measurements from the Tropospheric Emissions: Monitoring of Pollution (TEMPO) geostationary satellite offer unique opportunities for satellite\u2010driven air quality assessment. We compare TEMPO HCHO columns with surface O3 and PM2.5 monitors across five major US cities: New York, Houston, Los Angeles, Atlanta, and Chicago. TEMPO HCHO effectively captures the spatial variability of both pollutants at monitoring locations, demonstrating that satellite\u2010mapped HCHO can assess unmonitored areas and identify air quality hotspots. Houston exhibits the most prominent unmonitored hotspot, though other cities also reveal populated areas with elevated HCHO. These findings demonstrate that TEMPO reliably identifies photochemical hotspots driving urban air quality, providing valuable insights for public health, management, and regulatory decision\u2010making."
+  },
+  {
+    "id": "dcc84eca2f3689bd",
+    "title": "Merits and challenges of plasma proteomics on association replicability",
+    "link": "https://www.nature.com/articles/s42003-026-11454-8",
+    "content": ""
+  },
+  {
+    "id": "2528496031359362",
+    "title": "MV2HS: an integrated framework for fine grained rice pest recognition using the RicePest3S10 benchmark",
+    "link": "https://www.nature.com/articles/s41598-026-84048-3",
+    "content": ""
+  },
+  {
+    "id": "200bf76f45e38808",
+    "title": "A graphformer fusion network with ocotillo optimization detects facial paralysis using landmark graphs and transformer features",
+    "link": "https://www.nature.com/articles/s41598-026-79608-6",
+    "content": ""
+  },
+  {
+    "id": "d00516f2b2fa2761",
+    "title": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial",
+    "link": "https://www.nature.com/articles/s41591-026-04848-y",
+    "content": ""
+  },
+  {
+    "id": "9e27d618e7254c2c",
+    "title": "Detecting anthropomorphization of artificial intelligence in YouTube discourse using multi-label machine learning",
+    "link": "https://www.nature.com/articles/s41598-026-83248-1",
+    "content": ""
+  },
+  {
+    "id": "33750093a9086512",
+    "title": "Genome-scale metabolic reconstruction of Bos taurus and multi-omics analysis of Hanwoo muscle satellite cells to advance cultured meat production",
+    "link": "https://www.nature.com/articles/s41538-026-01266-9",
+    "content": ""
+  },
+  {
+    "id": "a7b3f5c26971b537",
+    "title": "Mobile genetic elements drive microbial structural genome plasticity underlying dietary adaptation in the bovine gastrointestinal tract",
+    "link": "https://www.nature.com/articles/s41522-026-01206-1",
+    "content": ""
+  },
+  {
+    "id": "636df93b4ebdabee",
+    "title": "Deep learning segmentation of the mandibular condyle trained on unilateral temporomandibular joint CBCT: morphological assessment and transfer to bilateral scans",
+    "link": "https://www.nature.com/articles/s41598-026-84148-0",
+    "content": ""
+  },
+  {
+    "id": "1ad446135cc70bc1",
+    "title": "A hybrid SVM\u2013CNN model with decision-level fusion for wearable multi-sensor-based badminton stroke recognition",
+    "link": "https://www.nature.com/articles/s41598-026-80290-x",
+    "content": ""
+  },
+  {
+    "id": "5a99ff09001ae63c",
+    "title": "A single cell atlas reveals dynamic perinatal factors during mouse bone marrow development",
+    "link": "https://www.nature.com/articles/s42003-026-11459-3",
+    "content": ""
+  },
+  {
+    "id": "67491d02f972d03e",
+    "title": "The need for integrated clinical annotation of somatic and germline variants with OncoKBTM",
+    "link": "https://www.nature.com/articles/s41698-026-01804-4",
+    "content": ""
+  },
+  {
+    "id": "c0cc81c467213128",
+    "title": "Advancing single-cell histology sample analysis with characterization of structural order",
+    "link": "https://www.nature.com/articles/s41598-026-83011-6",
+    "content": ""
+  },
+  {
+    "id": "a79ed03053d316b2",
+    "title": "Integrated in vitro, in vivo and in silico characterization of a freeze-dried celecoxib-HP-\u03b2-cyclodextrin complex",
+    "link": "https://www.nature.com/articles/s41598-026-84441-y",
+    "content": ""
+  },
+  {
+    "id": "68d07e34318f3f32",
+    "title": "The homeobox transcription factor HbxB coordinates distinct gene regulatory networks for asexual development and secondary metabolism in Aspergillus nidulans",
+    "link": "https://www.nature.com/articles/s41598-026-83522-2",
+    "content": ""
+  },
+  {
+    "id": "f61fd75a8556fe6c",
+    "title": "An edge\u2013cloud internet of things framework with knowledge distillation for tomato leaf disease classification and detection",
+    "link": "https://www.nature.com/articles/s41598-026-79012-0",
+    "content": ""
+  },
+  {
+    "id": "5015abf223319a42",
+    "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
+    "link": "https://www.nature.com/articles/s41746-026-03516-2",
+    "content": ""
+  },
+  {
+    "id": "1b0a8b1fd5488a8f",
+    "title": "Integrated LC\u2013MS chemometrics and in silico prioritization identify cytotoxic metabolite candidates from Red Sea brown algae",
+    "link": "https://www.nature.com/articles/s41598-026-77589-0",
+    "content": ""
+  },
+  {
+    "id": "b8b1f53d1b25f87a",
+    "title": "Towards a self-optimising, closed-loop AI ecosystem for precision cardiovascular interventions: the SAFER framework",
+    "link": "https://www.nature.com/articles/s44325-026-00168-9",
+    "content": ""
+  },
+  {
+    "id": "96b3bd46ac9acaac",
+    "title": "Segmentation of synchrotron microtomography data of peripheral nerve with nnU-Net",
+    "link": "https://www.nature.com/articles/s41598-026-83980-8",
+    "content": ""
+  },
+  {
+    "id": "e93439a1d5058dd4",
+    "title": "A digital tool for prioritising high-volume safety signals: Global Vaccine Data Network dashboard case study",
+    "link": "https://www.nature.com/articles/s44482-026-00054-2",
+    "content": ""
+  },
+  {
+    "id": "29b7d8a5009c4d53",
+    "title": "Immunological signatures of lactylation-related genes in ischemic stroke: a bulk and single-cell transcriptomic study",
+    "link": "https://www.nature.com/articles/s41598-026-84368-4",
+    "content": ""
+  },
+  {
+    "id": "1d87fb3e25224f9c",
+    "title": "De novo peptide sequencing rescoring and false discovery rate estimation with Winnow",
+    "link": "https://www.nature.com/articles/s41467-026-80056-z",
+    "content": ""
+  },
+  {
+    "id": "b564c06cd3831db8",
+    "title": "EfficientNet-driven DeepLabV3+ with self-attention and strip pooling for fast and accurate brain tumour segmentation",
+    "link": "https://www.nature.com/articles/s41598-026-82404-x",
+    "content": ""
+  },
+  {
+    "id": "b46dd3b5dbfbbcca",
+    "title": "Selecting innovative trial designs for COVID-19 and influenza vaccines: a policy-informed scoping review and design-selection framework",
+    "link": "https://www.nature.com/articles/s41541-026-01622-6",
+    "content": ""
+  },
+  {
+    "id": "e9d52d14ca5b205b",
+    "title": "Tidal modulation of spatial structure and cross\u2010shore variability of chlorophyll a in tropical coastal waters",
+    "link": "https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70583?af=R",
+    "content": "Abstract\nTidal forcing is a major driver of phytoplankton variability in coastal ecosystems, yet its influence on the spatial configuration of chlorophyll a (Chl a) across nearshore\u2013offshore gradients remains poorly quantified in tropical waters. This study examined how spring and neap tidal conditions alter the magnitude, spatial structure, and cross\u2010shore distribution of Chl a using geostatistical analyses and linear mixed\u2010effects modeling. Empirical semivariograms were constructed separately for each tidal phase and fitted with spherical and exponential models to characterize spatial dependence and guide ordinary kriging interpolation. Cross\u2010validation metrics were used to evaluate predictive performance, while mixed\u2010effects models tested the influence of tide, station group, and their interaction. Results showed significantly higher mean Chl a concentrations during spring tide; however, spatial gradients were more homogeneous compared to neap conditions. Spring tide exhibited moderate spatial autocorrelation extending approximately 40\u201350\u2009km, suggesting enhanced mixing and redistribution of phytoplankton biomass. In contrast, neap tide demonstrated stronger spatial heterogeneity and a pronounced nearshore hotspot, with larger cross\u2010shore differences and extended spatial continuity. Kriging predictions during neap tide showed improved performance, indicating a systematic ecological gradient. The mixed\u2010effects analysis revealed significant main effects of tide and station group and a strong interaction, confirming that tidal phase modifies the strength of cross\u2010shore variability. Overall, tidal dynamics influenced not only average Chl a concentrations but also the spatial scale of phytoplankton biomass structuring. Incorporating tidal context into spatial modeling and sampling strategies may therefore improve coastal monitoring efforts and advance understanding of how hydrodynamic energy regulates phytoplankton distribution in tropical coastal environments."
+  },
+  {
+    "id": "a69d89aeb0fe5a4e",
+    "title": "Ocean acidification increases phosphorus release and bioavailability from biomass\u2010fire ash",
+    "link": "https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70579?af=R",
+    "content": "Abstract\nAtmospheric deposition supplies phosphorus (P) to the surface ocean and can alleviate nutrient limitation in stratified, oligotrophic regions. While mineral dust and volcanic aerosols are recognized P sources, wildfire ash has recently emerged as a potentially important but poorly constrained contributor. Here, we experimentally quantify P release from wildfire ash under seawater pH conditions representative of past, present, and projected future atmospheric CO2 levels (pCO2), and assess the biological availability of ash\u2010derived P. Ash produced under controlled laboratory conditions from Mediterranean forest biomass and agricultural residues, without atmospheric aging or soil contamination, was incubated in artificial seawater equilibrated to four pCO2 scenarios (180, 420, 1000, and 2000\u2009ppm). Both ash types were dominated by Ca\u2010bound P, and dissolved phosphate release increased systematically with increasing pCO2, consistent with the expected pH sensitivity of Ca\u2013P minerals. Agricultural ash released substantially more P than forest ash across all treatments, reflecting differences in the total P content and mineralogy. Most P mobilization occurred within the first hours following ash addition, indicating a short but intense release pulse. Phytoplankton growth experiments confirmed the biological availability of ash\u2010derived P, although biological responses varied with pCO2. Together, these results demonstrate that ocean acidification can enhance the release of wildfire ash\u2010derived P, while its true fertilization potential depends on ash composition and environmental context. As wildfire activity intensifies under climate change, understanding the contribution of ash\u2010derived P to marine nutrient cycling may become increasingly important."
+  },
+  {
+    "id": "7bcc29b3a02573ba",
+    "title": "SCO2835 is required for cellulose-like glycan secretion in Streptomyces coelicolor",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.773147v1?rss=1",
+    "content": "Background: Surface polysaccharide secretion requires coordinated remodeling of the bacterial cell envelope, yet how this process is spatially organized in Gram-positive bacteria remains poorly understood. In Streptomyces coelicolor, a cellulose-like glycan is synthesized at growing hyphal tips and must traverse the thick peptidoglycan layer before being deposited at the cell surface. Here, we investigated the function of SCO2835, a previously uncharacterized protein encoded within the cellulose like glycan biosynthetic gene cluster. Results: Loss of SCO2835 impaired growth under hyperosmotic conditions, reduced cellulose-like glycan deposition, and increased susceptibility to lysozyme, accompanied by the formation of cell wall-deficient cells at hyphal tips. SCO2835 contains a functional N-terminal signal peptide and localizes predominantly to actively growing hyphal tips. Bacterial two-hybrid analyses revealed interactions between SCO2835 and components of the glycan secretion machinery, including CslZ, CslA, GlxA and StlP. Biochemical analyses further demonstrated that SCO2835 binds {beta}-(1,4)-linked glycans, including peptidoglycan. Conclusions: These findings identify SCO2835 as a component of the cellulose-like glycan secretion machinery in S. coelicolor. We propose that SCO2835 contributes to glycan secretion at hyphal tips by linking the secretion machinery to the cell envelope, thereby supporting cell-envelope integrity and bacterial morphogenesis."
+  },
+  {
+    "id": "0ab804f1f01e3fdc",
+    "title": "Akkermansia genomic phase variation shapes context-dependent host interactions",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772750v1?rss=1",
+    "content": "Akkermansia muciniphila (Amuc) is a prominent human gut commensal associated with several diseases and treatment responses, and a candidate next-generation probiotic for metabolic and immunological health. Yet, its biological effects vary across hosts and are not fully explained by bacterial abundance or strain identity. Here, we broadly charted a landscape of genomic phase variation (gPV) in Amuc and show that gPVs generate extensive reversible heterogeneity within Amuc populations. We identified 43 gPV loci affecting 94 genes, with enrichment in bacterial surface-associated functions, especially proteins with a signature PEP-CTERM sorting motif. Analysis of ~3,000 Amuc-positive human gut metagenomes revealed gPV shaped by both host (e.g. age) and microbial factors (gut microbiome composition, Akkermansia strain). When comparisons were restricted to the same bacterial strain, gPV configurations were more similar within individuals over time than between individuals, while greater fluctuations were observed during early life. Experimental colonization of mice reproducibly selected specific gPV orientations, and human gPV configurations were frequently lost during cultivation, together suggesting that individual gPV loci are subject to distinct selective pressures during host colonization. Finally, we showed that selected phase-variable PEP-CTERM proteins altered the physiology of human intestinal epithelial cells, suggesting roles in modulating host cellular responses. Together, our findings establish gPV as a source of functional heterogeneity beyond strain identity, providing a mechanism through which the same Amuc strains may interact differently within and across hosts. Accounting for this within-strain plasticity may improve the efficacy of Akkermansia-based interventions."
+  },
+  {
+    "id": "4c322ed97c934743",
+    "title": "Glycogen and sucrose-cycle deletions in cyanobacteria shift photosynthetic constraint and production potential",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773175v1?rss=1",
+    "content": "Removing native carbon sinks is a common strategy for improving heterologous production in cyanobacteria, yet storage pathways and ATP-consuming futile cycles are rarely distinguished despite their different metabolic effects. Here, we compared wild-type Synechocystis sp. PCC 6803 with a glycogen-deficient strain ({Delta}glgC) and a strain lacking sucrose-phosphate synthase ({Delta}sps). We evaluated growth rate, chlorophyll fluorescence, macromolecular composition, and proteomic and extracellular metabolite profiles across a light intensity range 35-300 mol photons m-2 s-1. Both deletion strains accelerated growth under light limitation and both reduced growth under high light, however, activating different routes. The two strains differed in where photosynthesis was constrained: in ({Delta}glgC), electron transfer from the plastoquinone pool towards the terminal PSI acceptors became progressively less efficient, whereas {Delta}sps sustained electron transport at or above the WT level throughout the chain. {Delta}glgC exported TCA-cycle acids, reduced its PSII antenna, and lost growth steeply between 100 and 200 mol photons m-2 s-1. {Delta}sps did not export glycolysis or TCA-cycle metabolites, maintained high capacity of electron transport rate, and increased Flv1 abundance at the irradiance where growth began to decline. At intermediate light, metabolic reconstruction predicted distinct metabolic surpluses: carbon accumulation at TCA-cycle branch points in {Delta}glgC, and reducing-power accumulation at the PSI acceptor side in {Delta}sps. Flux balance analysis (FBA) identified a stoichiometric advantage for {Delta}sps, predicting a lower growth penalty for the production of 28 products simulated in all three backgrounds, consistent with an approximately 21% lower ATP demand for biomass synthesis in {Delta}sps. This advantage did not demonstrate increased production capacity: carbon overflow in {Delta}glgC may provide additional carbon for product formation, but its use depends on whether the product pathway can access and consume it. Production backgrounds should therefore be selected according to product-specific metabolic requirements and operating irradiance, rather than assuming that removal of a native sink is inherently beneficial."
+  },
+  {
+    "id": "234ff4dfd9233759",
+    "title": "Programmed Peroxisome Remodeling Controls the Timing of Explosive Trap Morphogenesis",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.11.773204v1?rss=1",
+    "content": "Rapid morphogenetic transitions require cells to establish a specialized physiological state before undergoing dramatic changes in shape. Constricting ring (CR) cells of nematode-trapping fungi provide an extreme example: they inflate within 0.1-1 s but require prolonged maturation before acquiring full predatory competence. Here, using Drechslerella dactyloides, we identify programmed peroxisome remodeling as a developmental mechanism that controls the timing of explosive trap morphogenesis. Reactive oxygen species (ROS) are required during CR development, and depletion of ROS disrupts ring formation, delays maturation, and reduces inflation efficiency. Transcriptomic analyses reveal coordinated activation of peroxisome biogenesis, fission, and ROS-associated pathways during CR maturation. Live-cell imaging further reveals a stereotyped peroxisome remodeling program in developing CR cells, characterized by de novo biogenesis, transient enlargement into giant peroxisomes, PEX11-dependent fission into punctate organelles, and loss of detectable RFP-PTS1 signal. Disrupting peroxisome fission elevates ROS levels, accelerates CR maturation, promotes premature acquisition of trapping competence, and enhances early inflation capacity. These findings establish peroxisome remodeling as a developmental checkpoint that sets the physiological state required for explosive morphogenesis. More broadly, our study reveals how programmed organelle dynamics can control developmental timing by coupling metabolic state to rapid cellular transformation."
+  },
+  {
+    "id": "d95913477ab65326",
+    "title": "Virus-induced ADP-ribosylation activates a conserved immune NADase",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772848v1?rss=1",
+    "content": "SIRim domains are NADase immune effectors found across all domains of life, but the mechanisms that activate most SIRim-containing systems remain unclear. Here, we systematically surveyed SIRim-containing antiphage systems and identified NETI (NADase Effector Triggered by Infection-derived ADP-ribosylation), a conserved Macro-SIRim protein found in bacteria and eukaryotes. We demonstrate that bacterial NETI protects against phage infection by sensing virus-induced ADP-ribosylation, which triggers allosteric activation of the SIRim NADase and cellular NAD+ depletion. Cryo-EM structures of three NETI conformational states reveal a tetramer-wide allosteric mechanism coupling ADP-ribose sensing by the macrodomain to activation of the SIRim NADase. Phylogenetic analyses show that the Macro-SIRim architecture originated in bacteria and was subsequently horizontally transferred as a complete protein to eukaryotes. We further show that expression of eukaryotic NETI in Dictyostelium discoideum confers ADP-ribose-dependent NADase activity, establishing conservation of this biochemical function across domains of life. Given the central role of ADP-ribosylation in eukaryotic immunity and pathogenesis, our findings suggest that infection-induced ADP-ribosylation may constitute an infection-associated molecular pattern sensed across domains of life."
+  },
+  {
+    "id": "9fb197ae0793fc84",
+    "title": "Coumarin-based antimicrobial candidates: Structural diversification and integrated in silico, in vitro and in vivo evaluation",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772828v1?rss=1",
+    "content": "Non-healing wound infections are frequently sustained by such microorganisms as Staphylococcus aureus, Pseudomonas aeruginosa, and Candida albicans. In this study, a structurally diverse library of synthesized and commercially available coumarin-based and organophosphorus compounds and non-coumarin comparators was evaluated for antimicrobial activity against these clinically relevant pathogens. The tested panel included allyl-substituted coumarins, alkyl esters of coumarin-3-carboxylic acid, phosphine oxide derivatives, coumarin phosphonates, and selected non-coumarin comparators, with menthol used as a reference natural compound. Several coumarin-based compounds produced greater reductions in microbial metabolic activity than menthol, with compound II.20 (parent coumarin) being the most effective against S. aureus, while compound I.6 (allyl-substituted coumarin) displayed the most pronounced activity against P. aeruginosa and C. albicans. The organophosphorus derivatives generally showed moderate or limited antimicrobial effects under the tested conditions, potentially reflecting differences in polarity and membrane partitioning. Some compounds increased the TTC-based metabolic signal; for the examined compound-strain combination, this increase was not accompanied by an increase in viable cell counts. The two most promising compounds, I.6 and II.20 (parent coumarin), were subsequently evaluated against preformed biofilms. Both reduced biofilm metabolic activity, outperforming menthol in selected species-concentration combinations, although their effects were weaker than those observed against planktonic cells. Live/dead fluorescence microscopy complemented the metabolic assessment. Preliminary safety assessment showed no cytotoxicity according to the applied L929 fibroblast viability criterion at 1 mg/mL and high larval survival in the in vivo Galleria mellonella model over the observation period. In silico ADME profiling indicated generally drug-like physicochemical properties for the coumarin derivatives, while exploratory molecular docking yielded more favorable scores for I.6 than for II.20 or menthol in selected bacterial quorum-sensing receptor models, prioritizing LasR and PqsR for subsequent mechanistic studies in P. aeruginosa. Overall, the results identify I.6 and II.20 as promising lead structures for further development of antibiofilm agents targeting wound-associated bacterial and fungal pathogens."
+  },
+  {
+    "id": "67e26066162b10be",
+    "title": "Sulfur oxidation and incomplete denitrification in the genus Stappia: insights from cultivation, comparative genomics, and environmental metagenomics",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772865v1?rss=1",
+    "content": "The genus Stappia occurs in diverse natural and engineered environments, yet its metabolic diversity and potential contributions to biogeochemical cycling remain poorly understood. Here, we integrated cultivation, physiological characterization, and comparative genomics, to investigate sulfur oxidation and denitrification within this genus. Strain ICDLI1TA098?, isolated from deep-sea sediment of the Mariana Trench and proposed as Stappia sulfuroxidans sp. nov., represents the first cultured member of a species-level lineage previously known only from metagenomic data. The isolate exhibited heterotrophic growth, oxidized thiosulfate and sulfide to sulfate, and reduced nitrate to nitrous oxide (N?O). It also grew at hydrostatic pressures ranging from 0.1 to 40 MPa, with optimal growth at atmospheric pressure. Comparative genomic analysis revealed that all 18 Stappia-affiliated genomes harbored sqr and/or genes encoding components of the Sox system, suggesting that sulfur-oxidation potential is a conserved metabolic feature of the genus. Of the 12 genomes with predicted denitrification potential, nine, lacked the nitrous oxide reductase gene (nosZ), suggesting widespread potential for incomplete denitrification. Metagenomic analysis of public datasets revealed the occurrence of Stappia across diverse habitats, including a widespread vertical distribution within the Mariana Trench region (spanning bathypelagic depths of ~4,000 m to hadal depths of >9,000 m), with relatively high abundances in activated sludge, wastewater, biofilms, and phycosphere communities. Together, these findings expand our understanding of the metabolic diversity of Stappia and identify this genus as a potential contributor to sulfur transformations and N?O production in natural and engineered ecosystems."
+  },
+  {
+    "id": "a094398431fd5820",
+    "title": "Diabetes disrupts colonization resistance to Klebsiella pneumoniae, which is reversed by GLP-1 receptor agonism",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772586v1?rss=1",
+    "content": "Diabetes mellitus increases susceptibility to bacterial infection, but the mechanisms connecting metabolic disease to opportunistic pathogen colonization and subsequent invasive disease remain poorly understood. Because intestinal colonization frequently precedes Klebsiella pneumoniae (Kp) infection, we tested whether obesity-associated diabetes disrupts microbiota-mediated colonization resistance. Following oral inoculation, db/db mice exhibited increased intestinal Kp abundance compared with non-diabetic controls, and antibiotic-mediated disruption of the gut microbiota abolished this genotype-associated difference. Although pre-colonization microbial communities differed between diabetic and control mice, these differences did not yield a reproducible taxonomic signature associated with Kp abundance. Kp populations progressively expanded by approximately four orders of magnitude in db/db mice while remaining comparatively stable in controls. Expansion was accompanied by dissemination to peripheral organs and increased mortality. Measurements of short-chain fatty acids, pH, baseline intestinal inflammation, functional Kp metabolic requirements, and growth in intestinal contents likewise failed to identify a constitutively permissive luminal environment sufficient to explain susceptibility. Moreover, streptozotocin-induced hyperglycemia and short-term diet-induced weight gain were insufficient to reproduce the db/db phenotype. Strikingly, treatment with semaglutide, a glucagon-like peptide-1 receptor (GLP-1) agonist, reversed progressive Kp expansion and improved survival despite persistent hyperglycemia, minimal effects on weight gain, and no direct inhibition of Kp growth. Increases in gut inflammation emerged after colonization in db/db mice and tracked with increasing Kp density. Together, these findings demonstrate that obesity-associated diabetes destabilizes microbiota-mediated control of intestinal Kp through a dynamic process that is not explained by a single baseline taxonomic or metabolic feature. Pharmacologic restoration by GLP-1 receptor agonism identifies colonization resistance as a therapeutically malleable barrier linking metabolic disease to opportunistic infection."
+  },
+  {
+    "id": "8fa53ae7d7e582eb",
+    "title": "A functional UFMylation system is required for the co-translational quality control and stability of the dengue virus NS1 protein",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772911v1?rss=1",
+    "content": "Dengue virus (DENV) genome translation is carried out in endoplasmic reticulum (ER)-associated ribosomes, imposing a severe burden that results in translocon translational stalling. To maintain ER proteostasis upon ribosomal arrest, eukaryotic cells rely on the ER-associated ribosome quality control pathway, a surveillance mechanism governed by the conjugation of ubiquitin-fold modifier 1 (UFM1) to the 60S ribosomal protein L26 (RPL26). UFMylation was recently identified as a proviral factor for Orthoflaviviruses; however, specific viral substrates and mechanistic details during DENV infection remain unclear. Here, we demonstrate that DENV infection in human hepatoma HepG2 cells induces RPL26 di-UFMylation at late stages of the replication cycle (72 hpi). Confocal microscopy and in situ proximity ligation assays revealed cytoplasmic and perinuclear interaction between RPL26 and the ER-translocated viral non-structural NS1 protein, but not with cytosolic NS3. siRNA-mediated knockdown of RLP26, UFL1 and UFSP-2 significantly reduced intracellular NS1 levels, NS1 secretion, and infectious viral progeny in different mammalian cell lines (HepG2, Huh-7 and BHK-21) without altering viral RNA replication or cytosolic NS3 and NS5 levels. Furthermore, recombinant NS1 expression in Huh-7 cells confirmed that NS1 expression alone suffices to trigger cellular UFMylation, and that UFL1 knockdown affects NS1 stability. Finally, infected cells knocked down for UFL1 and treated with bortezomib or bafilomycin A1 showed that UFMylation obstruction diverts NS1 and RPL26 from proteasomal turnover toward lysosomal, but not proteasomal, clearance. Our findings indicate that a dynamic RPL26 UFMylation system protects DENV NS1 from autophagic degradation via ER-phagy and is necessary for a successful viral replication cycle."
+  },
+  {
+    "id": "cdf8b4c1f23de8ed",
+    "title": "A giant virus from the open sea encodes an extensive metabolic repertoire",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.08.772427v1?rss=1",
+    "content": "Large, DNA-containing viruses in the phylum Nucleocytoviricota encode broad suites of proteins involved in cellular metabolism. Here we describe Florenciella sp. virus SA1 (FloV-SA1), a virus isolate that further expands the metabolic repertoire documented in a single virus strain. FloV-SA1, isolated from the central North Pacific Ocean, exhibits a broad host range, infecting multiple orders of mixotrophic unicellular algae in the class Dictyochophyceae. Phylogenetic analysis places FloV-SA1 as only the third cultivated member of the family Schizomimiviridae (order Imitervirales, phylum Nucleocytoviricota). The FloV-SA1 nucleocapsid is approximately 365 nm in diameter with an envelope that extends its profile to over 400 nm. The 1.38 Mbp genome of FloV-SA1 encodes 1,465 predicted genes. The virion size and genome length of FloV-SA1 make it one of the largest known phytoplankton-infecting viruses. FloV-SA1 encodes most of the enzymes in the glycolysis/gluconeogenesis pathways and the tricarboxylic acid (TCA) cycle, and an unprecedented number of enzymes involved in carbohydrate metabolism (n = 42), particularly the synthesis of nucleotide-activated saccharides. It also encodes a near-complete pathway for the synthesis of phosphatidylethanolamine (PE), a major phospholipid in biological membranes. We hypothesize that the PE and nucleotide sugars are used in the formation of the unusual envelope of the FloV-SA1 virion, which may aid in virion uptake, perhaps by mimicking the membranes of the host's bacterial prey. The many FloV-SA1 genes related to carbon metabolism and biosynthesis may promote a degree of autonomy during viral replication that facilitates the broad host range of this virus."
+  },
+  {
+    "id": "4f0cf04b8cbe2852",
+    "title": "Physicochemical correlates of ionic inhibition for Acidithiobacillus ferrooxidans grown on ferrous iron",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772762v1?rss=1",
+    "content": "Acidophilic extremophiles inhabit natural environments with high concentrations of some dissolved metals. The breadth and physiological basis of this ionic tolerance are not completely understood. Consequently, biotechnologies that use these microorganisms cannot yet be designed for environments that contain high concentrations of other dissolved metals. We examined the apparent tolerance of Acidithiobacillus ferrooxidans ATCC 23270 to 51 inorganic salts when Fe2+ was used as an energy substrate under aerobic conditions at pH 1.8. Of these tests, half-maximal inhibitory concentrations were estimated within the tested range for 38 salt and pH conditions. Among cations, lower inhibitory concentrations were associated with a higher covalent index and a more positive reduction potential and, after omission of Ag+, with a lower first hydrolysis constant and a less soluble metal sulfide, consistent with binding of soft cations to sulfur-donor ligands and of charge-dense cations to oxygen-donor ligands. These findings raise the possibility that adaptations enabling Fe2+-based respiration under acidic conditions could also protect against uncommon or foreign ions while creating vulnerabilities to others. Resolving how and why extracellular chemistry, metal transport, and respiratory proteins influence these vulnerabilities could help predict tolerance and potentially expand the use of acidophiles for processing industrial streams."
+  },
+  {
+    "id": "26a8e62fedb2c48e",
+    "title": "Chromatin accessibility and rewired transcription factor circuits govern adhesion in Candidozyma auris",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.09.772649v1?rss=1",
+    "content": "Candidozyma auris outbreaks are driven by its ability to colonize diverse surfaces. We previously demonstrated that the adhesin Scf1 is required for surface attachment and for virulence, but the transcriptional regulation of this novel adhesin remained unknown. Here, we defined the regulatory circuitry controlling SCF1 and find that it differs from the adhesion circuitry of C. albicans on multiple levels. ATAC-seq revealed that chromatin accessibility at the SCF1 promoter varies between high and low adhesive strains. RNA-seq and qRT-PCR implicated Tup1 as a repressor of SCF1 expression, yet deletion of other putative subunits of the Tup1 complex suggested that the complex composition is rewired in C. auris. Using systematic deletion of transcription factors, we observed that transcription factors canonically governing adhesion in C. albicans do not do so in C. auris, with the single exception of Efg1. Efg1 regulation of adhesion varied in a strain-dependent manner, either acting as a repressor or an activator depending on genetic background. Efg1 also appears to function independently of the PKA cascade, although the PKA regulator Bcy1 does contribute to adhesion. Together, these results reveal extensive rewiring of the regulatory circuits governing adhesion in C. auris and provide an example of how a novel gene is integrated into existing genetic circuitry."
+  },
+  {
+    "id": "eaf6a8bb632484cc",
+    "title": "Optimal control for modeling biological regulation in soil and plant systems",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1?rss=1",
+    "content": "Soil biogeochemical processes, from organic matter decomposition to nutrient supply for plant growth, depend on how microorganisms and plants regulate resource use, yet process-based models seldom represent why that regulation takes the form it does. Most models prescribe it through fixed rates, parameters, and allocation rules, which embed implicit assumptions about biological regulation. These assumptions become consequential as models are used to project responses to conditions outside those used to estimate their parameters. Here we argue that optimal control offers a complementary approach, in which time-varying regulation is derived from resource balances, physiological trade-offs, and an explicit hypothesis about biological performance, particularly where present activity alters the resources available for later growth or survival. We describe the components of an optimal-control problem and use published studies of microbial uptake, ligninolytic activity, and belowground plant carbon allocation to illustrate the strategies it can derive, without treating computed optima as evidence that organisms behave optimally. To support wider use, we introduce eco_opt, an open-source Python package we developed for formulating and solving such problems within process-based models. We also examine what the optimal strategies derived from process-based models can and cannot reveal about biological regulation, how they can be carried into larger models, and how they can be evaluated against observations. By moving from prescribing how fast organisms act to explaining why their regulation takes the form it does, optimal control would allow researchers to ask how that regulation, and the decomposition and nutrient fluxes it governs, would change as temperature, moisture, nutrient supply, and land use alter the trade-offs that shape it."
+  },
+  {
+    "id": "dea8e495398cdb29",
+    "title": "Climatic gradients and landscape heterogeneity shape variation in Anopheles mosquito assemblage structure across Tanzania",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.10.772853v1?rss=1",
+    "content": "Context. Anopheles species differ in their contribution to malaria transmission, making assemblage composition relevant to surveillance. However, environmental and spatial contributions to assemblage variation remain unclear across scales. Objectives. We characterised assemblage structure, examined environmental associations among and within villages, assessed independent and shared environmental and spatial contributions, and compared taxon-specific responses. Methods. We analysed 7,580 molecularly identified mosquitoes (17 taxa) from 442 sampling points in 24 villages, one per district, across mainland Tanzania (2020-2023). We evaluated whether sampling points formed distinct environmental clusters and characterised diversity and dominance. Community and taxon analyses related composition, occurrence and abundance where present to climate, land cover and cattle and goat densities; variation partitioning separated environmental, spatial and sampling-context contributions. Results. The study area spanned six environmental strata, from semi-arid inland to humid coastal and lakeshore settings. Observed richness ranged from 1 to 12 taxa per village. Assemblage dissimilarity was dominated by taxonomic turnover (77% of Sorensen dissimilarity) and reciprocal abundance differences (balanced abundance variation: 68% of Bray-Curtis dissimilarity). Environmental conditions, space and sampling context accounted for 33.3% of compositional variation, with unique contributions of 15.9% from environment and 2.5% from space. Climate was the only environmental domain significantly associated with composition among villages. Within villages, only livestock density was significantly associated, accounting for 0.3%. In ordination, for example, An. arabiensis dominance aligned with drier, precipitation-seasonal conditions, whereas An. gambiae s.s. and An. funestus s.s. aligned with humid conditions. The latter two showed contrasting alignments with built-up and tree-shrub cover, respectively. Climate contributed the largest share of explained occurrence variation in most modelled taxa, including An. pharoensis, whereas land cover predominated in others, including An. rivulorum. Where present, An. arabiensis abundance was positively associated with cattle density. Conclusions. Anopheles assemblages show broad climatic organisation, within which individual taxa have distinct environmental associations. Climatic similarity therefore need not imply similar land-cover associations or abundance patterns among vectors. Integrating community and taxon perspectives supports incorporating climatic stratification into surveillance planning, with sites distributed across contrasting climatic settings and selected within each setting to represent variation in land cover and the types and availability of alternative hosts."
   }
 ]
