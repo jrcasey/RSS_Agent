@@ -1720,5 +1720,335 @@
     "title": "Anatomy of a voice: Using domain knowledge to build fully explainable lightweight AIID classifiers",
     "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775085v1?rss=1",
     "content": "Passive acoustic monitoring (PAM) is firmly established in conservation management and ecology as an effective non-invasive technique for wildlife monitoring, and it is widely used in combination with AI for automatic evaluation. The majority of this work so-far has been focused on species-level recognition. However, many important tasks require population level data, such as abundance and density estimates, and this cannot be generated from species-level recognition. Therefore, the automated acoustic identification of individuals (AIID) within a species has recently attracted increasing attention. Progress with AI for AIID is unfortunately relatively slow, owing in large parts to the fact that the most widely used class of AI methods (deep learning) requires large amounts of training data, which is extremely hard to obtain for individual animals, in particular with non-invasive procedures. A separate, second drawback of these methods is that they operate as black-boxes. Even when they recognise individuals correctly, they offer no insights into the characteristics of vocal individuality. Here we show how human-in-the-loop xAI (explainable AI) in combination with broad-sketch domain knowledge of animal vocalisations in general can be used to generate detailed knowledge about vocal individuality in a specific target species, and how this can subsequently be exploited to build AIID classifiers that work with very small amounts of training data, outperforming deep learning in the low data regime. As these embedders enable re-identification without any training for new individuals, they provide a viable foundation for completely non-invasive capture-recapture."
+  },
+  {
+    "id": "714264e42cb001f1",
+    "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aei7982",
+    "content": "The inhomogeneous adsorption and uneven coverage of self-assembled molecules (SAMs) remain a critical challenge in the scalable fabrication of perovskite solar devices. We report a physical strategy for SAM homogenization by applying an electric field ..."
+  },
+  {
+    "id": "1953989f6c4861a0",
+    "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aeg3532",
+    "content": "How bacterial antiphage systems convert small-molecule danger signals into effector responses remains poorly understood. We show that N6-methyl-deoxyadenosine monophosphate (m6-dAMP), released during phage-induced degradation of Dam-methylated host DNA, ..."
+  },
+  {
+    "id": "ff87d55c2793b2a6",
+    "title": "Programmed mineralization of metal oxides by de novo\u2013designed protein templates | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aef4193",
+    "content": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two ..."
+  },
+  {
+    "id": "d1c87faf3c2ccfe7",
+    "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aef2946",
+    "content": "Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo ..."
+  },
+  {
+    "id": "4def3f9965ac17a9",
+    "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aee0655",
+    "content": "Pelvic organ dysfunction is a major driver of disability after spinal cord injury (SCI). Loss of supraspinal communication prevents voluntary urination and defecation. Limited therapeutic options currently leave many patients dependent on lifelong ..."
+  },
+  {
+    "id": "0d3260d100b636cd",
+    "title": "The skills that must not be lost | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aeo0635",
+    "content": "The use of artificial intelligence (AI) in medicine has been widely perceived as a way to improve patient outcomes, increase efficiency, and lower costs for health systems under resource constraints. However, evidence to date has not matched these expectations."
+  },
+  {
+    "id": "455a4dbfa7425e4f",
+    "title": "In Other Journals | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aep1974",
+    "content": "Editors\u2019 selections from the current scientific literature"
+  },
+  {
+    "id": "7e66b397103c8822",
+    "title": "In Science Journals | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aep1973",
+    "content": "Highlights from the Science family of journals"
+  },
+  {
+    "id": "7d942f4c3aa0884d",
+    "title": "The vigilant ribosome: A molecular rheostat for cell fate decisions | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aej0882",
+    "content": "Ribosomes are viewed as macromolecular machines that translate genetic information into proteins, whereas genotoxic stress responses are ascribed to DNA damage response (DDR) pathways. Both views are incomplete. Genetic and environmental insults ..."
+  },
+  {
+    "id": "1b085b1c9ee425fd",
+    "title": "A restorative walk through nature | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen4668",
+    "content": "HomeScienceVol. 394, No. 6831A restorative walk through natureBack To Vol. 394, No. 6831 Full accessLetterOutside the Tower Share on A restorative walk through natureZishan Ahmad WaniAuthors Info & AffiliationsScience24 Dec 2026Vol 394, Issue 6831p. 1416DOI: 10.1126/science.aen4668 PREVIOUS ARTICLEClimate change imperils noncharismatic speciesPreviousNEXT ARTICLEThe vigilant ribosome: A molecular\u2026"
+  },
+  {
+    "id": "a0e9db40b6d36d18",
+    "title": "Climate change imperils noncharismatic species | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen2439",
+    "content": "Global climate change profoundly alters global biomes through rising temperatures, shifting phenological rhythms, and frequent extreme weather events, posing pervasive threats to all taxonomic groups (1). However, existing global conservation practices, academic research, public funding, and media exposure overwhelmingly favor charismatic species, including large mammals, ornamental birds, and iconic aquatic vertebrates (2). Diverse noncharismatic organisms such as soil invertebrates, microbes, fungi, and small cryptic species are chronically neglected. Under intensified climate stress, the population decline and habitat degradation of noncharismatic species warrant increased conservation attention."
+  },
+  {
+    "id": "c1037a803bc7d37f",
+    "title": "Emerging pollutant risks in urban floods | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen4515",
+    "content": "HomeScienceVol. 394, No. 6831Emerging pollutant risks in urban floodsBack To Vol. 394, No. 6831 Full accessLetter Share on Emerging pollutant risks in urban floodsLicheng Peng, Yanping Fan, [...] , Hanxu Bu, and Yifei Sun+1 authors fewerAuthors Info & AffiliationsScience24 Dec 2026Vol 394, Issue 6831p. 1415DOI: 10.1126/science.aen4515 PREVIOUS ARTICLEThe rise of Latin American development theoryP\u2026"
+  },
+  {
+    "id": "a78ec30ddb40d495",
+    "title": "The rise of Latin American development theory | Science",
+    "link": "https://www.science.org/doi/10.1126/science.ael5829",
+    "content": "A historian offers a vivid account of the region\u2019s Cold War social science scene"
+  },
+  {
+    "id": "f13334c42ce69136",
+    "title": "A bestiary of our new familiars | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aek9760",
+    "content": "AI agents navigate the human world with affection, malice, and bewilderment in a new short story collection"
+  },
+  {
+    "id": "75298ed4d498f811",
+    "title": "Governance constructs for space diplomacy | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aei8981",
+    "content": "Beyond the long-standing UN-centered fora, many others are emerging that may prove consequential"
+  },
+  {
+    "id": "20547c7cce31005a",
+    "title": "Why some infections spark outbreaks | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen7008",
+    "content": "Isolated cases and transmission chains can help to explain why a pathogen spreads widely in some communities"
+  },
+  {
+    "id": "4c33558a1181a3e3",
+    "title": "Engineered proteins grow minerals | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen8485",
+    "content": "Proteins assemble mineral nanocrystals into hierarchical structures through designed interfaces"
+  },
+  {
+    "id": "fad65e9b32aec6ed",
+    "title": "Implantable bioelectronic medicine for spinal cord injury | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen8494",
+    "content": "A device that monitors and modulates pelvic function in mobile rodents is a step toward restorative neuroprosthetics"
+  },
+  {
+    "id": "c45a8a44b3171ab9",
+    "title": "Chetverikov\u2019s century of genetics | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aem8745",
+    "content": "One hundred years of progress followed a classic paper in evolutionary genetics"
+  },
+  {
+    "id": "bb0fa6c80db84a15",
+    "title": "More AI requires more mathematicians | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aen5026",
+    "content": "A sense of crisis in mathematics has been growing as long-standing research challenges are seemingly conquered by artificial intelligence (AI). Just last month, a mathematician at the AI company Anthropic announced a proof of the Riemann hypothesis, ..."
+  },
+  {
+    "id": "6e28309db9d56106",
+    "title": "A mischievous mathematician creates physical objects that defy intuition",
+    "link": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+    "content": "In coaxing symmetric shapes to behave bizarrely, G\u00e1bor Domokos hopes to show math\u2019s beauty in the age of AI"
+  },
+  {
+    "id": "024ff6c97492ef97",
+    "title": "\u2018Giant experiment\u2019 will give endangered fish new migration route through massive sea wall",
+    "link": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+    "content": "Winding artificial river will allow fish to pass through a century-old dike on the Dutch Wadden Sea coast"
+  },
+  {
+    "id": "0bcf9f74838f9327",
+    "title": "PET scans can detect \u2018zombie\u2019 cells linked to aging and cancer",
+    "link": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+    "content": "For the first time, researchers use imaging technology to visualize senescent cells in humans"
+  },
+  {
+    "id": "e65c85cbf28a3f15",
+    "title": "New brain-stimulation approach could create richer visual experiences for blind people",
+    "link": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+    "content": "Experiments that produce hallucinations in monkeys pave the way for first human tests"
+  },
+  {
+    "id": "0cfbf6b6de078dcd",
+    "title": "Meet the scientists checking the health claims for RFK\u2019s favorite peptides",
+    "link": "https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides",
+    "content": "Researchers have faced funding challenges, skepticism from colleagues, and questionable peptide suppliers\u2014\u201cI\u2019ve got a guy\u201d"
+  },
+  {
+    "id": "a96d379b5ec66d8a",
+    "title": "U.S. company moves to fix sickle cell disease mutations directly in patients",
+    "link": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients",
+    "content": "Tessera\u2019s proposed clinical trial would test in vivo gene-editing method that could make cures for blood disorder cheaper and easier"
+  },
+  {
+    "id": "6af3a03cd101298f",
+    "title": "Human pathogen takes \u2018violent\u2019 approach to invading our cellular command centers",
+    "link": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+    "content": "Bacterium physically forces its way into the nucleus, offering insights into peculiar microbial lifestyle"
+  },
+  {
+    "id": "fdd022b339538656",
+    "title": "After AI backlash, a U.K. funder returned to human reviewers\u2014and got very different results",
+    "link": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+    "content": "Bulk of projects now recommended for funding had been discarded by \u201cAI triage,\u201d though organization defends its methods"
+  },
+  {
+    "id": "cfde3c19b36a2e28",
+    "title": "Zero-shot de novo design of a metalloenzyme | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aej3009",
+    "content": "De novo design of enzymes is a frontier challenge that requires consideration of catalytic mechanism and optimization across biochemical and biophysical criteria. Here, we present dEVA (design by evolutionary algorithm), a multiobjective protein design ..."
+  },
+  {
+    "id": "9ea075979eb8bdde",
+    "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak | Science",
+    "link": "https://www.science.org/doi/10.1126/science.aej1679",
+    "content": "In 2026, a hantavirus pulmonary syndrome (HPS) outbreak caused by Andes virus (ANDV) occurred on a cruise ship. Analyses revealed an unexpected relationship to an outbreak in Argentina in 2018. Retrospective investigation clarified that the 2018 outbreak ..."
+  },
+  {
+    "id": "c4f200558ff43574",
+    "title": "Rapid response of particulate matter fluxes to the temporary cessation of bottom trawling: Evidence from the COVID-19 lockdown in the Blanes submarine canyon (NW Mediterranean)",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0079661126002302?dgcid=rss_sd_all",
+    "content": "<p>Publication date: Available online 23 December 2026</p><p><b>Source:</b> Progress in Oceanography</p><p>Author(s): Albert Palanques, Sarah Paradis, Marta Arjona-Camas, Cecilia Cabrera, Ruth Dur\u00e1n, Claudio Lo Iacono, Pere Puig</p>"
+  },
+  {
+    "id": "701bf38fb1a87cec",
+    "title": "Pseudomonas Isolates From Ponds Populated With Duckweed Prevent Disease Caused by Pathogenic Pseudomonas Species",
+    "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70526?af=R",
+    "content": "In this study, we isolated bacteria from natural duckweed habitats and showed that they can enhance host resilience against plant pathogens under laboratory conditions. Two pond\u2010derived Pseudomonas isolates protected duckweed from pathogenic Pseudomonas infections and suppressed pathogen growth in\u00a0vitro, suggesting that direct bacterial antagonism contributes to disease protection. These findings establish duckweed as a model for studying beneficial plant\u2013microbe interactions and highlight the role of naturally associated bacteria in plant disease resistance.\n\nABSTRACT\nIn this study, we investigated the effect of bacteria from duckweeds' natural habitat on disease progression utilising the laboratory duckweed\u2010Pseudomonas pathosystem. We observed pathogenic protection when incubating sterilised laboratory duckweeds in filtered pond water. Two protective bacterial isolates recovered from the pond water, Pseudomonas nov. 5BF (5BF) and Pseudomonas kielensis (5BT), protected both Spirodela polyrhiza and Landoltia punctata from infection by Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) and Pseudomonas syringae pv. syringae B728a (Pss B728a), respectively. We also demonstrated that P. nov 5BF and P. kielensis 5BT suppress Pst DC3000 in\u00a0vitro, showing that protection might arise from bacterial\u2013bacterial interactions. This work demonstrates that Pseudomonas species from duckweed's natural habitat can colonise duckweed under laboratory conditions with disease\u2010suppressing activities and successfully antagonise other plant pathogens outside of the host. Additionally, we provide genomes for the two Pseudomonads, providing resources for further investigations. Altogether, our work extends duckweed as a model system for multifaceted interactions, including antagonistic bacterial interactions that lead to host resilience."
+  },
+  {
+    "id": "a83bf0c5738f70c0",
+    "title": "Host\u2010Associated Genomic Signatures in Kelp\u2010Isolated Vibrio coralliirubri Strains Reveal Divergent Nutrient Acquisition Gene Repertoires",
+    "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70513?af=R",
+    "content": "Kelp\u2010isolated Vibrio coralliirubri strains show a consistent absence of pvu and phn genes, related to iron and phosphorus acquisition respectively, whereas non\u2010kelp\u2010isolated V. coralliirubri isolates retain these genes.\n\nABSTRACT\nHost\u2010associated genome evolution in bacteria is a common process which has mainly been studied in pathogens, where such adaptation is often more rapid and pronounced than in commensal bacteria. We aimed to assess whether broad niche Vibrio coralliirubri strains isolated from kelp showed distinct genetic signatures associated with their host. Thereto, Vibrio spp. were isolated from the kelp Laminaria ochroleuca, and their whole genomes were sequenced and compared with publicly available whole genomes of V. coralliirubri strains isolated from other marine hosts. Based on a gene cluster frequency dendrogram, V. coralliirubri strains isolated from kelps were more similar to other Vibrio spp. isolated from kelps as opposed to V. coralliirubri strains isolated from other marine niches. Contrary to non\u2010kelp\u2010isolated V. coralliirubri strains, all kelp\u2010isolated Vibrio spp. lacked a functional phn operon, which encodes a C\u2013P lyase. In addition, the complete pvu operon, encoding the vibrioferrin receptor and Fe3+ ABC transporter, was absent from all kelp\u2010isolated V. coralliirubri strains, although this difference was not significant after correction for multiple testing. Together, these findings align with the idea that host identity is associated with shifts in accessory genome content even within a single generalist bacterial species."
+  },
+  {
+    "id": "35cdb90a7abbda4c",
+    "title": "Issue Information",
+    "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70483?af=R",
+    "content": ""
+  },
+  {
+    "id": "2fbcfbd0e6f7e6ce",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/jgrg.70428?af=R",
+    "content": "No abstract is available for this article."
+  },
+  {
+    "id": "950a1da52fba4d66",
+    "title": "Hydrothermal Plume Dynamics From High\u2010Resolution LES and Observations at Lucky Strike",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JC023958?af=R",
+    "content": "Abstract\nBlack smoker vents emit 300\u00b0 $300{}^{\\circ}$C fluid through centimeter\u2010scale vents, producing a large density anomaly relative to the weakly stratified deep ocean. This extreme parameter range defines the hydrothermal regime. However, hydrothermal plumes have been little characterized under these conditions through the full column. We address this gap with a high resolution large\u2010eddy simulation (LES) using adaptive mesh refinement, capturing near\u2010field mixing of 300\u00b0 $300{}^{\\circ}$C vent fluid with resolution ranging from centimeters near the vent to meters at the neutral buoyancy level (NBL). Thus, we extensively characterize plume hydrodynamics in the hydrothermal regime through mean profiles and flow fluctuations, beyond what integral models can provide. First, we show that mixing structure is strongly vertically dependent with four distinct stages identified and characterized. The first stages are particularly important for reducing flow fluctuations. At the NBL, the plume structure forms horizontal concentric rings, reflecting the interaction between core upflow and downward gravity currents. Moreover, we investigate the entrainment rate which exhibits significant spatiotemporal variability, closely linked to changes in spreading rate. Entrainment rate structure reveals three solution segments above the NBL, resulting from competition between upward and downward flows. We compare with plume theory and test entrainment models. Second, LES results are used to interpret, refine, and optimize field observations at the Tour Eiffel (TE) site (Lucky Strike hydrothermal field, Mid\u2010Atlantic Ridge). Combining in situ vertical profiles of temperature and vertical velocity effectively identifies gravity currents signal, yielding a revised vent field heat flux estimate from TE of 4.36\u00b11.44 $4.36\\pm 1.44\\hspace*{.5em}$MW, substantially higher than previous measurements."
+  },
+  {
+    "id": "23d3bb93a20c9289",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/jgrc.70700?af=R",
+    "content": "No abstract is available for this article."
+  },
+  {
+    "id": "b7151edd9b6f3fae",
+    "title": "Warm Temperature Impedes the Spread of a Heritable Manipulative Symbiont Community in Spider Populations",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70720?af=R",
+    "content": "ABSTRACT\nHeritable bacterial symbionts are pervasive in terrestrial arthropods, often imposing reproductive manipulations to promote their own spread within host populations. Co\u2010infections are common, potentially allowing symbiont co\u2010infectors to hitchhike through a host population. However, adverse thermal conditions can disrupt these communities, particularly when co\u2010infectors vary in their thermal sensitivity. We used a multi\u2010generation experiment to test whether warm (29\u00b0C) conditions disrupted the spread of heritable symbionts through uninfected populations of the spider Mermessus fradeorum. We tested two common infection combinations: a single infection with a cytoplasmic incompatibility (CI) inducing Rickettsiella or a feminizing co\u2010infection that included a feminizing Wolbachia, the same Rickettsiella and up to three apparent hitchhikers (two additional Wolbachia strains and Tisiphia). We initiated replicate populations with 1/3 of one infection type and 2/3 uninfected spiders, evaluating population infection rate over five spider generations under different temperature regimes. Under cool (21\u00b0C) conditions, Wolbachia feminization drove co\u2010infection to 88% and Rickettsiella CI drove single infection to 83% of host populations. Vertical transmission for all symbionts was high (97%\u201399%) and hitchhiking symbionts also spread effectively. Under warm conditions, feminization and CI efficacy were reduced, and symbionts suffered variably reduced vertical transmission. Warm conditions ultimately destroyed the co\u2010infecting symbiont consortium and impeded symbiont spread. On its own, though, Rickettsiella was still able to increase, despite reduced strength of CI. We hypothesize that contrasting tensions between feminizing spread of the symbiont consortium versus environmentally driven loss of function and transmission may explain observed patterns of mixed infections in field populations of this spider."
+  },
+  {
+    "id": "9df2d511b94e0bfe",
+    "title": "Abrupt Change in Alpine Grasslands Linked to Precipitation",
+    "link": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.70660?af=R",
+    "content": "ABSTRACT\nEcosystems face critical transitions under environmental stress, resulting in fundamental restructuring of their structure and function. Climate is a major driver and potential trigger of these shifts. The paramount challenges now are to ascertain whether an irreversible ecological threshold has been surpassed, to pinpoint the associated climatic thresholds, and to project the potential consequences of future climate change. We examined 85 alpine grasslands across the Tibetan Plateau to determine whether ecosystems on Earth's \u201cThird Pole\u201d exhibit abrupt changes under climate change, and how the current and projected future climate will drive abrupt changes in the spatial distribution of these alpine grasslands. Our findings reveal a climate\u2010driven abrupt shift in these alpine grasslands, with several ecosystem characteristics exhibiting nonlinear responses along a precipitation gradient. We identified that water\u2010mediated feedbacks control grassland state change under low precipitation, while nitrogen\u2010mediated feedbacks dominate under high precipitation. Furthermore, under the future SSP370 scenario, projected increases in precipitation are expected to significantly expand the area of high productivity\u2010diversity communities (~35.05%, 91,984\u2009km2), and transition zones will shift upward to higher elevations. Our study presents multiple lines of evidence for the existence of an abrupt shift in alpine ecosystems across the Tibetan Plateau, providing a comprehensive framework for understanding the hierarchical control of ecosystem dynamics in alpine grasslands, highlighting the transition from water\u2010limited to nitrogen\u2010regulated systems along precipitation gradients, offering valuable insights for predicting future climate impacts on alpine grassland ecosystems."
+  },
+  {
+    "id": "1bb9540e66c3d247",
+    "title": "Glydentify enables explainable prediction of glycosyltransferase donor substrates using deep learning",
+    "link": "https://www.nature.com/articles/s42003-026-11534-9",
+    "content": ""
+  },
+  {
+    "id": "8f9d624d1ccb9587",
+    "title": "The scale-performance gap in personalized medicine",
+    "link": "https://www.nature.com/articles/s41746-026-03625-y",
+    "content": ""
+  },
+  {
+    "id": "5d9d5a923d1c5c76",
+    "title": "Phase-level action quality assessment of cricket batting technique using RGB and pose-based movement representations",
+    "link": "https://www.nature.com/articles/s41598-026-84524-w",
+    "content": ""
+  },
+  {
+    "id": "fc1cc6b2c2d5fa92",
+    "title": "PolypGuard: a confidence-guided selective refinement framework for robust colorectal polyp classification",
+    "link": "https://www.nature.com/articles/s41598-026-85379-x",
+    "content": ""
+  },
+  {
+    "id": "683067e1d991a70b",
+    "title": "Rewiring transcription-regulatory sequence circuits constrains fitness recovery in a CPER-rescued infectious bronchitis virus",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.21.775964v1?rss=1",
+    "content": "Infectious bronchitis virus (IBV) causes substantial economic losses to the poultry industries worldwide, while the extensive genetic evolution and frequent recombination events complicate disease control. Coronavirus transcription-regulatory sequences (TRSs) mediate discontinuous RNA transcription through interactions between leader and body TRSs, and alterations in these sequences can influence viral replication. Here, we established a circular polymerase extension reaction (CPER)-based reverse-genetics platform for the IBV H120 vaccine strain and investigated the effects of TRS rewiring on viral RNA output and fitness recovery in mixed TRS backgrounds. Whole-genome sequencing generated a 27,653-nt H120 consensus genome (GenBank PQ902092), assembled from eight overlapping cDNA fragments and a synthetic regulatory linker. CPER-derived H120 was rescued in primary chicken embryo fibroblasts and exhibited viral RNA output comparable to parental H120 in embryonated eggs. Two endogenous body TRS motifs, 5'-CTTAACAA-3' and 5'-CTGAACAA-3', were used to generate TRS-1 and TRS-2 configurations. TRS-1 was associated with an approximately 45% reduction in viral RNA output, while incorporation of wild-type TRS elements permitted partial recovery. TRS-2 was associated with an approximately 50% reduction, and four of six TRS-2/wild-type chimeras showed further reductions relative to the TRS-2 parent. The reduction associated with TRS-2 persisted throughout 72 h, although the difference from CPER-rescued H120 narrowed over time. These findings establish CPER as a practical platform for IBV genome engineering and demonstrate that TRS recircuiting influences viral RNA output and fitness recovery in chimeric genomes, providing a basis for further investigation of this approach for improving the genetic stability of live attenuated IBV vaccines."
+  },
+  {
+    "id": "4374b3626df222b8",
+    "title": "A mucin-only hydrogel platform with tuneable macroporosity to model microbial interactions with mucus",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.23.776137v1?rss=1",
+    "content": "Mucus is a structurally heterogeneous interface between host tissues and the external environment, yet commonly used in vitro models often rely on synthetic polymers that introduce interactions absent from native mucus. Here, we develop a mucin-only hydrogel from methacrylated porcine gastric mucin (MucMA), photo-crosslinked into bulk gels and beads with tuneable mechanical properties. Polyethylene glycol induced aqueous two-phase separation during gelation yields macroporous beads, termed 4MBER, with interconnected voids and adjustable spacing between mucin-rich fibrils. Across a panel of gut-associated bacteria, interaction with MucMA are species-dependent, differing in surface association, spatial distribution and cell morphology, and 4MBER beads support deeper colonisation by Akkermansia muciniphila and higher recoverable bacterial counts than standard MucMA beads. Embedded fluorescent microspheres provide a quantitative readout of network compromise, allowing mucolytic activity to be assessed with cell-free extracts and live cultures. During anaerobic faecal fermentation, MucMA beads develop a microbial community distinct from that of the surrounding liquid, with the scaffold progressively fragmenting through extended fermentation. Together, these findings establish a tuneable mucin-only material for investigating microbial interactions with mucus-like interfaces, from monocultures to complex communities."
+  },
+  {
+    "id": "32fcc97ef2486ea9",
+    "title": "Specific lipid changes control virion shape during influenza A virus infection",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776083v1?rss=1",
+    "content": "Influenza A virus (IAV) forms filamentous and spherical virions, whose shape influences viral persistence. Yet the mechanisms regulating shape remain unknown. Here, we identify specific lipids incorporated into virion membranes as shape determinants. Combining broad-targeted, acyl-chain-resolved lipidomics with flow virometry, we identified a lipidomic signature of shape shared across viral genetic backgrounds and producer cell types. Sphingomyelins were enriched in filamentous virions and ceramides, phosphatidylglycerol, and lysophospholipids in spherical virions. Virion lipid composition shifted toward the filament-associated signature as filamentation increased during infection. Cellular lipid remodeling largely mirrored changes in virion composition, suggesting a contribution of the cellular lipid environment to shape determination. Indeed, lipid supplementation or perturbation of host sphingolipid metabolism altered virion morphology in line with the lipidomic signature. Altogether, our findings establish virion lipid composition as both a determinant of virion shape and a source of phenotypic heterogeneity with potential consequences for virion function and host interactions."
+  },
+  {
+    "id": "9822cde22432baaa",
+    "title": "Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776200v1?rss=1",
+    "content": "Some jumbo bacteriophages carry a reverse transcriptase (RT) gene next to a series of DNA repeats that resemble a CRISPR array. We examined 197 non-redundant phage loci and found evidence linking these systems to retrons, bacterial elements whose RT copies part of a structured RNA into DNA. A subset of these loci carries tandem arrays of RNA repeats whose predicted secondary structures resemble those of bacterial retron precursor RNAs. Reanalysis of published RNA-seq data from phage SA1 infecting Mammaliicoccus lentus showed that RNA from the phage's five-repeat array is expressed alongside the RT and its downstream partner gene. Genes from at least seven protein families occur alongside the phage RTs. Some phages encode two distinct RTs, each sitting next to a separate copy of the same partner gene. These phage RTs phylogenetically group with viral and bacterial retron-class enzymes and are distinct from the prophage array-associated RT system UG27. Together, these findings identify a retron-related family of phage RTs. Sequence variation among the predicted RNA templates raises the possibility that a single enzyme produces several distinct DNA products from one array. These array-associated RTs could expand tools for multiplexed gene editing and intracellular DNA synthesis."
+  },
+  {
+    "id": "7184d24f604efa77",
+    "title": "Spontaneously induced prophages and extrachromosomal DNA elements are pervasive in acetogenic bacteria",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776216v1?rss=1",
+    "content": "Acetogenic bacteria (acetogens) are a taxonomically diverse group of anaerobic bacteria that use the Wood-Ljungdahl pathway (WLP) to reduce carbon dioxide, mainly to acetate, and conserve energy by a chemiosmotic mechanism. Although their biochemistry and biotechnological potential have been extensively studied, little is known about the phages and extrachromosomal DNA elements (ecDNA) that associate with them. Here, we analyzed the composition and spontaneous induction of prophages and ecDNA elements in the 111 acetogen isolates sequenced to date through computational prediction, particle-protected DNA sequencing of Acetobacterium woodii, Clostridium ljungdahlii, Clostridium autoethanogenum and Sporomusa ovata and read-level analysis of publicly available sequencing datasets from 55 of the isolates. We found that prophages were significantly more numerous among mesophilic isolates, commonly carried toxin-antitoxin and defense systems, and were often spontaneously induced in isolate cultures. In one C. ljungdahlii prophage, we detected signatures of lateral transduction spanning 200-300 kbp of adjacent chromosome. Plasmids and unclassified ecDNA elements were similarly widespread, with many of them excising from the chromosome and encoding a diverse array of cargo genes. Among them was a 68-kbp element in S. ovata and a conserved plasmid in seven Terrisporobacter isolates that carried the complete selenocysteine recoding machinery together with a Sec-dependent Stickland fermentation module. These findings indicate that acetogen genomes are far more dynamic than their reference assemblies suggest, and that their ecDNA elements have the potential to contribute to metabolic adaptability and genetic engineering approaches in acetogens."
+  },
+  {
+    "id": "7696a26aab72827b",
+    "title": "Ascorbic Acid Attenuates Virulence and Improves Host Survival during Pseudomonas aeruginosa Infection: In Vitro, In Silico, and In Vivo Evidence",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776276v1?rss=1",
+    "content": "The rise of antimicrobial resistance in Pseudomonas aeruginosa highlights the critical need for novel therapeutic strategies targeting virulence rather than bacterial viability. This study evaluated the anti-quorum sensing (QS) activity, mechanism, and safety profile of ascorbic acid against six P. aeruginosa strains, including multidrug- and extensively drug-resistant clinical isolates. Broth microdilution assays revealed a minimum inhibitory concentration of 1000 ug/mL across all strains. Sub-inhibitory concentrations (250 to 750 ug/mL) demonstrated a concentration-dependent reduction in key QS-regulated virulence factors, inhibiting pyocyanin by up to 99.72%, elastase by 95.52%, and alginate production by 81.73%. Molecular docking simulations targeting LasR, PqsR, and RhlR transcriptional receptors supported these findings, predicting favorable binding affinities (-5.3 to -5.8 kcal/mol) through key hydrogen-bonding interactions with active site residues, such as Ser129, Gln194, and Ser135. In vitro toxicity assays established high host cell compatibility, maintaining cell viability above 94.95% and hemolysis below 3.99% across therapeutic ranges. Furthermore, in silico ADMET modeling confirmed an advantageous safety and pharmacokinetic profile without drug-drug interaction liabilities. In vivo efficacy evaluated in the Tenebrio molitor infection model demonstrated that ascorbic acid significantly enhanced host survival up to 70% against highly virulent (Pa14) and resistant (PaBro) strains without exhibiting systemic toxicity at 1000 ug/mL. Overall, these findings demonstrate that ascorbic acid acts as a potent, non-toxic anti-virulence agent capable of attenuating P. aeruginosa pathogenicity, supporting its potential as a promising adjunctive therapeutic against recalcitrant infections."
+  },
+  {
+    "id": "a335759d205f278c",
+    "title": "The NS5 polymerase domain of yellow fever virus regulates susceptibility to type I interferon responses in hepatocytes",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776167v1?rss=1",
+    "content": "The viral determinants of liver pathogenesis during yellow fever virus (YFV) infection remain incompletely understood. Here, we leverage a model of human hepatocytes (HepaRG cells) and genetically diverse YFV strains to identify some of these determinants. HepaRG cells are permissive to YFV and recapitulate attenuation of the YFV-17D vaccine strain. Notably, the East African Sudan strain replicates to higher levels than the West African Asibi and Dakar strains and more robustly restricts type I interferon (IFN) signaling in infected foci. Type I IFN blockade abolishes these fitness differences, highlighting their dependence on strain-specific susceptibility to type I IFN. YFV NS5 is a dominant mediator of this susceptibility, since introducing 17D, Dakar, or Asibi NS5 into Sudan attenuates Sudan, and type I IFN blockade abrogates these fitness differences. While the NS5 methyltransferase domain antagonizes type I IFN signaling through K6 ubiquitination, abrogating ubiquitination (K6R) moderately attenuates virulent strain replication. Sudan-K6R retains an NS5-dependent fitness advantage over 17D-K6R and remains highly competent at blunting IFN-stimulated responses in infected cells. However, in an ISRE reporter assay, overexpressed 17D NS5 and Sudan NS5-K6R antagonize type I IFN signaling to a similar extent, suggesting that Sudan NS5 modulates type I IFN susceptibility through additional mechanisms. Lastly, we identified the NS5 RNA-dependent RNA polymerase (RdRp) domain as the determinant of strain-specific fitness and IFN signaling inhibition in infected foci, with residue 901 mediating 17D attenuation. We propose that NS5 RdRp regulates YFV susceptibility to type I IFN independently of its effects on infectious particle production."
+  },
+  {
+    "id": "9c0691eec875001d",
+    "title": "Evaluation of AI for the detection of Cyclospora in trichrome-stained stool specimens",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776287v1?rss=1",
+    "content": "Clinical microbiology laboratories across the United States encounter annual Cyclospora cayetanensis outbreaks, with the 2026 cyclosporiasis season yielding an unprecedented number of cases. Reported cases increased more than 16-fold compared with 2025, with 49 states and the District of Columbia reporting infections. Manual microscopy is the gold standard for identifying intestinal parasites, but is technically challenging and time-consuming, contributing to fatigue and potential interpretive errors. Furthermore, modified acid-fast staining or autofluorescence is required to confirm Cyclospora infection, as routine trichrome staining is insufficient for reliable identification. Artificial intelligence (AI)-assisted ova and parasite identification has demonstrated potential for alleviating the microscopy workload. However, its performance in detecting Cyclospora on trichrome-stained slides has not been investigated. This study evaluated Techcyte AI as a screening aid for Cyclospora in trichrome-stained stool specimens by comparing AI-assisted classifications with standard-of-care (SOC) results. Among 595 specimens, 31 were positive for Cyclospora by SOC, whereas Techcyte AI classified 70 as potentially positive and requiring manual review, capturing all but one SOC-positive specimens. Overall, AI demonstrated 96.8% positive agreement and 92.9% negative agreement with SOC. The retrospective nature of this study limited discrepant testing, however, expert review suggests five AI-identified positive specimens that were SOC-negative. These findings demonstrate the utility of AI for detecting Cyclospora in trichrome-stained specimens, a preparation not routinely used for this purpose. Integrating AI into laboratory workflows may prioritize specimens for confirmatory testing and streamline negative screening, thereby reducing review time and unnecessary additional staining. Nonetheless, scientist review remains essential to evaluate AI-flagged specimens."
+  },
+  {
+    "id": "83c61e0bc302abec",
+    "title": "Comparison of Disease Following Infection with Historical (2007) and Contemporary (2026) Bundibugyo Virus Variants in Nonhuman Primates",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.775581v1?rss=1",
+    "content": "As the fastest growing recorded Ebola virus disease outbreak, the ongoing 2026 outbreak of Bundibugyo virus (BDBV) urgently requires accurate models of disease pathogenesis for the evaluation of medical countermeasures. The differences in sequence between the circulating BDBV isolated from the 2007, 2012 and 2026 outbreaks have already been documented. There is a significant gap in understanding how these differences may affect vaccine and therapeutic efficacy testing. To date, no published studies have been conducted using the 2026 variant of BDBV. As such, we sought to develop a well characterized NHP model using a 2026 BDBV virus. To this end, we conducted comparative studies in cynomolgus macaques of a 2007 BDBV variant and a molecular clone of the 2026 variant (rBDBV2026) representing the consensus sequence of the highest sequence depth isolate from early in the outbreak. These variants (BDBV2007 and rBDBV2026) differ by approximately 200 nucleotide substitutions spread across the virus genome, with changes in genes of known importance for pathogenesis (VP35, VP30, L). The comparative studies involved two cohorts of n=10 (n=20 in total) each challenged with a target dose of 10,000 PFU via IM administration, followed by a 35-day observation and bio-sampling period. Studies compared disease signs and clinical measurements and observed a notable difference in survival and the development of clinical symptoms between the two cohorts."
+  },
+  {
+    "id": "e16ae5f9729d8854",
+    "title": "Multivalent pan-serotype neutralizing nanobodies protect against lethal dengue virus challenge",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776050v1?rss=1",
+    "content": "Dengue is a rapidly expanding vector-borne disease for which no antiviral therapy is approved. The development of antibody-based therapeutics and vaccines against dengue virus (DENV) is constrained by serotype diversity and the risk of antibody-dependent enhancement (ADE). Nanobodies (Nbs) lack an Fc region and thus cannot directly mediate Fc{gamma} receptor-dependent ADE. Here, we used a two-step screening strategy and identified distinct pan-serotype neutralizing Nbs targeting the DENV envelope protein domain III (EDIII). Engineering of bivalent and biparatopic Nb formats led to significantly improved EDIII binding and potent neutralization of all serotypes in vitro. Most importantly, two lead candidates demonstrated antiviral activity in vivo, and treatment with the biparatopic Nb protected mice from lethal DENV challenge. In summary, our findings highlight the therapeutic potential of Fc-free, pan-serotype-neutralizing Nbs and pave the way for the development of an effective nanobody-based treatment for severe dengue."
+  },
+  {
+    "id": "804ab28b3978f661",
+    "title": "Conservation and Modulation of Host Diel Transcriptional Programs in Nitroplast-Bearing and Nitroplast-Free Braarudosphaera bigelowii",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.775972v1?rss=1",
+    "content": "The evolution of an endosymbiont into an organelle involves the integration of its functions with those of the host. In photosynthetic organisms, cellular activities are temporally organized over the diel light-dark cycle. The marine haptophyte Braarudosphaera bigelowii harbors the nitroplast, an evolutionarily young organelle that fixes nitrogen predominantly during the light period. However, how the host integrates the functions of the nitroplast into its own diel cellular activities remains poorly understood. To address this question, we examined host nuclear gene expression over the diel cycle in two closely related strains, the nitroplast-bearing strain FR-12 and the nitroplast-free strain HR19-19. Host nuclear genes encoding proteins predicted to be imported into the nitroplast exhibited pronounced diel expression, peaking around the light-to-dark transition or early in the dark period, with median transcript abundance declining to approximately 2-3% of the daily maximum around dawn. These expression patterns were largely retained in HR19-19 despite the absence of the nitroplast. The temporal organization of major host cellular functions was also broadly conserved between the strains. Transcripts associated with nitrogen-demanding processes, including translation, light harvesting, and chlorophyll biosynthesis, increased before dawn in both strains but remained elevated or increased further after dawn in FR-12, whereas they declined in HR19-19. These findings suggest that nitroplast-derived nitrogen may modulate the duration of biosynthesis-related gene expression within a shared host diel transcriptional program. More broadly, our results suggest that the host's diel transcriptional program may provide a temporal framework for integrating the functions of a newly acquired organelle into its own cellular activities."
+  },
+  {
+    "id": "933ea656aba02dac",
+    "title": "Diverse temperate bacteriophages persist in the reduced genomes of fungal endosymbionts",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.12.22.776304v1?rss=1",
+    "content": "Endosymbiotic bacteria must navigate intracellular challenges with limited opportunity for genetic exchange. Despite their reduced genomes, many endosymbionts retain integrated temperate phages which provide a potential mechanism for gene transfer, population control, interstrain warfare, and even genes that target a eukaryotic host. Mycetohabitans spp. are gram-negative endohyphal symbionts of the fungus Rhizopus microsporus, a known plant pathogen and opportunistic human pathogen. We previously examined 28 complete Mycetohabitans genomes and found predicted prophage sequences in all of them. We characterized these phages in silico through PHROG annotation, synteny analysis, taxonomic clustering, and codon usage bias computation. Of the 57 Mycetohabitans phages investigated, most are members of Peduoviridae and Lindbergviridae, with only two phages assigned to Autographiviridae. While these phages were all located within the bacterial chromosome, their codon usage patterns were more similar to the unessential bacterial plasmid. We present in vivo data for virus production in Mycetohabitans endofungorum through transcriptomic analysis and fluorescent microscopy. Altogether, our data supports the presence of functional temperate prophages within this endosymbiotic genus and lays a foundation for future investigations into whether and how they impact the bacterial-fungal symbiosis."
   }
 ]
